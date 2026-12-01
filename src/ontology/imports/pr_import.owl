@@ -1,14 +1,571 @@
-<?xml version="1.0"?>
-<rdf:RDF 
-     xml:base="http://purl.obolibrary.org/obo/"
-     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-     xmlns:owl="http://www.w3.org/2002/07/owl#"
-     xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
-     xmlns:xml="http://www.w3.org/XML/1998/namespace"
-     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-     xmlns:obo="http://purl.obolibrary.org/obo/">
-    <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/nd/imports/pr_import.owl"/>
+Prefix(:=<http://purl.obolibrary.org/obo/nd/imports/pr_import.owl#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>)
+Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
+Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
+Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
+Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
-    <!-- This is a placeholder, it will be regenerated when makefile is first executed -->
-</rdf:RDF>
+
+Ontology(<http://purl.obolibrary.org/obo/nd/imports/pr_import.owl>
+<http://purl.obolibrary.org/obo/nd/releases/2026-12-01/imports/pr_import.owl>
+Annotation(<http://purl.org/dc/elements/1.1/source> <http://purl.obolibrary.org/obo/pr/73.1/pr.owl>)
+Annotation(owl:versionInfo "2026-12-01")
+
+Declaration(Class(<http://purl.obolibrary.org/obo/BFO_0000027>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_24431>))
+Declaration(Class(<http://purl.obolibrary.org/obo/CHEBI_33708>))
+Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000013>))
+Declaration(Class(<http://purl.obolibrary.org/obo/COB_0000022>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0006412>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0008150>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0008152>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0016485>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0019538>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0043170>))
+Declaration(Class(<http://purl.obolibrary.org/obo/GO_0044238>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_10239>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_117571>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_1437010>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_2>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_207598>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_2157>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_2759>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_314146>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_314293>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_32523>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_32524>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_33154>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_33208>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_33213>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_6072>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_7776>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_9526>))
+Declaration(Class(<http://purl.obolibrary.org/obo/NCBITaxon_9606>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000000001>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000004168>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000005907>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000005908>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000005909>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000005910>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000005911>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000005912>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000005913>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000005919>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000011118>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000011119>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000011120>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000015322>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000016777>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000016778>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000016963>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000018263>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000018264>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000019036>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000019502>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000019503>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000019504>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000019505>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000019506>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000019510>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000020724>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000021935>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000021937>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000036929>))
+Declaration(Class(<http://purl.obolibrary.org/obo/PR_000050565>))
+Declaration(Class(<http://purl.obolibrary.org/obo/SO_0000110>))
+Declaration(Class(<http://purl.obolibrary.org/obo/SO_0000704>))
+Declaration(Class(<http://purl.obolibrary.org/obo/SO_0001217>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000050>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000051>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0000056>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0001000>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0001025>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002180>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002330>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0002353>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/RO_0020337>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/pr#has_gene_template>))
+Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/pr#lacks_part>))
+Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000115>))
+Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0000600>))
+Declaration(AnnotationProperty(<http://purl.obolibrary.org/obo/IAO_0100001>))
+Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/license>))
+Declaration(AnnotationProperty(<http://purl.org/dc/terms/title>))
+Declaration(AnnotationProperty(<http://www.geneontology.org/formats/oboInOwl#hasDbXref>))
+############################
+#   Annotation Properties
+############################
+
+# Annotation Property: <http://purl.obolibrary.org/obo/IAO_0000115> (definition)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/IAO_0000115> "definition")
+
+# Annotation Property: <http://purl.obolibrary.org/obo/IAO_0100001> (term replaced by)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/IAO_0100001> "term replaced by")
+
+# Annotation Property: <http://www.geneontology.org/formats/oboInOwl#hasDbXref> (database_cross_reference)
+
+AnnotationAssertion(rdfs:label <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "database_cross_reference")
+
+
+############################
+#   Object Properties
+############################
+
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000050> (part_of)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/BFO_0000050> "BFO:0000050")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000050> "part_of")
+TransitiveObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000050>)
+
+# Object Property: <http://purl.obolibrary.org/obo/BFO_0000051> (has_part)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/BFO_0000051> "BFO:0000051")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000051> "has_part")
+TransitiveObjectProperty(<http://purl.obolibrary.org/obo/BFO_0000051>)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0000056> (participates_in)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/RO_0000056> "RO:0000056")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0000056> "participates_in")
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0001000> (derives_from)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/RO_0001000> "RO:0001000")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0001000> "derives_from")
+TransitiveObjectProperty(<http://purl.obolibrary.org/obo/RO_0001000>)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0001025> (located_in)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/RO_0001025> "RO:0001025")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0001025> "located_in")
+TransitiveObjectProperty(<http://purl.obolibrary.org/obo/RO_0001025>)
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0002180> (has_component)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/RO_0002180> "RO:0002180")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002180> "has_component")
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0002353> (output_of)
+
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/RO_0002353> "RO:0002353")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0002353> "output_of")
+
+# Object Property: <http://purl.obolibrary.org/obo/RO_0020337> (has_constituent_monomer)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/RO_0020337> "A relation that holds between a polymer and its constituent monomers. P has_constituent_monomer c if and only if P has_component multiple instances of c and each instance of c is covalently attached to another instance of c.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/RO_0020337> "RO:0020337")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/RO_0020337> "has_constituent_monomer")
+SubObjectPropertyOf(<http://purl.obolibrary.org/obo/RO_0020337> <http://purl.obolibrary.org/obo/RO_0002180>)
+
+# Object Property: <http://purl.obolibrary.org/obo/pr#has_gene_template> (has_gene_template)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/pr#has_gene_template> "See document https://docs.google.com/document/d/15iVMtMyYbQSlvUDgn2XUaDzpwkB0USZI for full definition.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/pr#has_gene_template> "has_gene_template")
+SubObjectPropertyOf(<http://purl.obolibrary.org/obo/pr#has_gene_template> <http://purl.obolibrary.org/obo/RO_0002330>)
+
+# Object Property: <http://purl.obolibrary.org/obo/pr#lacks_part> (lacks_part)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/pr#lacks_part> "A negation of the has_part relation.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/pr#lacks_part> "lacks_part")
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <http://purl.obolibrary.org/obo/BFO_0000027> (object aggregate)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/BFO_0000027> "object aggregate")
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_24431> (chemical entity)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_24431> "A chemical entity is a physical entity of interest in chemistry including molecular entities, parts thereof, and chemical substances.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_24431> "chemical entity")
+
+# Class: <http://purl.obolibrary.org/obo/CHEBI_33708> (amino-acid residue)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/CHEBI_33708> "When two or more amino acids combine to form a peptide, the elements of water are removed, and what remains of each amino acid is called an amino-acid residue.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/CHEBI_33708> "amino-acid residue")
+SubClassOf(<http://purl.obolibrary.org/obo/CHEBI_33708> <http://purl.obolibrary.org/obo/CHEBI_24431>)
+
+# Class: <http://purl.obolibrary.org/obo/COB_0000013> (molecule)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/COB_0000013> "A material entity that consists of two or more atoms that are all connected via covalent bonds such that any atom can be transitively connected with any other atom.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0000013> "molecule")
+
+# Class: <http://purl.obolibrary.org/obo/COB_0000022> (organism)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/COB_0000022> "A material entity that is a maximal functionally integrated unit that develops from a program encoded in a genome")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/COB_0000022> "organism")
+
+# Class: <http://purl.obolibrary.org/obo/GO_0006412> (translation)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:go_curators") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0006412> "The cellular metabolic process in which a protein is formed, using the sequence of a mature mRNA or circRNA molecule to specify the sequence of amino acids in a polypeptide chain. Translation is mediated by the ribosome, and begins with the formation of a ternary complex between aminoacylated initiator methionine tRNA, GTP, and initiation factor 2, which subsequently associates with the small subunit of the ribosome and an mRNA or circRNA. Translation ends with the release of a polypeptide chain from the ribosome.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0006412> "translation")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0006412> <http://purl.obolibrary.org/obo/GO_0019538>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0008150> (biological_process)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:pdt") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0008150> "A biological process is the execution of a genetically-encoded biological module or program. It consists of all the steps required to achieve the specific biological objective of the module. A biological process is accomplished by a particular set of molecular functions carried out by specific gene products (or macromolecular complexes), often in a highly regulated manner and in a particular temporal sequence.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0008150> "biological_process")
+
+# Class: <http://purl.obolibrary.org/obo/GO_0008152> (metabolic process)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:go_curators") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "ISBN:0198547684") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0008152> "A cellular process consisting of the biochemical pathways by which a living organism transforms chemical substances. This includes including anabolism (biosynthetic process) and catabolism (catabolic process). Metabolic processes includes the transformation of small molecules, as well macromolecular processes such as DNA repair and replication, protein synthesis and degradation.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0008152> "metabolic process")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0008152> <http://purl.obolibrary.org/obo/GO_0008150>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0016485> (protein processing)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:curators") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:jl") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:jsg") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0016485> "Any protein maturation process achieved by the cleavage of a peptide bond or bonds within a protein. Protein maturation is the process leading to the attainment of the full functional capacity of a protein.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0016485> "protein processing")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0016485> <http://purl.obolibrary.org/obo/GO_0019538>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0019538> (protein metabolic process)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:ma") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0019538> "The chemical reactions and pathways involving a protein. Includes protein modification.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0019538> "protein metabolic process")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0019538> <http://purl.obolibrary.org/obo/GO_0043170>)
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0019538> <http://purl.obolibrary.org/obo/GO_0044238>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0043170> (macromolecule metabolic process)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:mah") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0043170> "The chemical reactions and pathways involving macromolecules, any molecule of high relative molecular mass, the structure of which essentially comprises the multiple repetition of units derived, actually or conceptually, from molecules of low relative molecular mass.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0043170> "macromolecule metabolic process")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0043170> <http://purl.obolibrary.org/obo/GO_0008152>)
+
+# Class: <http://purl.obolibrary.org/obo/GO_0044238> (primary metabolic process)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:go_curators") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/GO_0044238> "The chemical reactions and pathways involving those compounds which are formed as a part of the normal anabolic and catabolic processes. These processes take place in most, if not all, cells of the organism.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/GO_0044238> "primary metabolic process")
+SubClassOf(<http://purl.obolibrary.org/obo/GO_0044238> <http://purl.obolibrary.org/obo/GO_0008152>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_10239> (Viruses)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_10239> "Viruses")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_10239> <http://purl.obolibrary.org/obo/COB_0000022>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_117571> (Euteleostomi)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_117571> "Euteleostomi")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_117571> <http://purl.obolibrary.org/obo/NCBITaxon_7776>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_1437010> (Boreoeutheria)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_1437010> "Boreoeutheria")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_1437010> <http://purl.obolibrary.org/obo/NCBITaxon_32524>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_2> (Bacteria)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_2> "Bacteria")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_2> <http://purl.obolibrary.org/obo/COB_0000022>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_207598> (Homininae)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_207598> "Homininae")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_207598> <http://purl.obolibrary.org/obo/NCBITaxon_9526>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_2157> (Archaea)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_2157> "Archaea")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_2157> <http://purl.obolibrary.org/obo/COB_0000022>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_2759> (Eukaryota)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_2759> "Eukaryota")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_2759> <http://purl.obolibrary.org/obo/COB_0000022>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_314146> (Euarchontoglires)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_314146> "Euarchontoglires")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_314146> <http://purl.obolibrary.org/obo/NCBITaxon_1437010>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_314293> (Simiiformes)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_314293> "Simiiformes")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_314293> <http://purl.obolibrary.org/obo/NCBITaxon_314146>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_32523> (Tetrapoda)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_32523> "Tetrapoda")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_32523> <http://purl.obolibrary.org/obo/NCBITaxon_117571>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_32524> (Amniota)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_32524> "Amniota")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_32524> <http://purl.obolibrary.org/obo/NCBITaxon_32523>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_33154> (Opisthokonta)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_33154> "Opisthokonta")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_33154> <http://purl.obolibrary.org/obo/NCBITaxon_2759>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_33208> (Metazoa)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_33208> "Metazoa")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_33208> <http://purl.obolibrary.org/obo/NCBITaxon_33154>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_33213> (Bilateria)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_33213> "Bilateria")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_33213> <http://purl.obolibrary.org/obo/NCBITaxon_6072>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_6072> (Eumetazoa)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_6072> "Eumetazoa")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_6072> <http://purl.obolibrary.org/obo/NCBITaxon_33208>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_7776> (Gnathostomata <vertebrates>)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_7776> "Gnathostomata <vertebrates>")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_7776> <http://purl.obolibrary.org/obo/NCBITaxon_33213>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_9526> (Catarrhini)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_9526> "Catarrhini")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_9526> <http://purl.obolibrary.org/obo/NCBITaxon_314293>)
+
+# Class: <http://purl.obolibrary.org/obo/NCBITaxon_9606> (Homo sapiens)
+
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/NCBITaxon_9606> "Homo sapiens")
+SubClassOf(<http://purl.obolibrary.org/obo/NCBITaxon_9606> <http://purl.obolibrary.org/obo/NCBITaxon_207598>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000000001> (protein)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:WCB") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000000001> "An amino acid chain that is canonically produced de novo by ribosome-mediated translation of a genetically-encoded mRNA, and any derivatives thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000000001> "protein")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000000001> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000018263> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0006412>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#has_gene_template> <http://purl.obolibrary.org/obo/SO_0001217>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000001> <http://purl.obolibrary.org/obo/PR_000018263>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/PR_000000001>))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0006412>))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#has_gene_template> <http://purl.obolibrary.org/obo/SO_0001217>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000004168> (amyloid-beta precursor protein)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000004168> "A protein that is a translation product of the human APP gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000004168> "amyloid-beta precursor protein")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000004168> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000005907> (alpha-crystallin A chain)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000005907> "A protein that is a translation product of the human CRYAA gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000005907> "alpha-crystallin A chain")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000005907> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000005908> (alpha-crystallin B chain)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000005908> "A protein that is a translation product of the human CRYAB gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000005908> "alpha-crystallin B chain")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000005908> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000005909> (beta-crystallin A2)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000005909> "A protein that is a translation product of the human CRYBA2 gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000005909> "beta-crystallin A2")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000005909> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000005910> (beta-crystallin A4)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000005910> "A protein that is a translation product of the human CRYBA4 gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000005910> "beta-crystallin A4")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000005910> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000005911> (beta-crystallin B1)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000005911> "A protein that is a translation product of the human CRYBB1 gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000005911> "beta-crystallin B1")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000005911> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000005912> (beta-crystallin B2)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000005912> "A protein that is a translation product of the human CRYBB2 gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000005912> "beta-crystallin B2")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000005912> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000005913> (beta-crystallin B3)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000005913> "A protein that is a translation product of the human CRYBB3 gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000005913> "beta-crystallin B3")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000005913> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000005919> (gamma-crystallin S)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000005919> "A protein that is a translation product of the human CRYGS gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000005919> "gamma-crystallin S")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000005919> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000011118> (neurofilament heavy polypeptide)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000011118> "A protein that is a translation product of the human NEFH gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000011118> "neurofilament heavy polypeptide")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000011118> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000011119> (neurofilament light polypeptide)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000011119> "A protein that is a translation product of the human NEFL gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000011119> "neurofilament light polypeptide")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000011119> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000011120> (neurofilament medium polypeptide)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000011120> "A protein that is a translation product of the human NEFM gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000011120> "neurofilament medium polypeptide")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000011120> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000015322> (alpha-synuclein)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000015322> "A protein that is a translation product of the human SNCA gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000015322> "alpha-synuclein")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000015322> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000016777> (tau-tubulin kinase 1)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000016777> "A protein that is a translation product of the human TTBK1 gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/PR_000016777> "IUPHARobj:2262")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000016777> "tau-tubulin kinase 1")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000016777> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000016778> (tau-tubulin kinase 2)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000016778> "A protein that is a translation product of the human TTBK2 gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> <http://purl.obolibrary.org/obo/PR_000016778> "IUPHARobj:2263")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000016778> "tau-tubulin kinase 2")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000016778> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000016963> (polyubiquitin-C)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000016963> "A tandem-copy polyubiquitin that is a translation product of the human UBC gene or a 1:1 ortholog thereof.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000016963> "polyubiquitin-C")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000016963> <http://purl.obolibrary.org/obo/PR_000036929>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000018263> (amino acid chain)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:JSG") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000018263> "A molecule that consists of amino acid residues (unmodified amino-acid residues and/or modified amino-acid residues) linked by peptide bonds or derivatives of such bonds.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000018263> "amino acid chain")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000018263> <http://purl.obolibrary.org/obo/COB_0000013>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000018263> ObjectMinCardinality(2 <http://purl.obolibrary.org/obo/RO_0020337> <http://purl.obolibrary.org/obo/CHEBI_33708>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000018264> (proteolytic cleavage product)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000018264> "A protein that is produced as the result of proteolytic processing of a longer protein.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000018264> "proteolytic cleavage product")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000018264> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000000001> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000018264> <http://purl.obolibrary.org/obo/PR_000000001>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000018264> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000019036> (amyloid-beta precursor protein proteolytic cleavage product)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000019036> "An amyloid-beta precursor protein that has been processed by proteolytic cleavage.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000019036> "amyloid-beta precursor protein proteolytic cleavage product")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000019036> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000004168> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019036> <http://purl.obolibrary.org/obo/PR_000004168>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019036> <http://purl.obolibrary.org/obo/PR_000018264>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019036> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000019502> (alpha-crystallin A chain proteolytic cleavage product)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000019502> "An alpha-crystallin A chain that has been processed by proteolytic cleavage.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000019502> "alpha-crystallin A chain proteolytic cleavage product")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000019502> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000005907> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019502> <http://purl.obolibrary.org/obo/PR_000005907>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019502> <http://purl.obolibrary.org/obo/PR_000018264>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019502> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000019503> (beta-crystallin A4, initiator methionine removed form)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000019503> "A beta-crystallin A4 that has had the initiator methionine removed.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000019503> "beta-crystallin A4, initiator methionine removed form")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000019503> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000005910> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019503> <http://purl.obolibrary.org/obo/PR_000005910>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019503> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000019504> (beta-crystallin B1, initiator methionine removed form)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000019504> "A beta-crystallin B1 that has had the initiator methionine removed.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000019504> "beta-crystallin B1, initiator methionine removed form")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000019504> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000005911> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019504> <http://purl.obolibrary.org/obo/PR_000005911>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019504> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000019505> (beta-crystallin B1 proteolytic cleavage product)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000019505> "A beta-crystallin B1 that has been processed by proteolytic cleavage.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000019505> "beta-crystallin B1 proteolytic cleavage product")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000019505> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000005911> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019505> <http://purl.obolibrary.org/obo/PR_000005911>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019505> <http://purl.obolibrary.org/obo/PR_000018264>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019505> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002353> <http://purl.obolibrary.org/obo/GO_0016485>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000019506> (beta-crystallin B2, initiator methionine removed form)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000019506> "A beta-crystallin B2 that has had the initiator methionine removed.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000019506> "beta-crystallin B2, initiator methionine removed form")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000019506> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000005912> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019506> <http://purl.obolibrary.org/obo/PR_000005912>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019506> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000019510> (gamma-crystallin S, initiator methionine removed form)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000019510> "A gamma-crystallin S that has had the initiator methionine removed.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000019510> "gamma-crystallin S, initiator methionine removed form")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000019510> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000005919> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019510> <http://purl.obolibrary.org/obo/PR_000005919>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000019510> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000020724> (neurofilament medium polypeptide, initiator methionine removed form)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DNx") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000020724> "A neurofilament medium polypeptide that has had the initiator methionine removed.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000020724> "neurofilament medium polypeptide, initiator methionine removed form")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000020724> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/PR_000011120> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000020724> <http://purl.obolibrary.org/obo/PR_000011120>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000020724> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/pr#lacks_part> <http://purl.obolibrary.org/obo/PR_000021937>))
+
+# Class: <http://purl.obolibrary.org/obo/PR_000021935> (obsolete immature protein part)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000021935> "OBSOLETE. A part of a protein that is removed during the protein maturation process.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000021935> "obsolete immature protein part")
+
+# Class: <http://purl.obolibrary.org/obo/PR_000021937> (initiator methionine)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000021937> "An immature protein part that is the N-terminal most residue.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000021937> "initiator methionine")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000021937> <http://purl.obolibrary.org/obo/SO_0000110>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000036929> (tandem-copy polyubiquitin)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000036929> "A protein that contains multiple tandem copies of the Ubiquitin (Pfam:PF00240) domain within a single amino acid chain.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000036929> "tandem-copy polyubiquitin")
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000036929> <http://purl.obolibrary.org/obo/PR_000000001>)
+
+# Class: <http://purl.obolibrary.org/obo/PR_000050565> (protein aggregate)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "GOC:add") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:ADD") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:DAN") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "PRO:LW") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/PR_000050565> "An object aggregate that is composed primarily of protein constituents whereby gain or loss of an individual constituent will typically not have biological impact (unlike protein-containing complexes).")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/PR_000050565> "protein aggregate")
+EquivalentClasses(<http://purl.obolibrary.org/obo/PR_000050565> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/BFO_0000027> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/PR_000000001>)))
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000050565> <http://purl.obolibrary.org/obo/BFO_0000027>)
+SubClassOf(<http://purl.obolibrary.org/obo/PR_000050565> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000051> <http://purl.obolibrary.org/obo/PR_000000001>))
+
+# Class: <http://purl.obolibrary.org/obo/SO_0000110> (sequence_feature)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "LAMHDI:mb") Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SO:ke") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/SO_0000110> "Any extent of continuous biological sequence.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/SO_0000110> "sequence_feature")
+
+# Class: <http://purl.obolibrary.org/obo/SO_0000704> (gene)
+
+AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SO:immuno_workshop") <http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/SO_0000704> "A region (or regions) that includes all of the sequence elements necessary to encode a functional transcript. A gene may include regulatory regions, transcribed regions and/or other functional sequence regions.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/SO_0000704> "gene")
+SubClassOf(<http://purl.obolibrary.org/obo/SO_0000704> <http://purl.obolibrary.org/obo/SO_0000110>)
+
+# Class: <http://purl.obolibrary.org/obo/SO_0001217> (protein_coding_gene)
+
+AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/SO_0001217> "A gene that codes for an RNA that can be translated into a protein.")
+AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/SO_0001217> "protein_coding_gene")
+SubClassOf(<http://purl.obolibrary.org/obo/SO_0001217> <http://purl.obolibrary.org/obo/SO_0000704>)
+
+
+)

@@ -663,42 +663,42 @@ Declaration(AnnotationProperty(foaf:mbox))
 #   Annotation Properties
 ############################
 
-# Annotation Property: obo:IAO_0000111 (obo:IAO_0000111)
+# Annotation Property: obo:IAO_0000111 (editor preferred term)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000111 obo:IAO_0000122)
 AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000111 obo:iao.owl)
 
-# Annotation Property: obo:IAO_0000115 (obo:IAO_0000115)
+# Annotation Property: obo:IAO_0000115 (definition)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000115 obo:IAO_0000122)
 AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000115 obo:iao.owl)
 
-# Annotation Property: obo:IAO_0000116 (obo:IAO_0000116)
+# Annotation Property: obo:IAO_0000116 (editor note)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000116 obo:IAO_0000122)
 AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000116 obo:iao.owl)
 
-# Annotation Property: obo:IAO_0000117 (obo:IAO_0000117)
+# Annotation Property: obo:IAO_0000117 (term editor)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000117 obo:IAO_0000122)
 AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000117 obo:iao.owl)
 
-# Annotation Property: obo:IAO_0000118 (obo:IAO_0000118)
+# Annotation Property: obo:IAO_0000118 (alternative term)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000118 obo:IAO_0000125)
 AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000118 obo:iao.owl)
 
-# Annotation Property: obo:IAO_0000119 (obo:IAO_0000119)
+# Annotation Property: obo:IAO_0000119 (definition source)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000119 obo:IAO_0000122)
 AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000119 obo:iao.owl)
 
-# Annotation Property: obo:IAO_0000232 (obo:IAO_0000232)
+# Annotation Property: obo:IAO_0000232 (curator note)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000232 obo:IAO_0000122)
 AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000232 obo:iao.owl)
 
-# Annotation Property: obo:IAO_0000412 (obo:IAO_0000412)
+# Annotation Property: obo:IAO_0000412 (imported from)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000412 obo:IAO_0000125)
 AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000412 obo:iao.owl)
@@ -724,12 +724,12 @@ EquivalentObjectProperties(obo:BFO_0000051 <http://www.obofoundry.org/ro/ro.owl#
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000052 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000052 obo:bfo.owl)
 
-# Object Property: obo:BFO_0000054 (obo:BFO_0000054)
+# Object Property: obo:BFO_0000054 (realized in)
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000054 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000054 obo:bfo.owl)
 
-# Object Property: obo:BFO_0000055 (obo:BFO_0000055)
+# Object Property: obo:BFO_0000055 (realizes)
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000055 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000055 obo:bfo.owl)
@@ -746,7 +746,7 @@ AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000057 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000057 obo:bfo.owl)
 EquivalentObjectProperties(obo:BFO_0000057 <http://www.obofoundry.org/ro/ro.owl#has_participant>)
 
-# Object Property: obo:BFO_0000066 (obo:BFO_0000066)
+# Object Property: obo:BFO_0000066 (occurs in)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000066 obo:bfo.owl)
 
@@ -812,7 +812,7 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000178 obo:bfo.owl)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000186 obo:bfo.owl)
 
-# Object Property: obo:IAO_0000136 (obo:IAO_0000136)
+# Object Property: obo:IAO_0000136 (is about)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000136 obo:IAO_0000125)
 AnnotationAssertion(obo:IAO_0000412 obo:IAO_0000136 obo:obi.owl)
@@ -864,11 +864,11 @@ AsymmetricObjectProperty(obo:ND_0004001)
 ObjectPropertyDomain(obo:ND_0004001 obo:OGMS_0000086)
 ObjectPropertyRange(obo:ND_0004001 obo:OGMS_0000031)
 
-# Object Property: obo:RO_0001000 (obo:RO_0001000)
+# Object Property: obo:RO_0001000 (derives from)
 
 EquivalentObjectProperties(obo:RO_0001000 <http://purl.obolibrary.org/obo/pr#derives_from>)
 
-# Object Property: obo:RO_0001025 (obo:RO_0001025)
+# Object Property: obo:RO_0001025 (located in)
 
 EquivalentObjectProperties(obo:RO_0001025 <http://www.obofoundry.org/ro/ro.owl#located_in>)
 
@@ -989,7 +989,7 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000004 obo:bfo.owl)
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000019 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000019 obo:bfo.owl)
 
-# Class: obo:BFO_0000028 (obo:BFO_0000028)
+# Class: obo:BFO_0000028 (three-dimensional spatial region)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000028 obo:bfo.owl)
 
@@ -998,7 +998,7 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000028 obo:bfo.owl)
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000040 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000040 obo:bfo.owl)
 
-# Class: obo:BFO_0000141 (obo:BFO_0000141)
+# Class: obo:BFO_0000141 (immaterial entity)
 
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000141 obo:bfo.owl)
 
@@ -6703,22 +6703,22 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0008063 "Naveed Chaudhry")
 AnnotationAssertion(rdfs:label obo:ND_0008063 "diagnosis of ischemic stroke")
 SubClassOf(obo:ND_0008063 obo:ND_0008034)
 
-# Class: obo:OBI_0000093 (obo:OBI_0000093)
+# Class: obo:OBI_0000093 (patient role)
 
 AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000093 obo:IAO_0000120)
 AnnotationAssertion(obo:IAO_0000412 obo:OBI_0000093 obo:obi.owl)
 
-# Class: obo:OBI_0100026 (obo:OBI_0100026)
+# Class: obo:OBI_0100026 (obsolete organism)
 
 AnnotationAssertion(obo:IAO_0000114 obo:OBI_0100026 obo:IAO_0000121)
 AnnotationAssertion(obo:IAO_0000114 obo:OBI_0100026 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000412 obo:OBI_0100026 obo:obi.owl)
 
-# Class: obo:OGMS_0000031 (obo:OGMS_0000031)
+# Class: obo:OGMS_0000031 (disease)
 
 DisjointClasses(obo:OGMS_0000031 <http://purl.obolibrary.org/obo/ND#normal>)
 
-# Class: obo:OGMS_0000045 (obo:OGMS_0000045)
+# Class: obo:OGMS_0000045 (disorder)
 
 AnnotationAssertion(obo:IAO_0000117 obo:OGMS_0000045 "Alexander P. Cox")
 AnnotationAssertion(rdfs:comment obo:OGMS_0000045 "**** NOTE ****
@@ -6736,7 +6736,7 @@ SubClassOf(obo:OGMS_0000045 ObjectSomeValuesFrom(obo:BFO_0000127 obo:OGMS_000003
 SubClassOf(obo:OGMS_0000045 ObjectSomeValuesFrom(obo:BFO_0000171 obo:OGMS_0000087))
 DisjointClasses(obo:OGMS_0000045 <http://purl.obolibrary.org/obo/ND#normal>)
 
-# Class: obo:OGMS_0000063 (obo:OGMS_0000063)
+# Class: obo:OGMS_0000063 (disease course)
 
 AnnotationAssertion(obo:IAO_0000116 obo:OGMS_0000063 "Why isn't 'disease course' a subclass of 'bodily process'?  There is currently no definition for 'bodily process', but perhaps it is intended to capture only those processes that occur in the body that are \"normal\" or \"non-diseased\".  If this is the intended distinction, it will undoubtedly be very difficult to construct an acceptable definition that will even hold up in most cases.
 
@@ -6744,21 +6744,21 @@ APC")
 SubClassOf(obo:OGMS_0000063 ObjectIntersectionOf(ObjectSomeValuesFrom(obo:BFO_0000055 obo:OGMS_0000031) ObjectAllValuesFrom(obo:BFO_0000055 obo:OGMS_0000031)))
 SubClassOf(obo:OGMS_0000063 ObjectSomeValuesFrom(obo:BFO_0000057 obo:OGMS_0000087))
 
-# Class: obo:OGMS_0000073 (obo:OGMS_0000073)
+# Class: obo:OGMS_0000073 (diagnosis)
 
 SubClassOf(obo:OGMS_0000073 ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#is_about> ObjectIntersectionOf(obo:OBI_0100026 ObjectSomeValuesFrom(obo:BFO_0000087 obo:OBI_0000093) ObjectSomeValuesFrom(obo:BFO_0000158 obo:OGMS_0000031))))
 
-# Class: obo:OGMS_0000086 (obo:OGMS_0000086)
+# Class: obo:OGMS_0000086 (syndrome)
 
 DisjointClasses(obo:OGMS_0000086 <http://purl.obolibrary.org/obo/ND#normal>)
 
-# Class: obo:OGMS_0000087 (obo:OGMS_0000087)
+# Class: obo:OGMS_0000087 (extended organism)
 
 AnnotationAssertion(rdfs:comment obo:OGMS_0000087 "Move 'extended organism' a subclass of OBI:organism.
 
 Alexander P. Cox")
 
-# Class: obo:PR_000000001 (obo:PR_000000001)
+# Class: obo:PR_000000001 (protein)
 
 AnnotationAssertion(obo:IAO_0000412 obo:PR_000000001 obo:pr.owl)
 
