@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+<?xml version='1.0' encoding='UTF-8'?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="public">
   <group id="odk-managed-catalog" prefer="public">
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/bfo_import.owl" uri="imports/bfo_import.owl"/>
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/fma_import.owl" uri="imports/fma_import.owl"/>
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/iao_import.owl" uri="imports/iao_import.owl"/>
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/ncbitaxon_import.owl" uri="imports/ncbitaxon_import.owl"/>
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/obi_import.owl" uri="imports/obi_import.owl"/>
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/ogms_import.owl" uri="imports/ogms_import.owl"/>
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/pr_import.owl" uri="imports/pr_import.owl"/>
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/ro_import.owl" uri="imports/ro_import.owl"/>
-    <uri name="http://purl.obolibrary.org/obo/nd/imports/uberon_import.owl" uri="imports/uberon_import.owl"/>
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/bfo_import.owl" uri="imports/bfo_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/fma_import.owl" uri="imports/fma_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/iao_import.owl" uri="imports/iao_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/ncbitaxon_import.owl" uri="imports/ncbitaxon_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/obi_import.owl" uri="imports/obi_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/ogms_import.owl" uri="imports/ogms_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/pr_import.owl" uri="imports/pr_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/ro_import.owl" uri="imports/ro_import.owl" />
+    <uri name="http://purl.obolibrary.org/obo/nd/imports/uberon_import.owl" uri="imports/uberon_import.owl" />
   </group>
 </catalog>

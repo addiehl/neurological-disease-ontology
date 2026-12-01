@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                0f6ac66372fd941d4780eeec1e2e99ad4edcf2e59468bf473c344f1b22fc0470
+CONFIG_HASH=                949a0c9188cab9725105fdb9e2e0b5321f9a2900da3fed644436da6957efb5e5
 
 
 # ----------------------------------------
@@ -417,21 +417,22 @@ $(IMPORTDIR)/%_import.owl: $(MIRRORDIR)/%.owl $(IMPORTDIR)/%_terms.txt \
 
 .PRECIOUS: $(IMPORTDIR)/%_import.owl
 
-## Module for ontology: fma (slme)
+## Module for ontology: fma (filter)
 ifeq ($(IMP_LARGE),true)
 $(IMPORTDIR)/fma_import.owl: $(MIRRORDIR)/fma.owl $(IMPORTDIR)/fma_terms.txt $(IMPORTSEED) | all_robot_plugins
 	$(ROBOT) annotate --input $< --remove-annotations \
 		 odk:normalize --add-source true \
 		 extract --term-file $(IMPORTDIR)/fma_terms.txt $(T_IMPORTSEED) \
-		         --copy-ontology-annotations true --force true \
-		         --individuals include \
-		         --method BOT \
+		         --copy-ontology-annotations true --force true --method BOT \
+		 remove --axioms external --preserve-structure false --trim false \
+		        --base-iri http://purl.obolibrary.org/obo/FMA_ \
+		        --base-iri http://purl.org/sig/ont/fma/ \
 		 remove $(foreach p, $(ANNOTATION_PROPERTIES), --term $(p)) \
 		        --term rdfs:label \
 		        --term IAO:0000115 \
 		        --term OMO:0002000 \
 		        --term-file $(IMPORTDIR)/fma_terms.txt $(T_IMPORTSEED) \
-		        --select complement --select annotation-properties \
+		        --select complement \
 		 odk:normalize --base-iri http://purl.obolibrary.org/obo \
 		               --subset-decls true --synonym-decls true \
 		 repair --merge-axiom-annotations true \
@@ -496,7 +497,7 @@ ifeq ($(MIR),true)
 .PHONY: mirror-bfo
 .PRECIOUS: $(MIRRORDIR)/bfo.owl
 mirror-bfo: | $(TMPDIR)
-	curl -L $(OBOBASE)/bfo.owl --create-dirs -o $(TMPDIR)/bfo-download.owl --retry 4 --max-time 200 && \
+	curl -L $(OBOBASE)/bfo.owl --create-dirs -o $(TMPDIR)/bfo-download.owl --retry 4 --max-time 3600 && \
 	$(ROBOT) convert -i $(TMPDIR)/bfo-download.owl -o $(TMPDIR)/$@.owl
 
 
@@ -504,9 +505,8 @@ mirror-bfo: | $(TMPDIR)
 .PHONY: mirror-fma
 .PRECIOUS: $(MIRRORDIR)/fma.owl
 ifeq ($(IMP_LARGE),true)
-mirror-fma: | $(TMPDIR)
-	curl -L $(OBOBASE)/fma.owl --create-dirs -o $(TMPDIR)/fma-download.owl --retry 4 --max-time 200 && \
-	$(ROBOT) convert -i $(TMPDIR)/fma-download.owl -o $(TMPDIR)/$@.owl
+$(MIRRORDIR)/fma.owl: 
+	echo "ERROR: You have configured your default mirror type to be custom; this behavior needs to be overwritten in nd.Makefile!" && false
 endif
 
 
@@ -514,7 +514,7 @@ endif
 .PHONY: mirror-iao
 .PRECIOUS: $(MIRRORDIR)/iao.owl
 mirror-iao: | $(TMPDIR)
-	curl -L $(OBOBASE)/iao.owl --create-dirs -o $(TMPDIR)/iao-download.owl --retry 4 --max-time 200 && \
+	curl -L $(OBOBASE)/iao.owl --create-dirs -o $(TMPDIR)/iao-download.owl --retry 4 --max-time 3600 && \
 	$(ROBOT) convert -i $(TMPDIR)/iao-download.owl -o $(TMPDIR)/$@.owl
 
 
@@ -529,7 +529,7 @@ mirror-ncbitaxon: | $(TMPDIR)
 .PHONY: mirror-obi
 .PRECIOUS: $(MIRRORDIR)/obi.owl
 mirror-obi: | $(TMPDIR)
-	curl -L $(OBOBASE)/obi.owl --create-dirs -o $(TMPDIR)/obi-download.owl --retry 4 --max-time 200 && \
+	curl -L $(OBOBASE)/obi.owl --create-dirs -o $(TMPDIR)/obi-download.owl --retry 4 --max-time 3600 && \
 	$(ROBOT) convert -i $(TMPDIR)/obi-download.owl -o $(TMPDIR)/$@.owl
 
 
@@ -537,7 +537,7 @@ mirror-obi: | $(TMPDIR)
 .PHONY: mirror-ogms
 .PRECIOUS: $(MIRRORDIR)/ogms.owl
 mirror-ogms: | $(TMPDIR)
-	curl -L $(OBOBASE)/ogms.owl --create-dirs -o $(TMPDIR)/ogms-download.owl --retry 4 --max-time 200 && \
+	curl -L $(OBOBASE)/ogms.owl --create-dirs -o $(TMPDIR)/ogms-download.owl --retry 4 --max-time 3600 && \
 	$(ROBOT) convert -i $(TMPDIR)/ogms-download.owl -o $(TMPDIR)/$@.owl
 
 
@@ -546,7 +546,7 @@ mirror-ogms: | $(TMPDIR)
 .PRECIOUS: $(MIRRORDIR)/pr.owl
 ifeq ($(IMP_LARGE),true)
 mirror-pr: | $(TMPDIR)
-	curl -L $(OBOBASE)/pr.owl --create-dirs -o $(TMPDIR)/pr-download.owl --retry 4 --max-time 200 && \
+	curl -L $(OBOBASE)/pr.owl --create-dirs -o $(TMPDIR)/pr-download.owl --retry 4 --max-time 3600 && \
 	$(ROBOT) convert -i $(TMPDIR)/pr-download.owl -o $(TMPDIR)/$@.owl
 endif
 
@@ -555,7 +555,7 @@ endif
 .PHONY: mirror-ro
 .PRECIOUS: $(MIRRORDIR)/ro.owl
 mirror-ro: | $(TMPDIR)
-	curl -L $(OBOBASE)/ro.owl --create-dirs -o $(TMPDIR)/ro-download.owl --retry 4 --max-time 200 && \
+	curl -L $(OBOBASE)/ro.owl --create-dirs -o $(TMPDIR)/ro-download.owl --retry 4 --max-time 3600 && \
 	$(ROBOT) convert -i $(TMPDIR)/ro-download.owl -o $(TMPDIR)/$@.owl
 
 
@@ -563,7 +563,7 @@ mirror-ro: | $(TMPDIR)
 .PHONY: mirror-uberon
 .PRECIOUS: $(MIRRORDIR)/uberon.owl
 mirror-uberon: | $(TMPDIR)
-	curl -L $(OBOBASE)/uberon.owl --create-dirs -o $(TMPDIR)/uberon-download.owl --retry 4 --max-time 200 && \
+	curl -L $(OBOBASE)/uberon.owl --create-dirs -o $(TMPDIR)/uberon-download.owl --retry 4 --max-time 3600 && \
 	$(ROBOT) convert -i $(TMPDIR)/uberon-download.owl -o $(TMPDIR)/$@.owl
 
 
