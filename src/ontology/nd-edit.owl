@@ -1014,85 +1014,84 @@ EquivalentClasses(obo:CARO_0000006 obo:FMA_67165)
 
 AnnotationAssertion(obo:IAO_0000412 obo:CHEBI_33708 obo:pr.owl)
 
-# Class: obo:FMA_242199 (obo:FMA_242199)
+# Class: obo:FMA_242199 (Cortex of frontal lobe)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_242199 obo:fma.owl)
 
-# Class: obo:FMA_242789 (obo:FMA_242789)
+# Class: obo:FMA_242789 (Region of ventricular system of neuraxis)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_242789 obo:fma.owl)
-SubClassOf(obo:FMA_242789 obo:BFO_0000028)
 
-# Class: obo:FMA_256237 (obo:FMA_256237)
+# Class: obo:FMA_256237 (Segment of neuraxis)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_256237 obo:fma.owl)
 SubClassOf(obo:FMA_256237 obo:BFO_0000040)
 
-# Class: obo:FMA_50801 (obo:FMA_50801)
+# Class: obo:FMA_50801 (Brain)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_50801 obo:fma.owl)
 
-# Class: obo:FMA_61775 (obo:FMA_61775)
+# Class: obo:FMA_61775 (Physical anatomical entity)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_61775 obo:fma.owl)
 
-# Class: obo:FMA_61824 (obo:FMA_61824)
+# Class: obo:FMA_61824 (Frontal lobe)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_61824 obo:fma.owl)
 
-# Class: obo:FMA_62907 (obo:FMA_62907)
+# Class: obo:FMA_62907 (Substantia nigra pars compacta)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_62907 obo:fma.owl)
 
-# Class: obo:FMA_62955 (obo:FMA_62955)
+# Class: obo:FMA_62955 (Anatomical entity)
 
 SubClassOf(obo:FMA_62955 obo:BFO_0000004)
 
-# Class: obo:FMA_67112 (obo:FMA_67112)
+# Class: obo:FMA_67112 (Immaterial anatomical entity)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_67112 obo:fma.owl)
 SubClassOf(obo:FMA_67112 obo:BFO_0000141)
 
-# Class: obo:FMA_67135 (obo:FMA_67135)
+# Class: obo:FMA_67135 (Postnatal anatomical structure)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_67135 obo:fma.owl)
 
-# Class: obo:FMA_67165 (obo:FMA_67165)
+# Class: obo:FMA_67165 (Material anatomical entity)
 
 AnnotationAssertion(obo:IAO_0000412 obo:FMA_67165 obo:fma.owl)
 SubClassOf(obo:FMA_67165 obo:BFO_0000040)
 SubClassOf(obo:FMA_67165 obo:FMA_61775)
 
-# Class: obo:IAO_0000005 (obo:IAO_0000005)
+# Class: obo:IAO_0000005 (objective specification)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000005 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000005 obo:IAO_0000125)
 AnnotationAssertion(obo:IAO_0000412 obo:IAO_0000005 obo:obi.owl)
 
-# Class: obo:IAO_0000007 (obo:IAO_0000007)
+# Class: obo:IAO_0000007 (action specification)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000007 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000007 obo:IAO_0000123)
 AnnotationAssertion(obo:IAO_0000412 obo:IAO_0000007 obo:obi.owl)
 
-# Class: obo:IAO_0000033 (obo:IAO_0000033)
+# Class: obo:IAO_0000033 (directive information entity)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000033 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000033 obo:IAO_0000123)
 AnnotationAssertion(obo:IAO_0000412 obo:IAO_0000033 obo:iao.owl)
 AnnotationAssertion(obo:IAO_0000412 obo:IAO_0000033 obo:obi.owl)
 
-# Class: obo:NCBITaxon_10239 (obo:NCBITaxon_10239)
+# Class: obo:NCBITaxon_10239 (Viruses)
 
 AnnotationAssertion(obo:IAO_0000412 obo:NCBITaxon_10239 obo:ncbitaxon.owl)
 AnnotationAssertion(obo:IAO_0000412 obo:NCBITaxon_10239 obo:obi.owl)
 
-# Class: obo:NCBITaxon_2 (obo:NCBITaxon_2)
+# Class: obo:NCBITaxon_2 (Bacteria)
 
 AnnotationAssertion(obo:IAO_0000412 obo:NCBITaxon_2 obo:ncbitaxon.owl)
 AnnotationAssertion(obo:IAO_0000412 obo:NCBITaxon_2 obo:obi.owl)
 
-# Class: obo:NCBITaxon_9606 (obo:NCBITaxon_9606)
+# Class: obo:NCBITaxon_9606 (Homo sapiens)
 
 AnnotationAssertion(obo:IAO_0000412 obo:NCBITaxon_9606 obo:ncbitaxon.owl)
 AnnotationAssertion(obo:IAO_0000412 obo:NCBITaxon_9606 obo:obi.owl)
