@@ -37,5 +37,10 @@ import_group:
     - id: pr
       is_large: true
     - id: ro
+    # ND does not use UBERON terms yet; imports/uberon_terms.txt lists the ones
+    # wanted. "filter" keeps only those; the default module was 14 MB.
     - id: uberon
+      module_type: filter
+      base_iris:
+        - http://purl.obolibrary.org/obo/UBERON_
 robot_java_args: '-Xmx16G'
