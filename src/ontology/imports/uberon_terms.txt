@@ -13,4 +13,6 @@ UBERON:0009835 ## neuron
 UBERON:0004657 ## neural tissue
 UBERON:0001013 ## adipose tissue
 UBERON:0002495 ## neural lobe
-
+UBERON:0016525 ## frontal lobe
+UBERON:0001965 ## substantia nigra pars compacta
+UBERON:0001870 ## frontal cortex

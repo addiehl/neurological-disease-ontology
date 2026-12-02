@@ -10,7 +10,7 @@
 # More information: https://github.com/INCATools/ontology-development-kit/
 
 # Fingerprint of the configuration file when this Makefile was last generated
-CONFIG_HASH=                7acc8c57e3d72572c68eeca535878e90ad60aa3b135230d772d48d32a00dd979
+CONFIG_HASH=                7db4ccc24c2b9ad8360a98afe6bbfbe44bd7c77121d6cd1513fe759f47c3550b
 
 
 # ----------------------------------------
@@ -187,7 +187,7 @@ all_main: $(MAIN_FILES)
 # ----------------------------------------
 
 
-IMPORTS =  bfo fma iao ncbitaxon obi ogms pr ro uberon
+IMPORTS =  bfo iao ncbitaxon obi ogms pr ro uberon
 
 IMPORT_ROOTS = $(patsubst %, $(IMPORTDIR)/%_import, $(IMPORTS))
 IMPORT_OWL_FILES = $(foreach n,$(IMPORT_ROOTS), $(n).owl)
@@ -417,28 +417,6 @@ $(IMPORTDIR)/%_import.owl: $(MIRRORDIR)/%.owl $(IMPORTDIR)/%_terms.txt \
 
 .PRECIOUS: $(IMPORTDIR)/%_import.owl
 
-## Module for ontology: fma (filter)
-ifeq ($(IMP_LARGE),true)
-$(IMPORTDIR)/fma_import.owl: $(MIRRORDIR)/fma.owl $(IMPORTDIR)/fma_terms.txt $(IMPORTSEED) | all_robot_plugins
-	$(ROBOT) annotate --input $< --remove-annotations \
-		 odk:normalize --add-source true \
-		 extract --term-file $(IMPORTDIR)/fma_terms.txt $(T_IMPORTSEED) \
-		         --copy-ontology-annotations true --force true --method BOT \
-		 remove --axioms external --preserve-structure false --trim false \
-		        --base-iri http://purl.obolibrary.org/obo/FMA_ \
-		        --base-iri http://purl.org/sig/ont/fma/ \
-		 remove $(foreach p, $(ANNOTATION_PROPERTIES), --term $(p)) \
-		        --term rdfs:label \
-		        --term IAO:0000115 \
-		        --term OMO:0002000 \
-		        --term-file $(IMPORTDIR)/fma_terms.txt $(T_IMPORTSEED) \
-		        --select complement \
-		 odk:normalize --base-iri http://purl.obolibrary.org/obo \
-		               --subset-decls true --synonym-decls true \
-		 repair --merge-axiom-annotations true \
-		 $(ANNOTATE_CONVERT_FILE)
-endif # IMP_LARGE=true
-
 ## Module for ontology: pr (slme)
 ifeq ($(IMP_LARGE),true)
 $(IMPORTDIR)/pr_import.owl: $(MIRRORDIR)/pr.owl $(IMPORTDIR)/pr_terms.txt $(IMPORTSEED) | all_robot_plugins
@@ -518,15 +496,6 @@ ifeq ($(MIR),true)
 mirror-bfo: | $(TMPDIR)
 	curl -L $(OBOBASE)/bfo.owl --create-dirs -o $(TMPDIR)/bfo-download.owl --retry 4 --max-time 3600 && \
 	$(ROBOT) convert -i $(TMPDIR)/bfo-download.owl -o $(TMPDIR)/$@.owl
-
-
-## ONTOLOGY: fma
-.PHONY: mirror-fma
-.PRECIOUS: $(MIRRORDIR)/fma.owl
-ifeq ($(IMP_LARGE),true)
-$(MIRRORDIR)/fma.owl: 
-	echo "ERROR: You have configured your default mirror type to be custom; this behavior needs to be overwritten in nd.Makefile!" && false
-endif
 
 
 ## ONTOLOGY: iao
