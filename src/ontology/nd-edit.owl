@@ -641,12 +641,6 @@ Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#lacks>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#possibly_indicates>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#probably_indicates>))
 Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#warrants>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/pr#derives_from>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/pr#part_of>))
-Declaration(ObjectProperty(<http://www.obofoundry.org/ro/ro.owl#has_part>))
-Declaration(ObjectProperty(<http://www.obofoundry.org/ro/ro.owl#has_participant>))
-Declaration(ObjectProperty(<http://www.obofoundry.org/ro/ro.owl#located_in>))
-Declaration(ObjectProperty(<http://www.obofoundry.org/ro/ro.owl#part_of>))
 Declaration(AnnotationProperty(obo:IAO_0000411))
 Declaration(AnnotationProperty(obo:communityPrefLabel))
 Declaration(AnnotationProperty(obo:synonym))
@@ -711,13 +705,10 @@ AnnotationAssertion(rdfs:isDefinedBy obo:IAO_0000412 obo:iao.owl)
 # Object Property: obo:BFO_0000050 (part of)
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000050 obo:obi.owl)
-EquivalentObjectProperties(obo:BFO_0000050 <http://purl.obolibrary.org/obo/pr#part_of>)
-EquivalentObjectProperties(obo:BFO_0000050 <http://www.obofoundry.org/ro/ro.owl#part_of>)
 
 # Object Property: obo:BFO_0000051 (has part)
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000051 obo:obi.owl)
-EquivalentObjectProperties(obo:BFO_0000051 <http://www.obofoundry.org/ro/ro.owl#has_part>)
 
 # Object Property: obo:BFO_0000052 (obo:BFO_0000052)
 
@@ -744,7 +735,6 @@ EquivalentObjectProperties(obo:BFO_0000056 obo:RO_0000056)
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000057 obo:obi.owl)
 AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000057 obo:bfo.owl)
-EquivalentObjectProperties(obo:BFO_0000057 <http://www.obofoundry.org/ro/ro.owl#has_participant>)
 
 # Object Property: obo:BFO_0000066 (occurs in)
 
@@ -864,14 +854,6 @@ AsymmetricObjectProperty(obo:ND_0004001)
 ObjectPropertyDomain(obo:ND_0004001 obo:OGMS_0000086)
 ObjectPropertyRange(obo:ND_0004001 obo:OGMS_0000031)
 
-# Object Property: obo:RO_0001000 (derives from)
-
-EquivalentObjectProperties(obo:RO_0001000 <http://purl.obolibrary.org/obo/pr#derives_from>)
-
-# Object Property: obo:RO_0001025 (located in)
-
-EquivalentObjectProperties(obo:RO_0001025 <http://www.obofoundry.org/ro/ro.owl#located_in>)
-
 # Object Property: <http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion> (has diagnostic criterion)
 
 AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion> "A has diagnostic criterion B = B is either a necessary, sufficient, or partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.")
@@ -960,18 +942,6 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#warrants> "war
 SubObjectPropertyOf(<http://purl.obolibrary.org/obo/ND#warrants> <http://purl.obolibrary.org/obo/ND#is_about>)
 ObjectPropertyDomain(<http://purl.obolibrary.org/obo/ND#warrants> obo:ND_0001100)
 ObjectPropertyRange(<http://purl.obolibrary.org/obo/ND#warrants> obo:OGMS_0000073)
-
-# Object Property: <http://purl.obolibrary.org/obo/pr#derives_from> (<http://purl.obolibrary.org/obo/pr#derives_from>)
-
-AnnotationAssertion(obo:IAO_0000412 <http://purl.obolibrary.org/obo/pr#derives_from> obo:pr.owl)
-
-# Object Property: <http://purl.obolibrary.org/obo/pr#part_of> (<http://purl.obolibrary.org/obo/pr#part_of>)
-
-AnnotationAssertion(obo:IAO_0000412 <http://purl.obolibrary.org/obo/pr#part_of> obo:pr.owl)
-
-# Object Property: <http://www.obofoundry.org/ro/ro.owl#part_of> (<http://www.obofoundry.org/ro/ro.owl#part_of>)
-
-TransitiveObjectProperty(<http://www.obofoundry.org/ro/ro.owl#part_of>)
 
 
 
@@ -5544,7 +5514,7 @@ It is believed that Lewy bodies represent an aggresome response in the cell.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0005505 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0005505 "WEB:http://en.wikipedia.org/wiki/Lewy_body@2012-08-15")
 AnnotationAssertion(rdfs:label obo:ND_0005505 "Lewy body")
-EquivalentClasses(obo:ND_0005505 ObjectIntersectionOf(obo:ND_0005509 ObjectUnionOf(ObjectSomeValuesFrom(<http://www.obofoundry.org/ro/ro.owl#has_part> obo:ND_0005019) ObjectSomeValuesFrom(<http://www.obofoundry.org/ro/ro.owl#has_part> obo:ND_0005026) ObjectSomeValuesFrom(<http://www.obofoundry.org/ro/ro.owl#has_part> obo:ND_0005029) ObjectSomeValuesFrom(<http://www.obofoundry.org/ro/ro.owl#has_part> obo:ND_0005032)) ObjectSomeValuesFrom(<http://www.obofoundry.org/ro/ro.owl#has_part> obo:ND_0005023)))
+EquivalentClasses(obo:ND_0005505 ObjectIntersectionOf(obo:ND_0005509 ObjectUnionOf(ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005019) ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005026) ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005029) ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005032)) ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005023)))
 SubClassOf(obo:ND_0005505 obo:ND_0005509)
 
 # Class: obo:ND_0005506 (classical Lewy body)
@@ -5614,8 +5584,8 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0005511 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0005511 "http://groups.molbiosci.northwestern.edu/holmgren/Glossary/Definitions/Def-P/protein_aggregate.html")
 AnnotationAssertion(rdfs:label obo:ND_0005511 "protein aggregate")
 SubClassOf(obo:ND_0005511 obo:BFO_0000040)
+SubClassOf(obo:ND_0005511 ObjectSomeValuesFrom(obo:BFO_0000051 obo:ND_0005018))
 SubClassOf(obo:ND_0005511 ObjectSomeValuesFrom(obo:BFO_0000127 obo:ND_0000152))
-SubClassOf(obo:ND_0005511 ObjectSomeValuesFrom(<http://www.obofoundry.org/ro/ro.owl#has_part> obo:ND_0005018))
 
 # Class: obo:ND_0006000 (neurodegeneration)
 
