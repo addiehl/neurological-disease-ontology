@@ -87,9 +87,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Diseases of any component of the brain (including the cerebral hemispheres, diencephalon, brain stem, and cerebellum) or the spinal cord."
+          "val" : "Central nervous system disease is a neurological disease that affects the central nervous system."
         },
-        "comments" : [ "A neurological disease realized by processes which are manifested in the central nervous system of an organism OR for whichthe disorder is located in/part of CNS.\n\nOne problem: does this mean ALL processes, how is relavence decided?" ],
+        "comments" : [ "A neurological disease realized by processes which are manifested in the central nervous system of an organism OR for whichthe disorder is located in/part of CNS.\n\nOne problem: does this mean ALL processes, how is relavence decided?", "Diseases of any component of the brain (including the cerebral hemispheres, diencephalon, brain stem, and cerebellum) or the spinal cord." ],
         "xrefs" : [ {
           "val" : "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?field=uid&term=D002493"
         } ],
@@ -113,8 +113,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Diseases of the peripheral nerves external to the brain and spinal cord, which includes diseases of the nerve roots, ganglia, plexi, autonomic nerves, sensory nerves, and motor nerves.\nDonat Sule"
+          "val" : "A peripheral nervous system disease is a neurological disease that affects the peripheral nervous system."
         },
+        "comments" : [ "Diseases of the peripheral nerves external to the brain and spinal cord, which includes diseases of the nerve roots, ganglia, plexi, autonomic nerves, sensory nerves, and motor nerves.\nDonat Sule" ],
         "xrefs" : [ {
           "val" : "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi"
         } ],
@@ -148,9 +149,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "a descriptive term for a collection of symptoms that can be caused by a number of disorders that affect the brain. People with dementia have significantly impaired intellectual functioning that interferes with normal activities and relationships. They also lose their ability to solve problems and maintain emotional control, and they may experience personality changes and behavioral problems, such as agitation, delusions, and hallucinations. While memory loss is a common symptom of dementia, memory loss by itself does not mean that a person has dementia."
+          "val" : "Dementia is a neurological disease where at least two cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia."
         },
-        "comments" : [ "Check Kinga's slides for all 6 domains of cognitive function!\n\n*** UPDATE ***\n\nThere were 8 domains listed in the slides: \n\nMemory\nLanguage\nPerceptual skills\nAttention\nConstructive abilities\nOrientation\nProblem solving\nFunctional abilities\n\n*** CHANGE COGNITIVE DEFICITS IN ALL INSTANCES OF DEMENTIA TO WHATEVER LIST IS USED IN THIS DEFINITION ***\nUpdate: I think that all affected definitions have been changed, but this should be rechecked. (Alex Cox)" ],
+        "comments" : [ "An acquired organic mental disorder with loss of intellectual abilities of sufficient severity to interfere with social or occupational functioning. The dysfunction is multifaceted and involves memory, behavior, personality, judgment, attention, spatial relations, language, abstract thought, and other executive functions. The intellectual decline is usually progressive, and initially spares the level of consciousness.", "Check Kinga's slides for all 6 domains of cognitive function!\n\n*** UPDATE ***\n\nThere were 8 domains listed in the slides: \n\nMemory\nLanguage\nPerceptual skills\nAttention\nConstructive abilities\nOrientation\nProblem solving\nFunctional abilities\n\n*** CHANGE COGNITIVE DEFICITS IN ALL INSTANCES OF DEMENTIA TO WHATEVER LIST IS USED IN THIS DEFINITION ***\nUpdate: I think that all affected definitions have been changed, but this should be rechecked. (Alex Cox)", "a descriptive term for a collection of symptoms that can be caused by a number of disorders that affect the brain. People with dementia have significantly impaired intellectual functioning that interferes with normal activities and relationships. They also lose their ability to solve problems and maintain emotional control, and they may experience personality changes and behavioral problems, such as agitation, delusions, and hallucinations. While memory loss is a common symptom of dementia, memory loss by itself does not mean that a person has dementia." ],
         "xrefs" : [ {
           "val" : "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?field=uid&term=D003704"
         } ],
@@ -171,7 +172,7 @@
           "val" : "dementia disease"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "http://www.ninds.nih.gov/disorders/dementias/dementia.htm "
+          "val" : "http://www.ninds.nih.gov/disorders/dementias/dementia.htm"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "Should the logical definition for this class be simply:\ndisease and ('results in' some dementia)\ninstead?\n\nAlexander P. Cox"
@@ -186,11 +187,10 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Diseases of the parasympathetic or sympathetic divisions of the AUTONOMIC NERVOUS SYSTEM; which has components located in the CENTRAL NERVOUS SYSTEM and PERIPHERAL NERVOUS SYSTEM. Autonomic dysfunction may be associated with HYPOTHALAMIC DISEASES; BRAIN STEM disorders; SPINAL CORD DISEASES; and PERIPHERAL NERVOUS SYSTEM DISEASES. Manifestations include impairments of vegetative functions including the maintenance of BLOOD PRESSURE; HEART RATE; pupil function; SWEATING; REPRODUCTIVE AND URINARY PHYSIOLOGY; and DIGESTION."
+          "val" : "An autonomic nervous system disease is a neurological disease that affects the autonomic nervous system."
         },
+        "comments" : [ "Diseases of the parasympathetic or sympathetic divisions of the AUTONOMIC NERVOUS SYSTEM; which has components located in the CENTRAL NERVOUS SYSTEM and PERIPHERAL NERVOUS SYSTEM. Autonomic dysfunction may be associated with HYPOTHALAMIC DISEASES; BRAIN STEM disorders; SPINAL CORD DISEASES; and PERIPHERAL NERVOUS SYSTEM DISEASES. Manifestations include impairments of vegetative functions including the maintenance of BLOOD PRESSURE; HEART RATE; pupil function; SWEATING; REPRODUCTIVE AND URINARY PHYSIOLOGY; and DIGESTION." ],
         "xrefs" : [ {
-          "val" : "birnlex_12579"
-        }, {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12579"
         } ],
         "basicPropertyValues" : [ {
@@ -204,7 +204,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A disease of the enteric nervous system (which directly controls the gastrointestinal system).\n\n"
+          "val" : "A disease of the enteric nervous system (which directly controls the gastrointestinal system)."
         },
         "comments" : [ "This term is not included in the NIF-Dysfunction ontology, but is a plausible sister class of both 'sympathetic nervous system disease' and 'parasympathetic nervous system disease'." ],
         "basicPropertyValues" : [ {
@@ -243,7 +243,7 @@
         "definition" : {
           "val" : "HIV related dementia is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by an HIV infection."
         },
-        "comments" : [ "change label to 'HIV related dementia'" ],
+        "comments" : [ "AIDS is primarily an immune system disorder caused by the human immunodeficiency virus (HIV), but it can also affect the nervous system. HIV does not appear to directly invade nerve cells but it jeopardizes their health and function, causing symptoms such as confusion, forgetfulness, behavioral changes, severe headaches, progressive weakness, loss of sensation in the arms and legs, stroke, cognitive motor impairment, or damage to the peripheral nerves. Other complications that can occur as a result of HIV infection or the drugs used to treat it include pain, seizures, shingles, spinal cord problems, lack of coordination, difficult or painful swallowing, anxiety disorder, depression, fever, vision loss, gait disorders, destruction of brain tissue, and coma. Other AIDS-related nervous system disorders may be caused by certain cancers or by illnesses that would not otherwise affect people with healthy immune systems. Among the most common neurological complications are: AIDS dementia complex, causing symptoms such as encephalitis (inflammation of the brain), behavioral changes, and a gradual decline in cognitive function; central nervous system lymphomas, cancerous tumors that either begin in the brain or result from a cancer that has spread from another site in the body; cryptococcal meningitis; cytomegalovirus infections; herpes virus infections; neuropathy; neurosyphilis; progressive multifocal leukoencephalopathy (PML); and psychological and neuropsychiatric disorders.", "change label to 'HIV related dementia'" ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
@@ -261,9 +261,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Huntington disease (HD) is a devastating disorder that destroys nerve cells (neurons) in parts of the brain. It also lowers levels of chemicals called neurotransmitters that carry signals in the brain. Loss of these cells and neurotransmitters causes uncontrolled movements, loss of mental abilities, and changes in personality, emotional state, or behavior. Mental, emotional, or behavioral decline severe enough to interfere with the ability to carry out everyday activities is known as dementia. "
+          "val" : "Dementia associated with Huntingtons disease is Huntingtons disease that results in dementia."
         },
-        "comments" : [ "*** DOUBLE-CHECK THIS LABEL ***" ],
+        "comments" : [ "*** DOUBLE-CHECK THIS LABEL ***", "Huntington disease (HD) is a devastating disorder that destroys nerve cells (neurons) in parts of the brain. It also lowers levels of chemicals called neurotransmitters that carry signals in the brain. Loss of these cells and neurotransmitters causes uncontrolled movements, loss of mental abilities, and changes in personality, emotional state, or behavior. Mental, emotional, or behavioral decline severe enough to interfere with the ability to carry out everyday activities is known as dementia." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
@@ -409,7 +409,7 @@
           "val" : "http://en.wikipedia.org/wiki/Familial_dysautonomia"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "http://www.ninds.nih.gov/disorders/dysautonomia/dysautonomia.htm\n"
+          "val" : "http://www.ninds.nih.gov/disorders/dysautonomia/dysautonomia.htm"
         } ]
       }
     }, {
@@ -436,7 +436,7 @@
         "definition" : {
           "val" : "Type II complex regional pain syndrome.  It does have evidence of obvious nerve damage."
         },
-        "comments" : [ "consider merging with Synonym(s):   Reflex Sympathetic Dystrophy Syndrome, Causalgia (source http://www.ninds.nih.gov/disorders/reflex_sympathetic_dystrophy/reflex_sympathetic_dystrophy.htm)\n" ],
+        "comments" : [ "consider merging with Synonym(s):   Reflex Sympathetic Dystrophy Syndrome, Causalgia (source http://www.ninds.nih.gov/disorders/reflex_sympathetic_dystrophy/reflex_sympathetic_dystrophy.htm)" ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12584"
         } ],
@@ -513,7 +513,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "one of the most common inherited neurological disorders, affecting approximately 1 in 2,500 people in the United States.  CMT,  also known as hereditary motor and sensory neuropathy (HMSN) or peroneal muscular atrophy, comprises a group of disorders caused by mutations in genes that affect the normal function of the peripheral nerves.  The peripheral nerves lie outside the brain and spinal cord and supply the muscles and sensory organs in the limbs.  A typical feature includes weakness of the foot and lower leg muscles, which may result in foot drop and a high-stepped gait with frequent tripping or falls. Foot deformities, such as high arches and hammertoes (a condition in which the middle joint of a toe bends upwards), are also characteristic due to weakness of the small muscles in the feet.\n"
+          "val" : "one of the most common inherited neurological disorders, affecting approximately 1 in 2,500 people in the United States.  CMT,  also known as hereditary motor and sensory neuropathy (HMSN) or peroneal muscular atrophy, comprises a group of disorders caused by mutations in genes that affect the normal function of the peripheral nerves.  The peripheral nerves lie outside the brain and spinal cord and supply the muscles and sensory organs in the limbs.  A typical feature includes weakness of the foot and lower leg muscles, which may result in foot drop and a high-stepped gait with frequent tripping or falls. Foot deformities, such as high arches and hammertoes (a condition in which the middle joint of a toe bends upwards), are also characteristic due to weakness of the small muscles in the feet."
         },
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#nlx_dys_100316"
@@ -681,7 +681,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Diffuse Cerebral Sclerosis of Schilder is a rare central nervous system demyelinating condition affecting children and young adults. Pathologic findings include a large, sharply defined, asymmetric focus of myelin destruction that may involve an entire lobe or cerebral hemisphere. The clinical course tends to be progressive and includes dementia, cortical blindness, cortical deafness, spastic hemiplegia, and pseudobulbar palsy. Concentric sclerosis of Balo is differentiated from diffuse cerebral sclerosis of Schilder by the pathologic finding of alternating bands of destruction and preservation of myelin in concentric rings. Alpers' Syndrome refers to a heterogeneous group of diseases that feature progressive cerebral deterioration and liver disease. (From Adams et al., Principles of Neurology, 6th ed, p914; Dev Neurosci 1991;13(4-5):267-73) "
+          "val" : "Diffuse Cerebral Sclerosis of Schilder is a rare central nervous system demyelinating condition affecting children and young adults. Pathologic findings include a large, sharply defined, asymmetric focus of myelin destruction that may involve an entire lobe or cerebral hemisphere. The clinical course tends to be progressive and includes dementia, cortical blindness, cortical deafness, spastic hemiplegia, and pseudobulbar palsy. Concentric sclerosis of Balo is differentiated from diffuse cerebral sclerosis of Schilder by the pathologic finding of alternating bands of destruction and preservation of myelin in concentric rings. Alpers' Syndrome refers to a heterogeneous group of diseases that feature progressive cerebral deterioration and liver disease. (From Adams et al., Principles of Neurology, 6th ed, p914; Dev Neurosci 1991;13(4-5):267-73)"
         },
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12509"
@@ -703,6 +703,9 @@
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12515"
         } ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
         }, {
@@ -711,9 +714,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "progressive relapsing multiple sclerosis"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
@@ -738,10 +738,10 @@
           "val" : "Based on underlying pathology and genetic markers, there seem to be two to four subtypes: a replasing (most comon) varaint, an immediately progressive variant, and possibly the Marbiug and Devic variants. The common clinical variants of RRMS, SPMS, and PPMS are actually distinct disease courses, which realize the relapsing and progressive types of MS."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
-          "val" : "Defintion needs revison once the material basis is sorted out. "
+          "val" : "Defintion needs revison once the material basis is sorted out."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
-          "val" : "Multiple sclerosis (MS) is a demylinating disease of the central nervous system in which the bearer's immune system causes demylination of neurons which must be disseminated in both time and space. MS can range from relatively benign to somewhat disabling to devastating, as communication between the brain and other parts of the body is disrupted.  Many investigators believe MS to be an autoimmune disease -- one in which the body, through its immune system, launches a defensive attack against its own tissues. In the case of MS, it is the nerve-insulating myelin that comes under assault. Such assaults may be linked to an unknown environmental trigger, perhaps a virus. \n\n\n"
+          "val" : "Multiple sclerosis (MS) is a demylinating disease of the central nervous system in which the bearer's immune system causes demylination of neurons which must be disseminated in both time and space. MS can range from relatively benign to somewhat disabling to devastating, as communication between the brain and other parts of the body is disrupted.  Many investigators believe MS to be an autoimmune disease -- one in which the body, through its immune system, launches a defensive attack against its own tissues. In the case of MS, it is the nerve-insulating myelin that comes under assault. Such assaults may be linked to an unknown environmental trigger, perhaps a virus."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
@@ -762,9 +762,14 @@
           "val" : "A type of multiple sclerosis which presents clinically with an overall relapsing profile of neurological worsening, measured according to a disability scale, such as the Kurtze Expanded Disability Status Scale (EDSS). The most common variant of multiple sclerosis, which is characterized by acute relapses with a return to either non-worsening or declining neurological functioning, known as remission. During the relapsing remitting phase, remission can be at the same level of clinical functioning as before the relapse, or at lower level, but homeostasis is achieved. Whereas, during the secondary progressive phase, a gradual deterioration in functioning occurs between relapses. Sometimes acute exacerbations may dissapear altogether. It is hypothesized the start of the secondary progressive phase correlates to a particular threshold of accumulating permanent damage to axons or the lack of ability to remyelinate."
         },
         "xrefs" : [ {
-          "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518\nand\nhttp://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12517"
+          "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12517"
+        }, {
+          "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518"
         } ],
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
         }, {
@@ -778,10 +783,7 @@
           "val" : "relapsing remitting multiple sclerosis"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
-          "val" : "secondary progressive multiple sclerosis "
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
+          "val" : "secondary progressive multiple sclerosis"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
@@ -793,7 +795,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "an uncommon disease syndrome of the central nervous system (CNS) that affects the optic nerves and spinal cord. Individuals with NMO develop optic neuritis, which causes pain in the eye and vision loss, and transverse myelitis, which causes weakness, numbness, and sometimes paralysis of the arms and legs, along with sensory disturbances and loss of bladder and bowel control. NMO leads to loss of myelin, which is a fatty substance that surrounds nerve fibers and helps nerve signals move from cell to cell. The syndrome can also damage nerve fibers and leave areas of broken-down tissue. In the disease process of NMO, for reasons that aren't yet clear, immune system cells and antibodies attack and destroy myelin cells in the optic nerves and the spinal cord. "
+          "val" : "an uncommon disease syndrome of the central nervous system (CNS) that affects the optic nerves and spinal cord. Individuals with NMO develop optic neuritis, which causes pain in the eye and vision loss, and transverse myelitis, which causes weakness, numbness, and sometimes paralysis of the arms and legs, along with sensory disturbances and loss of bladder and bowel control. NMO leads to loss of myelin, which is a fatty substance that surrounds nerve fibers and helps nerve signals move from cell to cell. The syndrome can also damage nerve fibers and leave areas of broken-down tissue. In the disease process of NMO, for reasons that aren't yet clear, immune system cells and antibodies attack and destroy myelin cells in the optic nerves and the spinal cord."
         },
         "comments" : [ "Neuromyelitis optica is an autoimmune, inflammatory disease in which an organism's immune system attacks the optic nerves and spinal cord, casuing inflammation of the optic nerve (optic neuritis) and the spinal cord (myelitis). Although inflammation may also affect the brain, the lesions are different from those observed in the related condition multiple sclerosis." ],
         "xrefs" : [ {
@@ -865,6 +867,7 @@
         "definition" : {
           "val" : "Post infectious myelitis is transverse myelitis that occurs as the result of an infection."
         },
+        "comments" : [ "Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)" ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12521"
         }, {
@@ -883,7 +886,7 @@
         "definition" : {
           "val" : "Post vaccinal myelitis is transverse myelitis that occurs in response to a vaccination."
         },
-        "comments" : [ "Why is 'post vaccinal myelitis' a subclass of 'post infectious myelitis'?" ],
+        "comments" : [ "Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)", "Why is 'post vaccinal myelitis' a subclass of 'post infectious myelitis'?" ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12522"
         }, {
@@ -900,13 +903,13 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Inherited conditions characterized by a loss of MYELIN in the central nervous system."
+          "val" : "A Hereditary CNS demyelinating disease is a demyelinating central nervous system disease that is primarily due to an inherited genetic condition. (This is in contrast to autoimmune demyelinating conditions, such as multiple sclerosis, or conditions such as central pontine myelinolysis that are associated with acute acquired insult.)\n\nExamples include:\n    Alexander disease\n    Canavan disease\n    Krabbe disease\n    leukoencephalopathy with vanishing white matter\n    megalencephalic leukoencephalopathy with subcortical cysts\n    metachromatic leukodystrophy\n    X-linked adrenoleukodystrophy"
         },
-        "comments" : [ "Recommnend deleting. The fact a disease (any disease, genetic or otherwise) is a CNS disease should be inferred. This is according to the hierarchical structure for diseases ND supports.\n\nMJ", "See the comment for 'demyelinating autoimmune disease'.  Perhaps this class should be labeled (or at least subsumed under) 'demyelinating genetic disease' instead.\n\nAlso, add 'leukoencephalopathy with vanishing white matter' and 'megalencephalic leukoencephalopathy with subcortical cysts' as subclasses of 'hereditary central nervous system demyelinating disease'." ],
+        "comments" : [ "Inherited conditions characterized by a loss of MYELIN in the central nervous system.", "Recommnend deleting. The fact a disease (any disease, genetic or otherwise) is a CNS disease should be inferred. This is according to the hierarchical structure for diseases ND supports.\n\nMJ", "See the comment for 'demyelinating autoimmune disease'.  Perhaps this class should be labeled (or at least subsumed under) 'demyelinating genetic disease' instead.\n\nAlso, add 'leukoencephalopathy with vanishing white matter' and 'megalencephalic leukoencephalopathy with subcortical cysts' as subclasses of 'hereditary central nervous system demyelinating disease'." ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12526"
         }, {
-          "val" : "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&index=18793&field=all&HM=&II=&PA=&form=&input=\n"
+          "val" : "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&index=18793&field=all&HM=&II=&PA=&form=&input="
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
@@ -953,7 +956,7 @@
           "val" : "http://en.wikipedia.org/wiki/X-linked_adrenoleukodystrophy"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "http://www.ninds.nih.gov/disorders/adrenoleukodystrophy/adrenoleukodystrophy.htm\n"
+          "val" : "http://www.ninds.nih.gov/disorders/adrenoleukodystrophy/adrenoleukodystrophy.htm"
         } ]
       }
     }, {
@@ -1044,7 +1047,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : " Juvenile Form Onset after age five and death occurs at adolescence"
+          "val" : "Juvenile Form Onset after age five and death occurs at adolescence"
         },
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12532"
@@ -1063,7 +1066,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "a rare, inherited degenerative disorder of the central and peripheral nervous systems.  It is characterized by the presence of globoid cells (cells that have more than one nucleus), the breakdown of the nerve’s protective myelin coating, and destruction of brain cells.  Krabbe disease is one of a group of genetic disorders called the leukodystrophies.  These disorders impair the growth or development of the myelin sheath, the fatty covering that acts as an insulator around nerve fibers, and cause severe deterioration of mental and motor skills.  Myelin, which lends its color to the “white matter” of the brain, is a complex substance made up of at least 10 different enzymes.  Each of the leukodystrophies affects one (and only one) of these substances.  Krabbe disease is caused by a deficiency ofgalactocerebrosidase, an essential enzyme for myelin metabolism.  The disease most often affects infants, with onset before age 6 months, but can occur in adolescence or adulthood.  Symptoms include irritability, unexplained fever, limb stiffness, seizures, feeding difficulties, vomiting, and slowing of mental and motor development.  Other symptoms include muscle weakness, spasticity, deafness, and blindness.  An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES and PSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses (MeSH).\n"
+          "val" : "a rare, inherited degenerative disorder of the central and peripheral nervous systems.  It is characterized by the presence of globoid cells (cells that have more than one nucleus), the breakdown of the nerve’s protective myelin coating, and destruction of brain cells.  Krabbe disease is one of a group of genetic disorders called the leukodystrophies.  These disorders impair the growth or development of the myelin sheath, the fatty covering that acts as an insulator around nerve fibers, and cause severe deterioration of mental and motor skills.  Myelin, which lends its color to the “white matter” of the brain, is a complex substance made up of at least 10 different enzymes.  Each of the leukodystrophies affects one (and only one) of these substances.  Krabbe disease is caused by a deficiency ofgalactocerebrosidase, an essential enzyme for myelin metabolism.  The disease most often affects infants, with onset before age 6 months, but can occur in adolescence or adulthood.  Symptoms include irritability, unexplained fever, limb stiffness, seizures, feeding difficulties, vomiting, and slowing of mental and motor development.  Other symptoms include muscle weakness, spasticity, deafness, and blindness.  An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES and PSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses (MeSH)."
         },
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12533"
@@ -1158,7 +1161,7 @@
           "val" : "Alexander P. Cox"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "http://marrow.org/Patient/Disease_and_Treatment/About_Your_Disease/Metabolic_Disorders/Krabbe_Disease.aspx\n"
+          "val" : "http://marrow.org/Patient/Disease_and_Treatment/About_Your_Disease/Metabolic_Disorders/Krabbe_Disease.aspx"
         } ]
       }
     }, {
@@ -1229,8 +1232,6 @@
         },
         "comments" : [ "Also include 'type D Niemann-Pick disease' and possibly 'type E Niemann-Pick disease' as subclasses of 'Niemann-Pick disease'.  Perhaps types A and B should be subsumed under 'type I Niemann-Pick disease' while types C and D should be subsumed under 'type II Niemann-Pick disease'." ],
         "xrefs" : [ {
-          "val" : "birnlex_12538"
-        }, {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12538"
         } ],
         "basicPropertyValues" : [ {
@@ -1401,9 +1402,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "[PROPOSED] initially affects the medulla oblongata and progresses to more rostral brain areas in a hierarchical sequence (\"Braak hypothesis\"). Predominant involvement of the amygdala is also described."
+          "val" : "Alpha-synucleinopathy is a neurological disease ................. that results in the degeneration of populations of nerve cells that develop Lewy bodies and Lewy neurites as a result of filamentous inclusions made of the protein alpha-synuclein.\n\n*** NEEDS REVIEW ***"
         },
-        "comments" : [ "Besides Parkinson's disease, the filamentous inclusions of two additional neurodegenerative diseases, namely, dementia with Lewy bodies and multiple system atrophy, have also been found to be made of alpha-synuclein. Recombinant alpha-synuclein has been shown to assemble into filaments with similar morphologies to those found in the human diseases and with a cross-beta fiber diffraction pattern. The new work has established the alpha-synucleinopathies as a major class of neurodegenerative disease.\n\nFrom: http://www.ncbi.nlm.nih.gov/pubmed/11193145", "def [proposed] is hypothetical" ],
+        "comments" : [ "Besides Parkinson's disease, the filamentous inclusions of two additional neurodegenerative diseases, namely, dementia with Lewy bodies and multiple system atrophy, have also been found to be made of alpha-synuclein. Recombinant alpha-synuclein has been shown to assemble into filaments with similar morphologies to those found in the human diseases and with a cross-beta fiber diffraction pattern. The new work has established the alpha-synucleinopathies as a major class of neurodegenerative disease.\n\nFrom: http://www.ncbi.nlm.nih.gov/pubmed/11193145", "[PROPOSED] initially affects the medulla oblongata and progresses to more rostral brain areas in a hierarchical sequence (\"Braak hypothesis\"). Predominant involvement of the amygdala is also described.", "def [proposed] is hypothetical" ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
@@ -1600,7 +1601,7 @@
         "definition" : {
           "val" : "Progressive multifocal leukoencephalopathy (PML), also known as progressive multifocal leukoencephalitis, is a rare and usually fatal viral disease that is characterized by progressive damage (-pathy) or inflammation of the white matter (leuko-) of the brain (-encephalo-) at multiple locations (multifocal).\n\nIt occurs almost exclusively in people with severe immune deficiency, such as transplant patients on immunosuppressive medications, patients receiving certain kinds of chemotherapy, patients receiving natalizumab (Tysabri) for multiple sclerosis, psoriasis patients on long-term efalizumab (Raptiva) or AIDS patients.\n\nIt is caused by a virus, the JC virus, which is normally present and kept under control by the immune system. Immunosuppressive drugs prevent the immune system from controlling the virus."
         },
-        "comments" : [ "See the comment for 'demyelinating autoimmune disease'.  Perhaps this class should be subsumed under the class 'demyelinating infectious disease'.", "See the following article for evidence supporting making 'progressive multifocal leukoencephalopathy' a subclass of 'infectious demyelinating disease'.\n\nRobert Weissert\n\"Progressive multifocal leukoencephalopathy\"\nJournal of Neuroimmunology\nVolume 231, Issues 1-2, February 2011, Pages 73-77\nSpecial Issue on Advances in Clinical Neuroimmunology " ],
+        "comments" : [ "See the comment for 'demyelinating autoimmune disease'.  Perhaps this class should be subsumed under the class 'demyelinating infectious disease'.", "See the following article for evidence supporting making 'progressive multifocal leukoencephalopathy' a subclass of 'infectious demyelinating disease'.\n\nRobert Weissert\n\"Progressive multifocal leukoencephalopathy\"\nJournal of Neuroimmunology\nVolume 231, Issues 1-2, February 2011, Pages 73-77\nSpecial Issue on Advances in Clinical Neuroimmunology" ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12551"
         } ],
@@ -2165,7 +2166,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A prolonged seizure or seizures repeated frequently enough to prevent recovery between episodes occurring over a period of 20-30 minutes. The most common subtype is generalized tonic-clonic status epilepticus, a potentially fatal condition associated with neuronal injury and respiratory and metabolic dysfunction. Nonconvulsive forms include petit mal status and complex partial status, which may manifest as behavioral disturbances. Simple partial status epilepticus consists of persistent motor, sensory, or autonomic seizures that do not impair cognition (see also EPILEPSIA PARTIALIS CONTINUA). Subclinical status epilepticus generally refers to seizures occurring in an unresponsive or comatose individual in the absence of overt signs of seizure activity.\n"
+          "val" : "A prolonged seizure or seizures repeated frequently enough to prevent recovery between episodes occurring over a period of 20-30 minutes. The most common subtype is generalized tonic-clonic status epilepticus, a potentially fatal condition associated with neuronal injury and respiratory and metabolic dysfunction. Nonconvulsive forms include petit mal status and complex partial status, which may manifest as behavioral disturbances. Simple partial status epilepticus consists of persistent motor, sensory, or autonomic seizures that do not impair cognition (see also EPILEPSIA PARTIALIS CONTINUA). Subclinical status epilepticus generally refers to seizures occurring in an unresponsive or comatose individual in the absence of overt signs of seizure activity."
         },
         "comments" : [ "Make this a syndrome only." ],
         "xrefs" : [ {
@@ -2185,7 +2186,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A variant of epilepsy characterized by continuous focal jerking of a body part over a period of hours, days, or even years without spreading to other body regions. Contractions may be aggravated by movement and are reduced, but not abolished during sleep. ELECTROENCEPHALOGRAPHY demonstrates epileptiform (spike and wave) discharges over the hemisphere opposite to the affected limb in most instances. The repetitive movements may originate from the CEREBRAL CORTEX or from subcortical structures (e.g., BRAIN STEM; BASAL GANGLIA). This condition is associated with Russian Spring and Summer encephalitis (see ENCEPHALITIS, TICK BORNE); Rasmussen syndrome (see ENCEPHALITIS); MULTIPLE SCLEROSIS; DIABETES MELLITUS; BRAIN NEOPLASMS; and CEREBROVASCULAR DISORDERS.\n"
+          "val" : "A variant of epilepsy characterized by continuous focal jerking of a body part over a period of hours, days, or even years without spreading to other body regions. Contractions may be aggravated by movement and are reduced, but not abolished during sleep. ELECTROENCEPHALOGRAPHY demonstrates epileptiform (spike and wave) discharges over the hemisphere opposite to the affected limb in most instances. The repetitive movements may originate from the CEREBRAL CORTEX or from subcortical structures (e.g., BRAIN STEM; BASAL GANGLIA). This condition is associated with Russian Spring and Summer encephalitis (see ENCEPHALITIS, TICK BORNE); Rasmussen syndrome (see ENCEPHALITIS); MULTIPLE SCLEROSIS; DIABETES MELLITUS; BRAIN NEOPLASMS; and CEREBROVASCULAR DISORDERS."
         },
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12751"
@@ -2242,8 +2243,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Hereditary and sporadic conditions which are characterized by progressive nervous system dysfunction. These disorders are often associated with atrophy of the affected central or peripheral nervous system structures."
+          "val" : "A neurological disease that is characterized by atrophy or death of neurons or related structures progressively affecting the functioning of the nervous system."
         },
+        "comments" : [ "Hereditary and sporadic conditions which are characterized by progressive nervous system dysfunction. These disorders are often associated with atrophy of the affected central or peripheral nervous system structures." ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_2086"
         } ],
@@ -2336,6 +2338,7 @@
         "definition" : {
           "val" : "Lewy body disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia as well as visual hallucinations or fluctuations or REM sleep behavior disorder or Parkonsinism occur caused by neurodegeneration as a result of deposition of Lewy bodies in the cerebral cortex and limbic structures."
         },
+        "comments" : [ "A neurodegenerative disease characterized by dementia, mild parkinsonism, and fluctuations in attention and alertness. The neuropsychiatric manifestations tend to precede the onset of bradykinesia, MUSCLE RIGIDITY, and other extrapyramidal signs. DELUSIONS and visual HALLUCINATIONS are relatively frequent in this condition. Histologic examination reveals LEWY BODIES in the CEREBRAL CORTEX and BRAIN STEM. SENILE PLAQUES and other pathologic features characteristic of ALZHEIMER DISEASE may also be present." ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12502"
         } ],
@@ -2374,7 +2377,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "The motor neuron diseases (or motor neuron diseases) (MND) are a group of neurological disorders that selectively affect motor neurons, the cells that control voluntary muscle activity including speaking, walking, breathing, swallowing and general movement of the body.\n\nForms of motor neuron disease include:\n    amyotrophic lateral sclerosis (ALS) (sometimes called Lou Gehrig's disease)\n    primary lateral sclerosis (PLS)\n    progressive muscular atrophy (PMA)\n    bulbar\n        pseudobulbar palsy - spastic\n        progressive bulbar palsy - spastic and flaccid\n"
+          "val" : "The motor neuron diseases (or motor neuron diseases) (MND) are a group of neurological disorders that selectively affect motor neurons, the cells that control voluntary muscle activity including speaking, walking, breathing, swallowing and general movement of the body.\n\nForms of motor neuron disease include:\n    amyotrophic lateral sclerosis (ALS) (sometimes called Lou Gehrig's disease)\n    primary lateral sclerosis (PLS)\n    progressive muscular atrophy (PMA)\n    bulbar\n        pseudobulbar palsy - spastic\n        progressive bulbar palsy - spastic and flaccid"
         },
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12565"
@@ -2641,7 +2644,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Paraneoplastic syndromes of the nervous system are a group of rare disorders that develop in some people with cancer.\n\nParaneoplastic syndromes of the nervous system occur when cancer-fighting agents of the immune system attack nerve or muscle cells. Cancers commonly associated with these disorders include lung, breast and ovarian cancer.\n\nDepending on the location of the cell damage, these syndromes can cause problems with muscle movement or coordination, sensory perception, memory or thinking skills, or sleep.\n\nIn cases where extensive cell damage has occurred, paraneoplastic syndromes of the nervous system can't be reversed. However, treatment of the underlying cancer and other interventions may prevent further damage, improve symptoms and result in better quality of life. "
+          "val" : "Paraneoplastic syndromes of the nervous system are a group of rare disorders that develop in some people with cancer.\n\nParaneoplastic syndromes of the nervous system occur when cancer-fighting agents of the immune system attack nerve or muscle cells. Cancers commonly associated with these disorders include lung, breast and ovarian cancer.\n\nDepending on the location of the cell damage, these syndromes can cause problems with muscle movement or coordination, sensory perception, memory or thinking skills, or sleep.\n\nIn cases where extensive cell damage has occurred, paraneoplastic syndromes of the nervous system can't be reversed. However, treatment of the underlying cancer and other interventions may prevent further damage, improve symptoms and result in better quality of life."
         },
         "comments" : [ "Make sister class of neurodegenerative disease." ],
         "xrefs" : [ {
@@ -2763,9 +2766,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "belongs to a group of conditions called motor system disorders, which are the result of the loss of dopamine-producing brain cells. The four primary symptoms of PD are tremor, or trembling in hands, arms, legs, jaw, and face; rigidity, or stiffness of the limbs and trunk; bradykinesia, or slowness of movement; and postural instability, or impaired balance and coordination. (A disease characterized as a progressive motor disability manifested by tremors, shaking, muscular rigidity, and lack of postural reflexes. (PSY) * A progressive, degenerative neurologic disease characterized by a TREMOR that is maximal at rest, retropulsion (i.e. a tendency to fall backwards), rigidity, stooped posture, slowness of voluntary movements, and a masklike facial expression. Pathologic features include loss of melanin containing neurons in the substantia nigra and other pigmented nuclei of the brainstem. LEWY BODIES are present in the substantia nigra and locus coeruleus but may also be found in a related condition (LEWY BODY DISEASE, DIFFUSE) characterized by dementia in combination with varying degrees of parkinsonism. (Adams et al., Principles of Neurology, 6th ed, p1059, pp1067-75) (MSH) * progressive, degenerative disorder of the nervous system characterized by tremors, rigidity, bradykinesia, postural instability, and gait abnormalities; caused by a loss of neurons and a decrease of dopamine in the basal ganglia. (CSP) )"
+          "val" : "Parkinsons disease is a neurological disease where abnormal movement [tremor, rigidity, bradykinesia, postural instability] occurs resulting in a movement disorder caused by neurodegeneration as a result of death of dopaminergic cells in the substantia nigra.\n\n\n----------\nParkinsons disease is a degenerative disorder of the central nervous system. It results from the death of dopamine-generating cells in the substantia nigra, a region of the midbrain; the cause of cell-death is unknown. Early in the course of the disease, the most obvious symptoms are movement-related, including shaking, rigidity, slowness of movement and difficulty with walking and gait. Later, cognitive and behavioural problems may arise, with dementia commonly occurring in the advanced stages of the disease. Other symptoms include sensory, sleep and emotional problems. PD is more common in the elderly with most cases occurring after the age of 50.\n\nThe main motor symptoms are collectively called parkinsonism, or a \"parkinsonian syndrome\". Parkinson's disease is often defined as a parkinsonian syndrome that is idiopathic (having no known cause), although some atypical cases have a genetic origin. Many risk and protective factors have been investigated: the clearest evidence is for an increased risk of PD in people exposed to certain pesticides and a reduced risk in tobacco smokers. The pathology of the disease is characterized by the accumulation of a protein called alpha-synuclein into inclusions called Lewy bodies in neurons, and from insufficient formation and activity of dopamine produced in certain neurons within parts of the midbrain. Diagnosis of typical cases is mainly based on symptoms, with tests such as neuroimaging being used for confirmation.\n\nModern treatments are effective at managing the early motor symptoms of the disease, mainly through the use of levodopa and dopamine agonists. As the disease progresses and dopamine neurons continue to be lost, a point eventually arrives at which these drugs become ineffective at treating the symptoms and at the same time produce a complication called dyskinesia, marked by involuntary writhing movements. Diet and some forms of rehabilitation have shown some effectiveness at alleviating symptoms. Surgery and deep brain stimulation have been used to reduce motor symptoms as a last resort in severe cases where drugs are ineffective. Research directions include a search of new animal models of the disease and investigations of the potential usefulness of gene therapy, stem cell transplants and neuroprotective agents. Medications to treat non-movement-related symptoms of PD, such as sleep disturbances and emotional problems, also exist.\n\nThe disease is named after the English doctor James Parkinson, who published the first detailed description in An Essay on the Shaking Palsy in 1817."
         },
-        "comments" : [ "Parkinson's disease is the second most common neurodegenerative disease, after Alzheimer's disease. Neuropathologically, it is characterized by the degeneration of populations of nerve cells that develop filamentous inclusions in the form of Lewy bodies and Lewy neurites. Recent work has shown that the filamentous inclusions of Parkinson's disease are made of the protein alpha-synuclein and that rare, familial forms of Parkinson's disease are caused by missense mutations in the alpha-synuclein gene.\n\nFrom: http://www.ncbi.nlm.nih.gov/pubmed/11193145", "Should we include 'idiopathic Parkinsons disease' (IPD) as a sub class or super class of Parkinsons disease?", "The main pathological characteristic of PD is cell death in the substantia nigra and more specifically the ventral part of the pars compacta, affecting up to 70% of the cells by the time the patient dies. The mechanisms by which the brain cells are lost are varied. One mechanism consists of an abnormal accumulation of the protein alpha-synuclein bound to ubiquitin in the damaged cells. This protein accumulation forms inclusions called Lewy bodies.\n\nAccording to the Braak staging Lewy bodies first appear in the olfactory bulb, medulla oblongata and pontine tegmentum, individuals at this stage being asymptomatic. As the disease evolves, Lewy bodies later attain the substantia nigra, areas of the midbrain and basal forebrain, and finally reach areas of the neocortex.\n\nFrom:\nhttp://en.wikipedia.org/wiki/Braak_staging" ],
+        "comments" : [ "Parkinson's disease is the second most common neurodegenerative disease, after Alzheimer's disease. Neuropathologically, it is characterized by the degeneration of populations of nerve cells that develop filamentous inclusions in the form of Lewy bodies and Lewy neurites. Recent work has shown that the filamentous inclusions of Parkinson's disease are made of the protein alpha-synuclein and that rare, familial forms of Parkinson's disease are caused by missense mutations in the alpha-synuclein gene.\n\nFrom: http://www.ncbi.nlm.nih.gov/pubmed/11193145", "Should we include 'idiopathic Parkinsons disease' (IPD) as a sub class or super class of Parkinsons disease?", "The main pathological characteristic of PD is cell death in the substantia nigra and more specifically the ventral part of the pars compacta, affecting up to 70% of the cells by the time the patient dies. The mechanisms by which the brain cells are lost are varied. One mechanism consists of an abnormal accumulation of the protein alpha-synuclein bound to ubiquitin in the damaged cells. This protein accumulation forms inclusions called Lewy bodies.\n\nAccording to the Braak staging Lewy bodies first appear in the olfactory bulb, medulla oblongata and pontine tegmentum, individuals at this stage being asymptomatic. As the disease evolves, Lewy bodies later attain the substantia nigra, areas of the midbrain and basal forebrain, and finally reach areas of the neocortex.\n\nFrom:\nhttp://en.wikipedia.org/wiki/Braak_staging", "belongs to a group of conditions called motor system disorders, which are the result of the loss of dopamine-producing brain cells. The four primary symptoms of PD are tremor, or trembling in hands, arms, legs, jaw, and face; rigidity, or stiffness of the limbs and trunk; bradykinesia, or slowness of movement; and postural instability, or impaired balance and coordination. (A disease characterized as a progressive motor disability manifested by tremors, shaking, muscular rigidity, and lack of postural reflexes. (PSY) * A progressive, degenerative neurologic disease characterized by a TREMOR that is maximal at rest, retropulsion (i.e. a tendency to fall backwards), rigidity, stooped posture, slowness of voluntary movements, and a masklike facial expression. Pathologic features include loss of melanin containing neurons in the substantia nigra and other pigmented nuclei of the brainstem. LEWY BODIES are present in the substantia nigra and locus coeruleus but may also be found in a related condition (LEWY BODY DISEASE, DIFFUSE) characterized by dementia in combination with varying degrees of parkinsonism. (Adams et al., Principles of Neurology, 6th ed, p1059, pp1067-75) (MSH) * progressive, degenerative disorder of the nervous system characterized by tremors, rigidity, bradykinesia, postural instability, and gait abnormalities; caused by a loss of neurons and a decrease of dopamine in the basal ganglia. (CSP) )" ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_2098"
         } ],
@@ -2810,7 +2813,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : " a clinical syndrome associated with shrinking of the frontal and temporal anterior lobes of the brain. Originally known as Pick’s disease, the name and classification of FTD has been a topic of discussion for over a century.  The current designation of the syndrome groups together Pick’s disease, primary progressive aphasia, and semantic dementia as FTD.  Some doctors propose adding corticobasal degeneration and progressive supranuclear palsy to FTD and calling the group Pick Complex.  These designations will continue to be debated.  As it is defined today, the symptoms of FTD fall into two clinical patterns that involve either (1) changes in behavior, or (2) problems with language."
+          "val" : "a clinical syndrome associated with shrinking of the frontal and temporal anterior lobes of the brain. Originally known as Pick’s disease, the name and classification of FTD has been a topic of discussion for over a century.  The current designation of the syndrome groups together Pick’s disease, primary progressive aphasia, and semantic dementia as FTD.  Some doctors propose adding corticobasal degeneration and progressive supranuclear palsy to FTD and calling the group Pick Complex.  These designations will continue to be debated.  As it is defined today, the symptoms of FTD fall into two clinical patterns that involve either (1) changes in behavior, or (2) problems with language."
         },
         "comments" : [ "NIF-Dysfunction does not provide a definition for Picks disease.\n\n*** TO DO ***\nPicks disease should be made a subclass of frontotemporal dementia." ],
         "xrefs" : [ {
@@ -2895,9 +2898,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "a(A rare transmissible encephalopathy most prevalent between the ages of 50 and 70 years. Affected individuals may present with sleep disturbances, personality changes, ATAXIA; APHASIA, visual loss, weakness, muscle atrophy, MYOCLONUS, progressive dementia, and death within one year of disease onset. A familial form exhibiting autosomal dominant inheritance and a new variant CJD (potentially associated with ENCEPHALOPATHY, BOVINE SPONGIFORM) have been described. Pathological features include prominent cerebellar and cerebral cortical spongiform degeneration and the presence of PRIONS."
+          "val" : "Creutzfeldt-Jakob disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by a prion infection associated with Creutzfeldt-Jakob disease.\n\n*** NEEDS REVISION ***"
         },
-        "comments" : [ "Creutzfeldt–Jakob disease or CJD is a degenerative neurological disorder (brain disease) that is incurable and invariably fatal. CJD is at times called a human form of mad cow disease, given that bovine spongiform encephalopathy is believed to be the cause of variant Creutzfeldt–Jakob disease in humans.\n\nCJD is the most common among the types of transmissible spongiform encephalopathy found in humans. In CJD, the brain tissue develops holes and takes on a sponge-like texture. This is due to a type of infectious protein called a prion. Prions are misfolded proteins which replicate by converting their properly folded counterparts.\n\nTypes of CJD include:\n    sporadic (sCJD)\n    variant (vCJD) This type is more likely to be acquired. It can be iatrogenic.\n    familial (fCJD)\n\nThe first symptom of CJD is rapidly progressive dementia, leading to memory loss, personality changes and hallucinations. This is accompanied by physical problems such as speech impairment, jerky movements (myoclonus), balance and coordination dysfunction (ataxia), changes in gait, rigid posture, and seizures. The duration of the disease varies greatly, but sporadic (non-inherited) CJD can be fatal within months or even weeks (Johnson, 1998). In some people, the symptoms can continue for years. In most patients, these symptoms are followed by involuntary movements and the appearance of an atypical diagnostic electroencephalogram tracing. Most victims die 6 months after initial symptoms appear, often of pneumonia due to impaired coughing reflexes. About 15% of patients survive 2 or more years.\n\nThe symptoms of CJD are caused by the progressive death of the brain's nerve cells, which is associated with the build-up of abnormal prion proteins forming amyloids. When brain tissue from a CJD patient is examined under a microscope, many tiny holes can be seen where whole areas of nerve cells have died. The word \"spongiform\" in \"transmissible spongiform encephalopathies\" refers to the sponge-like appearance of the brain tissue.\n\nSource: http://en.wikipedia.org/wiki/Creutzfeldt%E2%80%93Jakob_disease", "Should 'iatrogenic Creutzfeldt–Jakob disease' (iCJD) be included as its own subtype of CJD?\n\nShould 'new variant Creutzfeldt-Jakob disease' be included as its own subtype of CJD?\n\n_____________________________\n\nThe class 'infectious dementia caused by Creutzfeldt-Jakob disease' was eliminated in favor of this term." ],
+        "comments" : [ "Creutzfeldt–Jakob disease or CJD is a degenerative neurological disorder (brain disease) that is incurable and invariably fatal. CJD is at times called a human form of mad cow disease, given that bovine spongiform encephalopathy is believed to be the cause of variant Creutzfeldt–Jakob disease in humans.\n\nCJD is the most common among the types of transmissible spongiform encephalopathy found in humans. In CJD, the brain tissue develops holes and takes on a sponge-like texture. This is due to a type of infectious protein called a prion. Prions are misfolded proteins which replicate by converting their properly folded counterparts.\n\nTypes of CJD include:\n    sporadic (sCJD)\n    variant (vCJD) This type is more likely to be acquired. It can be iatrogenic.\n    familial (fCJD)\n\nThe first symptom of CJD is rapidly progressive dementia, leading to memory loss, personality changes and hallucinations. This is accompanied by physical problems such as speech impairment, jerky movements (myoclonus), balance and coordination dysfunction (ataxia), changes in gait, rigid posture, and seizures. The duration of the disease varies greatly, but sporadic (non-inherited) CJD can be fatal within months or even weeks (Johnson, 1998). In some people, the symptoms can continue for years. In most patients, these symptoms are followed by involuntary movements and the appearance of an atypical diagnostic electroencephalogram tracing. Most victims die 6 months after initial symptoms appear, often of pneumonia due to impaired coughing reflexes. About 15% of patients survive 2 or more years.\n\nThe symptoms of CJD are caused by the progressive death of the brain's nerve cells, which is associated with the build-up of abnormal prion proteins forming amyloids. When brain tissue from a CJD patient is examined under a microscope, many tiny holes can be seen where whole areas of nerve cells have died. The word \"spongiform\" in \"transmissible spongiform encephalopathies\" refers to the sponge-like appearance of the brain tissue.\n\nSource: http://en.wikipedia.org/wiki/Creutzfeldt%E2%80%93Jakob_disease", "Should 'iatrogenic Creutzfeldt–Jakob disease' (iCJD) be included as its own subtype of CJD?\n\nShould 'new variant Creutzfeldt-Jakob disease' be included as its own subtype of CJD?\n\n_____________________________\n\nThe class 'infectious dementia caused by Creutzfeldt-Jakob disease' was eliminated in favor of this term.", "a rare, degenerative, invariably fatal brain disorder. It affects about one person in every one million people per year worldwide; in the United States there are about 200 cases per year. CJD usually appears in later life and runs a rapid course.", "a(A rare transmissible encephalopathy most prevalent between the ages of 50 and 70 years. Affected individuals may present with sleep disturbances, personality changes, ATAXIA; APHASIA, visual loss, weakness, muscle atrophy, MYOCLONUS, progressive dementia, and death within one year of disease onset. A familial form exhibiting autosomal dominant inheritance and a new variant CJD (potentially associated with ENCEPHALOPATHY, BOVINE SPONGIFORM) have been described. Pathological features include prominent cerebellar and cerebral cortical spongiform degeneration and the presence of PRIONS." ],
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12687"
         } ],
@@ -2937,7 +2940,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Familial CJD is an inherited form of Creutzfeldt-Jakob disease, resulting from several types of mutations on prion gene. Like other forms of CJD, familial CJD is characterised by dementia and neurological problems such as unsteadiness.\n\nThe symptoms and course of familial CJD will vary depending on the type of Prp mutation involved. There may even be a great variation in the symptoms within affected members of the same family. Sometimes, the symptom pattern is similar to that found in sporadic CJD, namely: early symptoms may be like those of depression-mood swings, memory lapses, social withdrawal and lack of interest. However rapid progression to dementia and neurological symptoms are distinctive. Within weeks the patient may become unsteady on their feet, lacking in coordination and clumsy. Later symptoms may include blurred vision or even blindness, rigidity in the limbs, sudden jerky movements and incontinence. Difficulty in speaking, slurred speech and difficulty in swallowing may also occur. Eventually the person will need full time care. Familial CJD often strikes at an earlier age than the sporadic form: the average age of onset is 52 compared to 65. The course of the disease is often longer and the patient may survive for several years after the onset of symptoms. "
+          "val" : "Familial CJD is an inherited form of Creutzfeldt-Jakob disease, resulting from several types of mutations on prion gene. Like other forms of CJD, familial CJD is characterised by dementia and neurological problems such as unsteadiness.\n\nThe symptoms and course of familial CJD will vary depending on the type of Prp mutation involved. There may even be a great variation in the symptoms within affected members of the same family. Sometimes, the symptom pattern is similar to that found in sporadic CJD, namely: early symptoms may be like those of depression-mood swings, memory lapses, social withdrawal and lack of interest. However rapid progression to dementia and neurological symptoms are distinctive. Within weeks the patient may become unsteady on their feet, lacking in coordination and clumsy. Later symptoms may include blurred vision or even blindness, rigidity in the limbs, sudden jerky movements and incontinence. Difficulty in speaking, slurred speech and difficulty in swallowing may also occur. Eventually the person will need full time care. Familial CJD often strikes at an earlier age than the sporadic form: the average age of onset is 52 compared to 65. The course of the disease is often longer and the patient may survive for several years after the onset of symptoms."
         },
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12689"
@@ -2975,7 +2978,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "Gerstmann-Straussler-Scheinker disease (GSS) is an extremely rare, neurodegenerative brain disorder. It is almost always inherited and is found in only a few families around the world. Onset of the disease usually occurs between the ages of 35 and 55. In the early stages, patients may experience varying levels of ataxia (lack of muscle coordination), including clumsiness, unsteadiness, and difficulty walking. As the disease progresses, the ataxia becomes more pronounced and most patients develop dementia. Other symptoms may include dysarthria (slurring of speech), nystagmus (involuntary movements of the eyes), spasticity (rigid muscle tone), and visual disturbances, sometimes leading to blindness. Deafness also can occur. In some families, parkinsonian features are present. GSS belongs to a family of human and animal diseases known as the transmissible spongiform encephalopathies (TSEs). Other TSEs include Creutzfeldt-Jakob disease, kuru, and fatal familial insomnia.\n\nThere is no cure for GSS, nor are there any known treatments to slow progression of the disease. Current therapies are aimed at alleviating symptoms and making the patient as comfortable as possible.\n\nGSS is a slowly progressive condition usually lasting from 2 to 10 years. The disease ultimately causes severe disability and finally death, often after the patient goes into a coma or has a secondary infection such as aspiration pneumonia due to an impaired ability to swallow. "
+          "val" : "Gerstmann-Straussler-Scheinker disease (GSS) is an extremely rare, neurodegenerative brain disorder. It is almost always inherited and is found in only a few families around the world. Onset of the disease usually occurs between the ages of 35 and 55. In the early stages, patients may experience varying levels of ataxia (lack of muscle coordination), including clumsiness, unsteadiness, and difficulty walking. As the disease progresses, the ataxia becomes more pronounced and most patients develop dementia. Other symptoms may include dysarthria (slurring of speech), nystagmus (involuntary movements of the eyes), spasticity (rigid muscle tone), and visual disturbances, sometimes leading to blindness. Deafness also can occur. In some families, parkinsonian features are present. GSS belongs to a family of human and animal diseases known as the transmissible spongiform encephalopathies (TSEs). Other TSEs include Creutzfeldt-Jakob disease, kuru, and fatal familial insomnia.\n\nThere is no cure for GSS, nor are there any known treatments to slow progression of the disease. Current therapies are aimed at alleviating symptoms and making the patient as comfortable as possible.\n\nGSS is a slowly progressive condition usually lasting from 2 to 10 years. The disease ultimately causes severe disability and finally death, often after the patient goes into a coma or has a secondary infection such as aspiration pneumonia due to an impaired ability to swallow."
         },
         "xrefs" : [ {
           "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12691"
@@ -3206,8 +3209,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "a slow progressive, destructive infection of the brain and the spinal cord. Neurosyphilis has 4 different forms; asymptomatic, meningovascular, tabes dorsalis, and general paresis. Tapes dorsalis: symptoms include peripheral neuropathy, pain in the extrematies, incontinence and ataxia- shakey and unsteady movements."
+          "val" : "Infectious dementia caused by syphilis is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by a syphilis infection."
         },
+        "comments" : [ "a slow progressive, destructive infection of the brain and the spinal cord. Neurosyphilis has 4 different forms; asymptomatic, meningovascular, tabes dorsalis, and general paresis. Tapes dorsalis: symptoms include peripheral neuropathy, pain in the extrematies, incontinence and ataxia- shakey and unsteady movements." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
@@ -3231,14 +3235,14 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "I believe this class is unecessary, it overlaps with 'disease resulting in dementia'.\n\n-MJ"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "neurodegenerative dementia"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000411",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000420"
@@ -3252,7 +3256,7 @@
         "definition" : {
           "val" : "Frontotemporal dementia with motor neuron disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by neurodegeneration as a result of deposition of tau in the frontal and temporal cortices and where abnormal movement [tremor, rigidity, bradykinesia, postural instability] also occurs resulting in a movement disorder caused by neurodegeneration as a result of ________.\n\n*** DOUBLE-CHECK THE MOVEMENT DISORDER, ITS CAUSE, AND ITS SYMPTOMS ***"
         },
-        "comments" : [ "Should be inferred to be a subtype of motor neuron disease." ],
+        "comments" : [ "ALS with Dementia", "Should be inferred to be a subtype of motor neuron disease." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
@@ -3297,7 +3301,7 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : " speech rate was slow, with long word-finding pauses. Grammar and articulation were preserved, although phonological paraphasias could be present. Repetition and comprehension were impaired for sentences but preserved for single words, and naming was moderately affected. Investigation of phonological loop functions showed that patients were severely impaired in digit, letter, and word span tasks. Performance did not improve with pointing, was influenced by word length, and did not show the normal phonological similarity effect. Atrophy or decreased blood flow was consistently found in the posterior portion of the left superior and middle temporal gyri and inferior parietal lobule."
+          "val" : "speech rate was slow, with long word-finding pauses. Grammar and articulation were preserved, although phonological paraphasias could be present. Repetition and comprehension were impaired for sentences but preserved for single words, and naming was moderately affected. Investigation of phonological loop functions showed that patients were severely impaired in digit, letter, and word span tasks. Performance did not improve with pointing, was influenced by word length, and did not show the normal phonological similarity effect. Atrophy or decreased blood flow was consistently found in the posterior portion of the left superior and middle temporal gyri and inferior parietal lobule."
         },
         "comments" : [ "Should be inferred to be a subtype of primary progressive aphasia." ],
         "basicPropertyValues" : [ {
@@ -3421,7 +3425,7 @@
         "definition" : {
           "val" : "Corticobasal degeneration is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia associated with other asymmetrical cortical signs [apraxia, cortical sensory, dysphasia, speech apraxia] and where abnormal movement [akinetic rigid syndrome, hyperkinetic movement disorder, alien limb] occurs resulting in a movement disorder caused by neurodegeneration in the anterior frontal lobe, basal ganglia, and premotor area of the cerebral cortex associated with astroglial inclusions due to a tauopathy."
         },
-        "comments" : [ "*** TO DO ***\nShould corticobasal degeneration be made a subtype of tauopathy???" ],
+        "comments" : [ "*** TO DO ***\nShould corticobasal degeneration be made a subtype of tauopathy???", "A rare neurological disease in which several regions of the brain deteriorate. The cortex is severely affected, especially the fronto-parietal regions, located near the center-top of the head. Other, deeper brain regions are also affected, including parts of the basal ganglia, hence the name \"corticobasal\" degeneration. The combined loss of brain tissue in all these areas causes the symptoms and findings seen in people with CBD." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
@@ -3510,8 +3514,9 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : " imprecise term referring to dementia associated with CEREBROVASCULAR DISORDERS, including CEREBRAL INFARCTION (single or multiple), and conditions associated with chronic BRAIN ISCHEMIA. Diffuse, cortical, and subcortical subtypes have been described.\n"
+          "val" : "Vascular dementia is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by ischemia."
         },
+        "comments" : [ "imprecise term referring to dementia associated with CEREBROVASCULAR DISORDERS, including CEREBRAL INFARCTION (single or multiple), and conditions associated with chronic BRAIN ISCHEMIA. Diffuse, cortical, and subcortical subtypes have been described." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
@@ -3743,6 +3748,7 @@
         "definition" : {
           "val" : "FTD caused by CHMP2B mutations is frontotemporal dementia that is caused by CHMP2B mutations."
         },
+        "comments" : [ "Early personality change is the most common feature which can include less concern for others, an unkempt appearance, disinhibition, inappropriate emotional responses and restlessness which later can be accompanied by aggression. Apathy can also occur as the disease progresses. Hyperorality is also common, encompassing mouthing of non-food objects, over-eating of sweet foods and chain smoking. A progressive aphasia develops during the course of the disease, although normally not with features of PNFA or SD. It is characterised by reduced spontaneous speech with relative preservation of reading and repetition, most consistent with a dynamic aphasia. An overt motor syndrome develops late in the disease course which can include parkinsonian features, dystonia, pyramidal signs and myoclonus, ultimately leaving the patients bedridden. None of the patients have had any clinical signs of either upper or lower motor neuron impairment, and no neurophysiological EMG studies have been done so far in the Danish FTD-3 patients. A new branch of the FTD-3 family was recently identified and clinical descriptions of a further two cases were similar to those previously reported [21]. The average age of onset for FTD-3 is 58 years of age and the mean duration is 10 years. Ongoing neuropsychological studies indicate that some of the patients can have impaired memory function in the earlier phases of the disease, but this is not a prominent feature and most often not a subjective complaint by the patients." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
@@ -3820,17 +3826,17 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A disease course which realizes relapsing multiple sclerosis. "
+          "val" : "A disease course which realizes relapsing multiple sclerosis."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -3839,17 +3845,17 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A disease course which realizes primary progressive multiple sclerosis. "
+          "val" : "A disease course which realizes primary progressive multiple sclerosis."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -4725,6 +4731,9 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
         }, {
@@ -4733,9 +4742,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "diagnosis of nervous system disease"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -4852,11 +4858,11 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -4920,14 +4926,14 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "diagnosis of definite multiple sclerosis"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "Change entity URI"
@@ -4968,10 +4974,10 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "characterized by a brief but widespread attack of inflammation in the brain and spinal cord that damages myelin – the protective covering of nerve fibers.  ADEM often follows viral or bacterial infections, or less often, vaccination for measles, mumps, or rubella.  The symptoms of ADEM appear rapidly, beginning with encephalitis-like symptoms such as fever, fatigue, headache, nausea and vomiting, and in the most severe cases, seizures and coma.  ADEM typically damages white matter (brain tissue that takes its name from the white color of myelin), leading to neurological symptoms such as visual loss (due to inflammation of the optic nerve) in one or both eyes, weakness even to the point of paralysis, and difficulty coordinating voluntary muscle movements (such as those used in walking).  ADEM is sometimes misdiagnosed as a severe first attack of multiple sclerosis (MS), since the symptoms and the appearance of the white matter injury on brain imaging may be similar.  However, ADEM has several features which differentiate it from MS.  First, unlike MS patients, persons with ADEM will have rapid onset of fever, a history of recent infection or immunization, and some degree of impairment of consciousness, perhaps even coma; these features are not typically seen in MS.  Children are more likely than adults to have ADEM, whereas MS is a rare diagnosis in children.  In addition, ADEM usually consists of a single episode or attack of widespread myelin damage, while MS features many attacks over the course of time. "
+          "val" : "characterized by a brief but widespread attack of inflammation in the brain and spinal cord that damages myelin – the protective covering of nerve fibers.  ADEM often follows viral or bacterial infections, or less often, vaccination for measles, mumps, or rubella.  The symptoms of ADEM appear rapidly, beginning with encephalitis-like symptoms such as fever, fatigue, headache, nausea and vomiting, and in the most severe cases, seizures and coma.  ADEM typically damages white matter (brain tissue that takes its name from the white color of myelin), leading to neurological symptoms such as visual loss (due to inflammation of the optic nerve) in one or both eyes, weakness even to the point of paralysis, and difficulty coordinating voluntary muscle movements (such as those used in walking).  ADEM is sometimes misdiagnosed as a severe first attack of multiple sclerosis (MS), since the symptoms and the appearance of the white matter injury on brain imaging may be similar.  However, ADEM has several features which differentiate it from MS.  First, unlike MS patients, persons with ADEM will have rapid onset of fever, a history of recent infection or immunization, and some degree of impairment of consciousness, perhaps even coma; these features are not typically seen in MS.  Children are more likely than adults to have ADEM, whereas MS is a rare diagnosis in children.  In addition, ADEM usually consists of a single episode or attack of widespread myelin damage, while MS features many attacks over the course of time."
         },
         "xrefs" : [ {
-          "val" : "birnlex_12510"
+          "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12510"
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
@@ -5009,11 +5015,11 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "Change entity URI"
@@ -5028,7 +5034,7 @@
           "val" : "A diagnosis which asserts an organsim bears the disease primary progressive multiple sclerosis and is participating in a primary progressive multiple sclerosis disease course at the time the diagnosis is made."
         },
         "xrefs" : [ {
-          "val" : "birnlex_12516"
+          "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12516"
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
@@ -5053,14 +5059,14 @@
           "val" : "A diagnosis which asserts an organism bears relasping multiple sclerosis and is participating in a relasping multiple sclerosis disease course that has a relapsing remitting multiple sclerosis process profile at the time the diagnosis is made."
         },
         "xrefs" : [ {
-          "val" : "birnlex_12518"
+          "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518"
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "http://www.ninds.nih.gov/disorders/multiple_sclerosis/detail_multiple_sclerosis.htm#193393215  "
+          "val" : "http://www.ninds.nih.gov/disorders/multiple_sclerosis/detail_multiple_sclerosis.htm#193393215"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "Change entity URI"
@@ -5072,10 +5078,10 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence (MeSH).\n"
+          "val" : "inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence (MeSH)."
         },
         "xrefs" : [ {
-          "val" : "birnlex_12520"
+          "val" : "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12520"
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
@@ -5764,6 +5770,89 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0001156",
+      "lbl" : "diagnostic guideline action specification",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "Instructions for the clinician to diagnose the patient with the relevant disease, disorder, syndrome, or normal health when the diagnostic criteria provided by the diagnostic guideline are satisfied."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0001157",
+      "lbl" : "diagnostic guideline objective specification",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "The objective of a diagnostic guideline is for a clinician to determine whether or not the patient should be diagnosed with the relevant disease, disorder, or syndrome."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002000",
+      "lbl" : "memory deficit clinical finding",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002001",
+      "lbl" : "histopathological (brain biopsy or autopsy) evidence of Alzheimers disease",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002002",
+      "lbl" : "genetic evidence (mutation on chromosome 1, 14, or 21) of Alzheimers disease",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002003",
+      "lbl" : "dementia in the absence of other neurologic, psychiatric, or systemic disorders",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002004",
+      "lbl" : "dementia in the presence of a second systemic or brain disorder sufficient to produce dementia, which is not considered to be its primary cause",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002005",
+      "lbl" : "presence of an early and significant episodic memory impairment",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002006",
+      "lbl" : "presence of medial temporal lobe atrophy",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002007",
+      "lbl" : "abnormal cerebrospinal fluid biomarker",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002008",
+      "lbl" : "reduced glucose metabolism in bilateral temporal parietal regions measured by functional neuroimaging with PET",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002009",
+      "lbl" : "proven AD autosomal dominant mutation within the immediate family",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002010",
+      "lbl" : "sudden onset of episodic memory impairment",
+      "type" : "CLASS"
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0002011",
+      "lbl" : "normal physiological feature",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A physiological feature that has the quality of being normal in virtue of not being diseased, disordered, or presenting with a syndrome."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/ND_0002022",
       "lbl" : "leukodystrophy",
       "type" : "CLASS",
@@ -5782,7 +5871,7 @@
           "val" : "Discussion is required to determine the status of the leukodystrophies as asserted types of neurological diseases or whether they are best left as inferred types."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
-          "val" : "The distinguishing features of the leukodystrohies, aka dysmyelinating diseases, that separate them from demyelinating disease are that (1) the pathological processes invloved prevent the normal formation and maintence of myelin and (2) the eitology of the disease is hypothesized to be exclusively genetic. "
+          "val" : "The distinguishing features of the leukodystrohies, aka dysmyelinating diseases, that separate them from demyelinating disease are that (1) the pathological processes invloved prevent the normal formation and maintence of myelin and (2) the eitology of the disease is hypothesized to be exclusively genetic."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
@@ -5896,7 +5985,7 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
-          "val" : "Remove last sentence of defintion. \"Typically\" doesn't ontologize well. Nor do fill-in-the-blanks ;-)\n\nMark Jensen\n"
+          "val" : "Remove last sentence of defintion. \"Typically\" doesn't ontologize well. Nor do fill-in-the-blanks ;-)\n\nMark Jensen"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "Suggest removing 'mild' from label. Dementia is not a type of mild cognitive impairment. A syndrome of cognitive impairment makes more sense and tracks far better with reality. \n\nA diagnosis of MCI can be non-pathological, ie- normal ageing related cognitive decline.\n\nMark Jensen"
@@ -6104,81 +6193,6 @@
           "val" : "symptomatic disease"
         } ]
       }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003015",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003016",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003017",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003018",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003019",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003020",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003021",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003022",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003023",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003024",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003025",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003026",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003027",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003028",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003029",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003030",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003031",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003032",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003033",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003034",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003035",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003036",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003037",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003038",
-      "type" : "CLASS"
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND_0003039",
-      "type" : "CLASS"
     }, {
       "id" : "http://purl.obolibrary.org/obo/ND_0005001",
       "lbl" : "human being",
@@ -6597,17 +6611,17 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A disorder which is the material basis of a neurologcal disease. "
+          "val" : "A disorder which is the material basis of a neurologcal disease."
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -6672,13 +6686,13 @@
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "This may not be correct. It is possible that once we have the material bases for these diseases worked out, there may be no unifying property and the fact they are all neurolgical disorders will be inferred. But, for now, this class provides readability, organization and reasoning, etc."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -6990,13 +7004,13 @@
           "val" : "One way to solve the problem of defining MS variants is with process profiles.\n\nAs instance of a mutliple sclerosis disease course contains an instance of a process profile (relapsing remitting, secondary progressive or primary progressive) which characterizes the degree of neurological functioning of the organism that bears the disease.\n\nA class has been created to represent temporal parts of disease courses. However, the solution is still under development."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "This may belong under OGMS 'progressive disease course'. It is unlcear at this time how to make sense of the distinctions between OGMS disease courses. All realizations of MS, even the replapsing variant, are considerd progressive at some level of granularity."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
@@ -7087,14 +7101,14 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Alexander P. Cox"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -7422,14 +7436,14 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A multiple sclerosis disease course that is a temporal part of a relapsing multiple sclerosis disease course and is charaterized by a pattern of impairment in neurological functioning followed by periods of remission during which functioning continues to decrease but is at a lower level of disabilty than that of the relapse. "
+          "val" : "A multiple sclerosis disease course that is a temporal part of a relapsing multiple sclerosis disease course and is charaterized by a pattern of impairment in neurological functioning followed by periods of remission during which functioning continues to decrease but is at a lower level of disabilty than that of the relapse."
         },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
@@ -7445,13 +7459,13 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
-          "val" : "Part of a solution when process profiles were considered. Most likely this class will be deleted. "
+          "val" : "Part of a solution when process profiles were considered. Most likely this class will be deleted."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
@@ -7467,13 +7481,13 @@
         },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "characterizes the degree of deficit and overall worsening in neurological function (eg- muscle weakness or paralysis, optical disturbances, ambulation, etc.), inlcuding frequency of relapse and remisison, in a multiple sclerosis disease course measured according to a standardized scale such as the Kurtze Expanded Disability Status Scale (EDSS)."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
@@ -7491,14 +7505,14 @@
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "In the case of MS, the pattern (or profile) of progression of neurological impairment is a defining clinical feature. However, it is not clear how to represent this. \n\nDevelopment of this class is at an early stage and is not yet ready for implementation. The goal is to represent stages of a disease course, such as early, late, relapsing, remission, and so forth. An acute phase can be seen as a stage in a larger diseae course. The current OGMS representaition for disease courses, stages and parts, is not adequate. Or, at least, it is not adequately explained."
         }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Jensen"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "disease stage"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000232",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
@@ -7552,7 +7566,7 @@
           "val" : "http://purl.obolibrary.org/obo/IAO_0000428"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
-          "val" : "disorder. occurs when an artery to the brain is blocked.  The brain depends on its arteries to bring fresh blood from the heart and lungs. The blood carries oxygen and nutrients to the brain, and takes away carbon dioxide and cellular waste. If an artery is blocked, the brain cells (neurons) cannot make enough energy and will eventually stop working. If the artery remains blocked for more than a few minutes, the brain cells may die. The most common problem is narrowing of the arteries in the neck or head. This is most often caused by atherosclerosis, or gradual cholesterol deposition. If the arteries become too narrow, blood cells may collect and form blood clots. These blood clots can block the artery where they are formed (thrombosis), or can dislodge and become trapped in arteries closer to the brain (embolism). Another cause of  stroke is blood clots in the heart, which can occur as a result of irregular heartbeat (for example, atrial fibrillation), heart attack, or abnormalities of the heart valves. While these are the most common causes of ischemic stroke, there are many other possible causes. Examples include use of street drugs, traumatic injury to the blood vessels of the neck, or disorders of blood clotting. (http://www.strokecenter.org/patients/about-stroke/ischemic-stroke/)\n"
+          "val" : "disorder. occurs when an artery to the brain is blocked.  The brain depends on its arteries to bring fresh blood from the heart and lungs. The blood carries oxygen and nutrients to the brain, and takes away carbon dioxide and cellular waste. If an artery is blocked, the brain cells (neurons) cannot make enough energy and will eventually stop working. If the artery remains blocked for more than a few minutes, the brain cells may die. The most common problem is narrowing of the arteries in the neck or head. This is most often caused by atherosclerosis, or gradual cholesterol deposition. If the arteries become too narrow, blood cells may collect and form blood clots. These blood clots can block the artery where they are formed (thrombosis), or can dislodge and become trapped in arteries closer to the brain (embolism). Another cause of  stroke is blood clots in the heart, which can occur as a result of irregular heartbeat (for example, atrial fibrillation), heart attack, or abnormalities of the heart valves. While these are the most common causes of ischemic stroke, there are many other possible causes. Examples include use of street drugs, traumatic injury to the blood vessels of the neck, or disorders of blood clotting. (http://www.strokecenter.org/patients/about-stroke/ischemic-stroke/)"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -7607,7 +7621,7 @@
         "definition" : {
           "val" : "A thrombotic stroke is an ischemic stroke that occurs when diseased or damaged cerebral arteries become blocked by the formation of a blood clot within the brain."
         },
-        "comments" : [ "disorder. thrombotic stroke occurs when diseased or damaged cerebral arteries become blocked by the formation of a blood clot within the brain. Clinically referred to as cerebral thrombosis or cerebral infarction, this type of event is responsible for almost 50 percent of all strokes. Cerebral thrombosis can also be divided into an additional two categories that correlate to the location of the blockage within the brain: large-vessel thrombosis and small-vessel thrombosis. Large-vessel thrombosis is the term used when the blockage is in one of the brain’s larger blood-supplying arteries such as the carotid or middle cerebral, while small-vessel thrombosis involves one (or more) of the brain’s smaller, yet deeper, penetrating arteries. This latter type of stroke is also called a lacuner stroke.\n" ],
+        "comments" : [ "disorder. thrombotic stroke occurs when diseased or damaged cerebral arteries become blocked by the formation of a blood clot within the brain. Clinically referred to as cerebral thrombosis or cerebral infarction, this type of event is responsible for almost 50 percent of all strokes. Cerebral thrombosis can also be divided into an additional two categories that correlate to the location of the blockage within the brain: large-vessel thrombosis and small-vessel thrombosis. Large-vessel thrombosis is the term used when the blockage is in one of the brain’s larger blood-supplying arteries such as the carotid or middle cerebral, while small-vessel thrombosis involves one (or more) of the brain’s smaller, yet deeper, penetrating arteries. This latter type of stroke is also called a lacuner stroke." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -7630,7 +7644,7 @@
         "definition" : {
           "val" : "An embolic stroke is an ischemic stroke that is caused by a embolus that forms somewhere other than the brain."
         },
-        "comments" : [ "disorder. embolic stroke is also caused by a clot within an artery, but in this case the clot (or emboli) forms somewhere other than in the brain itself. Often from the heart, these emboli will travel in the bloodstream until they become lodged and cannot travel any farther. This naturally restricts the flow of blood to the brain and results in near-immediate physical and neurological deficits.\n" ],
+        "comments" : [ "disorder. embolic stroke is also caused by a clot within an artery, but in this case the clot (or emboli) forms somewhere other than in the brain itself. Often from the heart, these emboli will travel in the bloodstream until they become lodged and cannot travel any farther. This naturally restricts the flow of blood to the brain and results in near-immediate physical and neurological deficits." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -7727,12 +7741,15 @@
       "lbl" : "cerebral infarction due to embolism of cerebral arteries",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -7742,9 +7759,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -7756,18 +7770,18 @@
       "lbl" : "hemorrhagic cerebral infarction",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
-          "val" : "consider revision-marcus/naveed term consider moving/merging to CEREBELLAR HEMORRHAGE"
+          "val" : "TO DO: add a definition source."
         }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "consider revision-marcus/naveed term consider moving/merging to CEREBELLAR HEMORRHAGE"
         } ]
       }
     }, {
@@ -7807,7 +7821,7 @@
         "definition" : {
           "val" : "an Intracerebral hemorrhage is a hemmorhagic stroke with physical basis in the brain is caused by high blood pressure, trauma,vascular malformations and is the result of a blood vessel in the brain bursting and spilling over into the brain and results in brain cell damage and infaraction."
         },
-        "comments" : [ "Intracerebral hemorrhage. In an intracerebral hemorrhage, a blood vessel in the brain bursts and spills into the surrounding brain tissue, damaging brain cells. Brain cells beyond the leak are deprived of blood and damaged. High blood pressure, trauma, vascular malformations, use of blood-thinning medications and other conditions may cause intracerebral hemorrhage. " ],
+        "comments" : [ "Intracerebral hemorrhage. In an intracerebral hemorrhage, a blood vessel in the brain bursts and spills into the surrounding brain tissue, damaging brain cells. Brain cells beyond the leak are deprived of blood and damaged. High blood pressure, trauma, vascular malformations, use of blood-thinning medications and other conditions may cause intracerebral hemorrhage." ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -7966,18 +7980,18 @@
       "lbl" : "infarct of cerebrum due to iatrogenic cerebrovascular accident",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
-          "val" : "consider revision-marcus/naveed term consider moving/merging to CEREBELLAR HEMORRHAGE"
+          "val" : "TO DO: add a definition source."
         }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "consider revision-marcus/naveed term consider moving/merging to CEREBELLAR HEMORRHAGE"
         } ]
       }
     }, {
@@ -7985,10 +7999,10 @@
       "lbl" : "transient ischemic attack",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
         }, {
@@ -8001,10 +8015,10 @@
       "lbl" : "hemespheric transient ischemic attack",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
         }, {
@@ -8017,10 +8031,10 @@
       "lbl" : "brainstem transient ischemic attack",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
         }, {
@@ -8033,10 +8047,10 @@
       "lbl" : "lacunar transient ischemic attack",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
+        }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
         }, {
@@ -8063,12 +8077,15 @@
       "lbl" : "diagnosis of stroke as per Oxford Community Stroke Project",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "These are collections of diagnosis according to the OCSP"
@@ -8081,9 +8098,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8091,12 +8105,15 @@
       "lbl" : "diagnoisis of total anterior circulation stroke",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8109,9 +8126,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "TAC"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8119,12 +8133,15 @@
       "lbl" : "diagnoisis of lacunar stroke",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8137,9 +8154,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "LAC"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8147,12 +8161,15 @@
       "lbl" : "diagnoisis of partial anterior circulation stroke",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8165,9 +8182,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "PAC"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8175,12 +8189,15 @@
       "lbl" : "diagnoisis of posterior circulation stroke",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8193,9 +8210,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "POC"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8203,12 +8217,15 @@
       "lbl" : "diagnoisis of posterior circulation syndrome",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8221,9 +8238,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "POCS"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8231,12 +8245,15 @@
       "lbl" : "diagnoisis of posterior circulation infarct",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8249,9 +8266,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "POCI"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8259,12 +8273,15 @@
       "lbl" : "diagnoisis of posterior circulation hemorrhage",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8277,9 +8294,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "POCH"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8287,12 +8301,15 @@
       "lbl" : "diagnoisis of partial anterior circulation syndrome",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8305,9 +8322,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "PACS"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8315,12 +8329,15 @@
       "lbl" : "diagnoisis of partial anterior circulation infarct",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8333,9 +8350,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "PACI"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8343,12 +8357,15 @@
       "lbl" : "diagnoisis of partial anterior circulation hemorrhage",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8361,9 +8378,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "PACH"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8371,12 +8385,15 @@
       "lbl" : "diagnoisis of total anterior circulation syndrome",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8389,9 +8406,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "TACS"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8399,12 +8413,15 @@
       "lbl" : "diagnoisis of total anterior circulation infarct",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8417,9 +8434,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "TACI"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8427,12 +8441,15 @@
       "lbl" : "diagnoisis of total anterior circulation hemorrhage",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8445,9 +8462,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "TACH"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8455,12 +8469,15 @@
       "lbl" : "diagnoisis of lacunar syndrome",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8473,9 +8490,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "LACS"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8483,12 +8497,15 @@
       "lbl" : "diagnoisis of lacunar infarct",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8501,9 +8518,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "LACI"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8511,12 +8525,15 @@
       "lbl" : "diagnoisis of lacunar hemorrhage",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8529,9 +8546,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "LACH"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8539,12 +8553,15 @@
       "lbl" : "diagnosis of stroke as per Trial of Org 10172 in Acute Stroke Treatment",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
           "val" : "These are collections of diagnosis according to TOAST"
@@ -8560,9 +8577,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "TOAST"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8570,12 +8584,15 @@
       "lbl" : "diagnosis of large-artery atherosclerosis",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8585,9 +8602,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8595,12 +8609,15 @@
       "lbl" : "diagnosis of large-artery atherosclerosis due to embolus",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8610,9 +8627,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8620,12 +8634,15 @@
       "lbl" : "diagnosis of large-artery atherosclerosis due to thrombosis",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8635,9 +8652,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8645,12 +8659,15 @@
       "lbl" : "diagnosis of large-artery cardioembolism",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8660,9 +8677,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8670,12 +8684,15 @@
       "lbl" : "diagnosis of large-artery high-risk cardioembolism",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8685,9 +8702,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8695,12 +8709,15 @@
       "lbl" : "diagnosis of large-artery medium-risk cardioembolism",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8710,9 +8727,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8720,12 +8734,15 @@
       "lbl" : "diagnosis of small-vessel occlusion",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8738,9 +8755,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
           "val" : "diagnosis of lucane occlusion"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8748,12 +8762,15 @@
       "lbl" : "diagnosis of stroke of other determined aetiology",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8763,9 +8780,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -8773,12 +8787,15 @@
       "lbl" : "diagnosis of stroke of undetermined aetiology",
       "type" : "CLASS",
       "meta" : {
-        "definition" : {
-          "val" : "TO DO"
-        },
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000114",
           "val" : "http://purl.obolibrary.org/obo/IAO_0000123"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition source."
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000116",
+          "val" : "TO DO: add a definition."
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Donat Sule"
@@ -8788,9 +8805,6 @@
         }, {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Naveed Chaudhry"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000119",
-          "val" : "TO DO"
         } ]
       }
     }, {
@@ -9255,6 +9269,166 @@
         } ]
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004002",
+      "lbl" : "has diagnostic criterion",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A has diagnostic criterion B = B is either a necessary, sufficient, or partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004003",
+      "lbl" : "has major diagnostic criterion",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A has major diagnostic criterion B = B is a necessary or sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "has primary diagnostic criterion"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004004",
+      "lbl" : "has minor diagnostic criterion",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A has minor diagnostic criterion B = B is a non-necessary but partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "has secondary diagnostic criterion"
+        }, {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
+          "val" : "has supporting diagnostic criterion"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004005",
+      "lbl" : "satisfies",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A satisfies B = A is a clinical finding that matches diagnostic criterion A* which is part of diagnostic guideline B"
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004006",
+      "lbl" : "indicates definite presence of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A indicates definite presence of B = A is a diagnosis of a patient that hypothesizes with a very high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004007",
+      "lbl" : "indicates presence of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A indicates presence of B = A is a diagnosis of a patient that hypothesizes that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004008",
+      "lbl" : "is about",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004009",
+      "lbl" : "lacks clinical finding",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A lacks clinical finding B = B is a clinical finding, A is a diagnostic guideline, and the presence of B must be ruled out in order to conclude a diagnostic process with a diagnosis of A*, where A* is the diagnosis associated with A."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004010",
+      "lbl" : "indicates possible presence of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A indicates possible presence of B = A is a diagnosis of a patient that hypothesizes with a moderate degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004011",
+      "lbl" : "indicates probable presence of",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A indicates probable presence of B = A is a diagnosis of a patient that hypothesizes with a moderately high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/ND_0004012",
+      "lbl" : "warrants",
+      "type" : "PROPERTY",
+      "propertyType" : "OBJECT",
+      "meta" : {
+        "definition" : {
+          "val" : "A warrants B = A is a diagnostic guideline that has had its diagnostic criteria satisfied such that the physician is justified in concluding the diagnostic process for the patient with the diagnosis B."
+        },
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
+          "val" : "Alexander P. Cox"
+        } ]
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/RO_0000056",
       "lbl" : "participates_in",
       "type" : "PROPERTY",
@@ -9356,202 +9530,6 @@
           "val" : "http://purl.obolibrary.org/obo/ro.owl"
         } ]
       }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion",
-      "lbl" : "has diagnostic criterion",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A has diagnostic criterion B = B is either a necessary, sufficient, or partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion",
-      "lbl" : "has major diagnostic criterion",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A has major diagnostic criterion B = B is a necessary or sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
-          "val" : "has primary diagnostic criterion"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion",
-      "lbl" : "has minor diagnostic criterion",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A has minor diagnostic criterion B = B is a non-necessary but partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
-          "val" : "has secondary diagnostic criterion"
-        }, {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000118",
-          "val" : "has supporting diagnostic criterion"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#ND_satisfies",
-      "lbl" : "satisfies",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A satisfies B = A is a clinical finding that matches diagnostic criterion A* which is part of diagnostic guideline B"
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#definitely_indicates",
-      "lbl" : "indicates definite presence of",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A indicates definite presence of B = A is a diagnosis of a patient that hypothesizes with a very high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#indicates",
-      "lbl" : "indicates presence of",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A indicates presence of B = A is a diagnosis of a patient that hypothesizes that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#is_about",
-      "lbl" : "is about",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#lacks",
-      "lbl" : "lacks clinical finding",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A lacks clinical finding B = B is a clinical finding, A is a diagnostic guideline, and the presence of B must be ruled out in order to conclude a diagnostic process with a diagnosis of A*, where A* is the diagnosis associated with A."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#possibly_indicates",
-      "lbl" : "indicates possible presence of",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A indicates possible presence of B = A is a diagnosis of a patient that hypothesizes with a moderate degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#probably_indicates",
-      "lbl" : "indicates probable presence of",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A indicates probable presence of B = A is a diagnosis of a patient that hypothesizes with a moderately high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/ND#warrants",
-      "lbl" : "warrants",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "definition" : {
-          "val" : "A warrants B = A is a diagnostic guideline that has had its diagnostic criteria satisfied such that the physician is justified in concluding the diagnostic process for the patient with the diagnosis B."
-        },
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
-          "val" : "Alexander P. Cox"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/pr#derives_from",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000412",
-          "val" : "http://purl.obolibrary.org/obo/pr.owl"
-        } ]
-      }
-    }, {
-      "id" : "http://purl.obolibrary.org/obo/pr#part_of",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT",
-      "meta" : {
-        "basicPropertyValues" : [ {
-          "pred" : "http://purl.obolibrary.org/obo/IAO_0000412",
-          "val" : "http://purl.obolibrary.org/obo/pr.owl"
-        } ]
-      }
-    }, {
-      "id" : "http://www.obofoundry.org/ro/ro.owl#has_part",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT"
-    }, {
-      "id" : "http://www.obofoundry.org/ro/ro.owl#has_participant",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT"
-    }, {
-      "id" : "http://www.obofoundry.org/ro/ro.owl#located_in",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT"
-    }, {
-      "id" : "http://www.obofoundry.org/ro/ro.owl#part_of",
-      "type" : "PROPERTY",
-      "propertyType" : "OBJECT"
     }, {
       "id" : "http://purl.obolibrary.org/obo/IAO_0000111",
       "lbl" : "editor preferred term~editor preferred label",
@@ -9661,9 +9639,6 @@
         "definition" : {
           "val" : "An administrative note intended for its editor. It may not be included in the publication version of the ontology, so it should contain nothing necessary for end users to understand the ontology."
         },
-        "xrefs" : [ {
-          "val" : "IAO:0000116"
-        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000111",
           "val" : "editor note"
@@ -9773,16 +9748,13 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/IAO_0000232",
-      "lbl" : "curator notes",
+      "lbl" : "curator note",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION",
       "meta" : {
         "definition" : {
           "val" : "An administrative note of use for a curator but of no use for a user"
         },
-        "xrefs" : [ {
-          "val" : "IAO:0000232"
-        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000111",
           "val" : "curator note"
@@ -9868,27 +9840,17 @@
       "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://purl.org/dc/terms/contributor",
-      "lbl" : "contributor",
       "type" : "PROPERTY",
-      "propertyType" : "ANNOTATION",
-      "meta" : {
-        "xrefs" : [ {
-          "val" : "http://purl.org/dc/terms/contributor"
-        } ]
-      }
+      "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://purl.org/dc/terms/description",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://purl.org/dc/terms/license",
-      "lbl" : "license",
       "type" : "PROPERTY",
       "propertyType" : "ANNOTATION",
       "meta" : {
-        "xrefs" : [ {
-          "val" : "http://purl.org/dc/terms/license"
-        } ],
         "basicPropertyValues" : [ {
           "pred" : "http://purl.obolibrary.org/obo/IAO_0000117",
           "val" : "Mark Miller"
@@ -9924,14 +9886,8 @@
       "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://xmlns.com/foaf/0.1/homepage",
-      "lbl" : "homepage",
       "type" : "PROPERTY",
-      "propertyType" : "ANNOTATION",
-      "meta" : {
-        "xrefs" : [ {
-          "val" : "http://xmlns.com/foaf/0.1/homepage"
-        } ]
-      }
+      "propertyType" : "ANNOTATION"
     }, {
       "id" : "http://xmlns.com/foaf/0.1/mbox",
       "type" : "PROPERTY",
@@ -11258,6 +11214,10 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/ND_0001137"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/ND_0001139",
+      "pred" : "http://purl.obolibrary.org/obo/ND_0004009",
+      "obj" : "http://purl.obolibrary.org/obo/ND_0002010"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/ND_0001140",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/ND_0001105"
@@ -11322,6 +11282,14 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/ND_0001100"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/ND_0002003",
+      "pred" : "http://purl.obolibrary.org/obo/ND_0004008",
+      "obj" : "http://purl.obolibrary.org/obo/ND_0003000"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/ND_0002004",
+      "pred" : "http://purl.obolibrary.org/obo/ND_0004008",
+      "obj" : "http://purl.obolibrary.org/obo/ND_0003000"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/ND_0002022",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/ND_0000001"
@@ -11369,106 +11337,6 @@
       "sub" : "http://purl.obolibrary.org/obo/ND_0003012",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/ND_0000139"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003015",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003016",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003017",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003018",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003019",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003020",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003021",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003022",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003023",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003024",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003025",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003026",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003027",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003028",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003029",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003030",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003031",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003032",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003033",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003034",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003035",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003036",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003037",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003038",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
-    }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND_0003039",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0003006"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/ND_0005013",
       "pred" : "is_a",
@@ -11635,7 +11503,7 @@
       "obj" : "http://purl.obolibrary.org/obo/ND_0005509"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/ND_0005505",
-      "pred" : "http://www.obofoundry.org/ro/ro.owl#has_part",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000051",
       "obj" : "http://purl.obolibrary.org/obo/ND_0005023"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/ND_0005506",
@@ -11659,12 +11527,12 @@
       "obj" : "http://purl.obolibrary.org/obo/ND_0005023"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/ND_0005511",
-      "pred" : "http://purl.obolibrary.org/obo/BFO_0000127",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0000152"
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000051",
+      "obj" : "http://purl.obolibrary.org/obo/ND_0005018"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/ND_0005511",
-      "pred" : "http://www.obofoundry.org/ro/ro.owl#has_part",
-      "obj" : "http://purl.obolibrary.org/obo/ND_0005018"
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000127",
+      "obj" : "http://purl.obolibrary.org/obo/ND_0000152"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/ND_0006003",
       "pred" : "http://purl.obolibrary.org/obo/BFO_0000057",
@@ -12102,33 +11970,33 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/ND_0008034"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion",
+      "sub" : "http://purl.obolibrary.org/obo/ND_0004003",
       "pred" : "subPropertyOf",
-      "obj" : "http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion"
+      "obj" : "http://purl.obolibrary.org/obo/ND_0004002"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion",
+      "sub" : "http://purl.obolibrary.org/obo/ND_0004004",
       "pred" : "subPropertyOf",
-      "obj" : "http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion"
+      "obj" : "http://purl.obolibrary.org/obo/ND_0004002"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND#definitely_indicates",
+      "sub" : "http://purl.obolibrary.org/obo/ND_0004006",
       "pred" : "subPropertyOf",
-      "obj" : "http://purl.obolibrary.org/obo/ND#indicates"
+      "obj" : "http://purl.obolibrary.org/obo/ND_0004007"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND#indicates",
+      "sub" : "http://purl.obolibrary.org/obo/ND_0004007",
       "pred" : "subPropertyOf",
-      "obj" : "http://purl.obolibrary.org/obo/ND#is_about"
+      "obj" : "http://purl.obolibrary.org/obo/ND_0004008"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND#possibly_indicates",
+      "sub" : "http://purl.obolibrary.org/obo/ND_0004010",
       "pred" : "subPropertyOf",
-      "obj" : "http://purl.obolibrary.org/obo/ND#indicates"
+      "obj" : "http://purl.obolibrary.org/obo/ND_0004007"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND#probably_indicates",
+      "sub" : "http://purl.obolibrary.org/obo/ND_0004011",
       "pred" : "subPropertyOf",
-      "obj" : "http://purl.obolibrary.org/obo/ND#indicates"
+      "obj" : "http://purl.obolibrary.org/obo/ND_0004007"
     }, {
-      "sub" : "http://purl.obolibrary.org/obo/ND#warrants",
+      "sub" : "http://purl.obolibrary.org/obo/ND_0004012",
       "pred" : "subPropertyOf",
-      "obj" : "http://purl.obolibrary.org/obo/ND#is_about"
+      "obj" : "http://purl.obolibrary.org/obo/ND_0004008"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/BFO_0000050",
       "pred" : "inverseOf",
@@ -12143,22 +12011,22 @@
       "obj" : "http://purl.obolibrary.org/obo/ND_0004001"
     } ],
     "domainRangeAxioms" : [ {
-      "predicateId" : "http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion",
+      "predicateId" : "http://purl.obolibrary.org/obo/ND_0004002",
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/ND_0001100" ]
     }, {
-      "predicateId" : "http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion",
+      "predicateId" : "http://purl.obolibrary.org/obo/ND_0004003",
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/ND_0001100" ]
     }, {
-      "predicateId" : "http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion",
+      "predicateId" : "http://purl.obolibrary.org/obo/ND_0004004",
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/ND_0001100" ]
     }, {
-      "predicateId" : "http://purl.obolibrary.org/obo/ND#lacks",
+      "predicateId" : "http://purl.obolibrary.org/obo/ND_0004009",
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/ND_0001100" ]
     }, {
-      "predicateId" : "http://purl.obolibrary.org/obo/ND#warrants",
+      "predicateId" : "http://purl.obolibrary.org/obo/ND_0004012",
       "domainClassIds" : [ "http://purl.obolibrary.org/obo/ND_0001100" ]
     }, {
-      "predicateId" : "http://purl.obolibrary.org/obo/ND#ND_satisfies",
+      "predicateId" : "http://purl.obolibrary.org/obo/ND_0004005",
       "rangeClassIds" : [ "http://purl.obolibrary.org/obo/ND_0001100" ]
     } ],
     "propertyChainAxioms" : [ {

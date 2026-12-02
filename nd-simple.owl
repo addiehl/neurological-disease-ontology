@@ -156,9 +156,7 @@ We also have the outstanding issue of how to aim different definitions to differ
         <obo:IAO_0000115 xml:lang="en">An administrative note intended for its editor. It may not be included in the publication version of the ontology, so it should contain nothing necessary for end users to understand the ontology.</obo:IAO_0000115>
         <obo:IAO_0000117 xml:lang="en">PERSON:Daniel Schober</obo:IAO_0000117>
         <obo:IAO_0000119 xml:lang="en">GROUP:OBI:&lt;http://purl.obofoundry.org/obo/obi&gt;</obo:IAO_0000119>
-        <oboInOwl:hasDbXref>IAO:0000116</oboInOwl:hasDbXref>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
-        <rdfs:label>editor note</rdfs:label>
         <rdfs:label xml:lang="en">editor note</rdfs:label>
     </owl:AnnotationProperty>
     
@@ -219,11 +217,8 @@ We also have the outstanding issue of how to aim different definitions to differ
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000122"/>
         <obo:IAO_0000115 xml:lang="en">An administrative note of use for a curator but of no use for a user</obo:IAO_0000115>
         <obo:IAO_0000117 xml:lang="en">PERSON:Alan Ruttenberg</obo:IAO_0000117>
-        <oboInOwl:hasDbXref>IAO:0000232</oboInOwl:hasDbXref>
         <rdfs:isDefinedBy rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
-        <rdfs:label>curator note</rdfs:label>
         <rdfs:label xml:lang="en">curator note</rdfs:label>
-        <rdfs:label>curator notes</rdfs:label>
     </owl:AnnotationProperty>
     
 
@@ -287,10 +282,7 @@ We also have the outstanding issue of how to aim different definitions to differ
 
     <!-- http://purl.org/dc/terms/contributor -->
 
-    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor">
-        <oboInOwl:hasDbXref>http://purl.org/dc/terms/contributor</oboInOwl:hasDbXref>
-        <rdfs:label>contributor</rdfs:label>
-    </owl:AnnotationProperty>
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
     
 
 
@@ -305,8 +297,6 @@ We also have the outstanding issue of how to aim different definitions to differ
     <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
         <obo:IAO_0000117>Mark Miller</obo:IAO_0000117>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2018-05-11T13:47:29Z</dc:date>
-        <oboInOwl:hasDbXref>http://purl.org/dc/terms/license</oboInOwl:hasDbXref>
-        <rdfs:label>license</rdfs:label>
     </owl:AnnotationProperty>
     
 
@@ -337,10 +327,7 @@ We also have the outstanding issue of how to aim different definitions to differ
 
     <!-- http://xmlns.com/foaf/0.1/homepage -->
 
-    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/homepage">
-        <oboInOwl:hasDbXref>http://xmlns.com/foaf/0.1/homepage</oboInOwl:hasDbXref>
-        <rdfs:label>homepage</rdfs:label>
-    </owl:AnnotationProperty>
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/homepage"/>
     
 
 
@@ -683,6 +670,131 @@ is a shortcut for:
     
 
 
+    <!-- http://purl.obolibrary.org/obo/ND_0004002 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004002">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
+        <obo:IAO_0000115>A has diagnostic criterion B = B is either a necessary, sufficient, or partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>has diagnostic criterion</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004003 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004003">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND_0004002"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
+        <obo:IAO_0000115>A has major diagnostic criterion B = B is a necessary or sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <obo:IAO_0000118>has primary diagnostic criterion</obo:IAO_0000118>
+        <rdfs:label>has major diagnostic criterion</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004004 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004004">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND_0004002"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
+        <obo:IAO_0000115>A has minor diagnostic criterion B = B is a non-necessary but partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <obo:IAO_0000118>has secondary diagnostic criterion</obo:IAO_0000118>
+        <obo:IAO_0000118>has supporting diagnostic criterion</obo:IAO_0000118>
+        <rdfs:label>has minor diagnostic criterion</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004005 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004005">
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
+        <obo:IAO_0000115>A satisfies B = A is a clinical finding that matches diagnostic criterion A* which is part of diagnostic guideline B</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>satisfies</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004006 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004006">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND_0004007"/>
+        <obo:IAO_0000115>A indicates definite presence of B = A is a diagnosis of a patient that hypothesizes with a very high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>indicates definite presence of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004007 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004007">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND_0004008"/>
+        <obo:IAO_0000115>A indicates presence of B = A is a diagnosis of a patient that hypothesizes that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>indicates presence of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004008 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004008">
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>is about</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004009 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004009">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
+        <obo:IAO_0000115>A lacks clinical finding B = B is a clinical finding, A is a diagnostic guideline, and the presence of B must be ruled out in order to conclude a diagnostic process with a diagnosis of A*, where A* is the diagnosis associated with A.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>lacks clinical finding</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004010 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004010">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND_0004007"/>
+        <obo:IAO_0000115>A indicates possible presence of B = A is a diagnosis of a patient that hypothesizes with a moderate degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>indicates possible presence of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004011 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004011">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND_0004007"/>
+        <obo:IAO_0000115>A indicates probable presence of B = A is a diagnosis of a patient that hypothesizes with a moderately high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>indicates probable presence of</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0004012 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND_0004012">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND_0004008"/>
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
+        <obo:IAO_0000115>A warrants B = A is a diagnostic guideline that has had its diagnostic criteria satisfied such that the physician is justified in concluding the diagnostic process for the patient with the diagnosis B.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>warrants</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/RO_0000056 -->
 
     <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000056">
@@ -693,7 +805,6 @@ is a shortcut for:
         <obo:IAO_0000115 xml:lang="en">a relation between a continuant and a process, in which the continuant is somehow involved in the process</obo:IAO_0000115>
         <obo:IAO_0000118 xml:lang="en">participates_in</obo:IAO_0000118>
         <oboInOwl:hasDbXref>RO:0000056</oboInOwl:hasDbXref>
-        <rdfs:label>participates in</rdfs:label>
         <rdfs:label xml:lang="en">participates in</rdfs:label>
         <rdfs:label>participates_in</rdfs:label>
     </owl:ObjectProperty>
@@ -737,176 +848,8 @@ is a shortcut for:
         <obo:IAO_0000118 xml:lang="en">located_in</obo:IAO_0000118>
         <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/ro.owl"/>
         <oboInOwl:hasDbXref>RO:0001025</oboInOwl:hasDbXref>
-        <rdfs:label>located in</rdfs:label>
         <rdfs:label xml:lang="en">located in</rdfs:label>
         <rdfs:label>located_in</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion">
-        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
-        <obo:IAO_0000115>A has diagnostic criterion B = B is either a necessary, sufficient, or partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>has diagnostic criterion</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion"/>
-        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
-        <obo:IAO_0000115>A has major diagnostic criterion B = B is a necessary or sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <obo:IAO_0000118>has primary diagnostic criterion</obo:IAO_0000118>
-        <rdfs:label>has major diagnostic criterion</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion"/>
-        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
-        <obo:IAO_0000115>A has minor diagnostic criterion B = B is a non-necessary but partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <obo:IAO_0000118>has secondary diagnostic criterion</obo:IAO_0000118>
-        <obo:IAO_0000118>has supporting diagnostic criterion</obo:IAO_0000118>
-        <rdfs:label>has minor diagnostic criterion</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#ND_satisfies -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#ND_satisfies">
-        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
-        <obo:IAO_0000115>A satisfies B = A is a clinical finding that matches diagnostic criterion A* which is part of diagnostic guideline B</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>satisfies</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#definitely_indicates -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#definitely_indicates">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND#indicates"/>
-        <obo:IAO_0000115>A indicates definite presence of B = A is a diagnosis of a patient that hypothesizes with a very high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>indicates definite presence of</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#indicates -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#indicates">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND#is_about"/>
-        <obo:IAO_0000115>A indicates presence of B = A is a diagnosis of a patient that hypothesizes that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>indicates presence of</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#is_about -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#is_about">
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>is about</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#lacks -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#lacks">
-        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
-        <obo:IAO_0000115>A lacks clinical finding B = B is a clinical finding, A is a diagnostic guideline, and the presence of B must be ruled out in order to conclude a diagnostic process with a diagnosis of A*, where A* is the diagnosis associated with A.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>lacks clinical finding</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#possibly_indicates -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#possibly_indicates">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND#indicates"/>
-        <obo:IAO_0000115>A indicates possible presence of B = A is a diagnosis of a patient that hypothesizes with a moderate degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>indicates possible presence of</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#probably_indicates -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#probably_indicates">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND#indicates"/>
-        <obo:IAO_0000115>A indicates probable presence of B = A is a diagnosis of a patient that hypothesizes with a moderately high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>indicates probable presence of</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND#warrants -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/ND#warrants">
-        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/ND#is_about"/>
-        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/ND_0001100"/>
-        <obo:IAO_0000115>A warrants B = A is a diagnostic guideline that has had its diagnostic criteria satisfied such that the physician is justified in concluding the diagnostic process for the patient with the diagnosis B.</obo:IAO_0000115>
-        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <rdfs:label>warrants</rdfs:label>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/pr#derives_from -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/pr#derives_from">
-        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/pr.owl"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/pr#part_of -->
-
-    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/pr#part_of">
-        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/pr.owl"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- http://www.obofoundry.org/ro/ro.owl#has_part -->
-
-    <owl:ObjectProperty rdf:about="http://www.obofoundry.org/ro/ro.owl#has_part"/>
-    
-
-
-    <!-- http://www.obofoundry.org/ro/ro.owl#has_participant -->
-
-    <owl:ObjectProperty rdf:about="http://www.obofoundry.org/ro/ro.owl#has_participant"/>
-    
-
-
-    <!-- http://www.obofoundry.org/ro/ro.owl#located_in -->
-
-    <owl:ObjectProperty rdf:about="http://www.obofoundry.org/ro/ro.owl#located_in"/>
-    
-
-
-    <!-- http://www.obofoundry.org/ro/ro.owl#part_of -->
-
-    <owl:ObjectProperty rdf:about="http://www.obofoundry.org/ro/ro.owl#part_of">
-        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
     </owl:ObjectProperty>
     
 
@@ -970,7 +913,6 @@ As the root node in the ontology (disease branch), this may be best regarded as 
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>Central nervous system disease is a neurological disease that affects the central nervous system.</obo:IAO_0000115>
-        <obo:IAO_0000115>Diseases of any component of the brain (including the cerebral hemispheres, diencephalon, brain stem, and cerebellum) or the spinal cord.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000232>This is a defined class that is included for the purpose of capturing a representation of all diseases that affect the central nervous system.</obo:IAO_0000232>
@@ -979,6 +921,7 @@ As the root node in the ontology (disease branch), this may be best regarded as 
         <rdfs:comment>A neurological disease realized by processes which are manifested in the central nervous system of an organism OR for whichthe disorder is located in/part of CNS.
 
 One problem: does this mean ALL processes, how is relavence decided?</rdfs:comment>
+        <rdfs:comment>Diseases of any component of the brain (including the cerebral hemispheres, diencephalon, brain stem, and cerebellum) or the spinal cord.</rdfs:comment>
         <rdfs:label>central nervous system disease</rdfs:label>
     </owl:Class>
     
@@ -989,12 +932,12 @@ One problem: does this mean ALL processes, how is relavence decided?</rdfs:comme
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000003">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000001"/>
         <obo:IAO_0000115>A peripheral nervous system disease is a neurological disease that affects the peripheral nervous system.</obo:IAO_0000115>
-        <obo:IAO_0000115>Diseases of the peripheral nerves external to the brain and spinal cord, which includes diseases of the nerve roots, ganglia, plexi, autonomic nerves, sensory nerves, and motor nerves.
-Donat Sule</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000232>This is a defined class that is included for the purpose of capturing a representation of all diseases that affect the peripheral nervous system.</obo:IAO_0000232>
         <obo:IAO_0000411 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000420"/>
         <oboInOwl:hasDbXref>http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi</oboInOwl:hasDbXref>
+        <rdfs:comment>Diseases of the peripheral nerves external to the brain and spinal cord, which includes diseases of the nerve roots, ganglia, plexi, autonomic nerves, sensory nerves, and motor nerves.
+Donat Sule</rdfs:comment>
         <rdfs:label>peripheral nervous system disease</rdfs:label>
     </owl:Class>
     
@@ -1028,9 +971,7 @@ Donat Sule</obo:IAO_0000115>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000428"/>
-        <obo:IAO_0000115>An acquired organic mental disorder with loss of intellectual abilities of sufficient severity to interfere with social or occupational functioning. The dysfunction is multifaceted and involves memory, behavior, personality, judgment, attention, spatial relations, language, abstract thought, and other executive functions. The intellectual decline is usually progressive, and initially spares the level of consciousness.</obo:IAO_0000115>
         <obo:IAO_0000115>Dementia is a neurological disease where at least two cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia.</obo:IAO_0000115>
-        <obo:IAO_0000115>a descriptive term for a collection of symptoms that can be caused by a number of disorders that affect the brain. People with dementia have significantly impaired intellectual functioning that interferes with normal activities and relationships. They also lose their ability to solve problems and maintain emotional control, and they may experience personality changes and behavioral problems, such as agitation, delusions, and hallucinations. While memory loss is a common symptom of dementia, memory loss by itself does not mean that a person has dementia.</obo:IAO_0000115>
         <obo:IAO_0000116>Neither of these defintion are correct. This is a simple &quot;syntactic&quot; class, and as such needs only a straightforward defintion. The explanatory exposition belongs with the description of the syndrome. 
 
 Eg- A neurological disease which results in [produces] dementia syndrome.
@@ -1039,7 +980,7 @@ Eg- A neurological disease which results in [produces] dementia syndrome.
         <obo:IAO_0000116>This is a defined class that is included for the purpose of representing all diseases that result in dementia (the syndrome).</obo:IAO_0000116>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>dementia disease</obo:IAO_0000118>
-        <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/dementias/dementia.htm </obo:IAO_0000119>
+        <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/dementias/dementia.htm</obo:IAO_0000119>
         <obo:IAO_0000232>Should the logical definition for this class be simply:
 disease and (&apos;results in&apos; some dementia)
 instead?
@@ -1047,6 +988,7 @@ instead?
 Alexander P. Cox</obo:IAO_0000232>
         <obo:IAO_0000411 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000420"/>
         <oboInOwl:hasDbXref>http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?field=uid&amp;term=D003704</oboInOwl:hasDbXref>
+        <rdfs:comment>An acquired organic mental disorder with loss of intellectual abilities of sufficient severity to interfere with social or occupational functioning. The dysfunction is multifaceted and involves memory, behavior, personality, judgment, attention, spatial relations, language, abstract thought, and other executive functions. The intellectual decline is usually progressive, and initially spares the level of consciousness.</rdfs:comment>
         <rdfs:comment>Check Kinga&apos;s slides for all 6 domains of cognitive function!
 
 *** UPDATE ***
@@ -1064,6 +1006,7 @@ Functional abilities
 
 *** CHANGE COGNITIVE DEFICITS IN ALL INSTANCES OF DEMENTIA TO WHATEVER LIST IS USED IN THIS DEFINITION ***
 Update: I think that all affected definitions have been changed, but this should be rechecked. (Alex Cox)</rdfs:comment>
+        <rdfs:comment>a descriptive term for a collection of symptoms that can be caused by a number of disorders that affect the brain. People with dementia have significantly impaired intellectual functioning that interferes with normal activities and relationships. They also lose their ability to solve problems and maintain emotional control, and they may experience personality changes and behavioral problems, such as agitation, delusions, and hallucinations. While memory loss is a common symptom of dementia, memory loss by itself does not mean that a person has dementia.</rdfs:comment>
         <rdfs:label>disease resulting in dementia</rdfs:label>
     </owl:Class>
     
@@ -1074,10 +1017,9 @@ Update: I think that all affected definitions have been changed, but this should
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000007">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000001"/>
         <obo:IAO_0000115>An autonomic nervous system disease is a neurological disease that affects the autonomic nervous system.</obo:IAO_0000115>
-        <obo:IAO_0000115>Diseases of the parasympathetic or sympathetic divisions of the AUTONOMIC NERVOUS SYSTEM; which has components located in the CENTRAL NERVOUS SYSTEM and PERIPHERAL NERVOUS SYSTEM. Autonomic dysfunction may be associated with HYPOTHALAMIC DISEASES; BRAIN STEM disorders; SPINAL CORD DISEASES; and PERIPHERAL NERVOUS SYSTEM DISEASES. Manifestations include impairments of vegetative functions including the maintenance of BLOOD PRESSURE; HEART RATE; pupil function; SWEATING; REPRODUCTIVE AND URINARY PHYSIOLOGY; and DIGESTION.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <oboInOwl:hasDbXref>birnlex_12579</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12579</oboInOwl:hasDbXref>
+        <rdfs:comment>Diseases of the parasympathetic or sympathetic divisions of the AUTONOMIC NERVOUS SYSTEM; which has components located in the CENTRAL NERVOUS SYSTEM and PERIPHERAL NERVOUS SYSTEM. Autonomic dysfunction may be associated with HYPOTHALAMIC DISEASES; BRAIN STEM disorders; SPINAL CORD DISEASES; and PERIPHERAL NERVOUS SYSTEM DISEASES. Manifestations include impairments of vegetative functions including the maintenance of BLOOD PRESSURE; HEART RATE; pupil function; SWEATING; REPRODUCTIVE AND URINARY PHYSIOLOGY; and DIGESTION.</rdfs:comment>
         <rdfs:label>autonomic nervous system disease</rdfs:label>
     </owl:Class>
     
@@ -1087,9 +1029,7 @@ Update: I think that all affected definitions have been changed, but this should
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000008">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000007"/>
-        <obo:IAO_0000115>A disease of the enteric nervous system (which directly controls the gastrointestinal system).
-
-</obo:IAO_0000115>
+        <obo:IAO_0000115>A disease of the enteric nervous system (which directly controls the gastrointestinal system).</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <rdfs:comment>This term is not included in the NIF-Dysfunction ontology, but is a plausible sister class of both &apos;sympathetic nervous system disease&apos; and &apos;parasympathetic nervous system disease&apos;.</rdfs:comment>
         <rdfs:label>enteric nervous system disease</rdfs:label>
@@ -1117,11 +1057,11 @@ Update: I think that all affected definitions have been changed, but this should
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000010">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000009"/>
-        <obo:IAO_0000115>AIDS is primarily an immune system disorder caused by the human immunodeficiency virus (HIV), but it can also affect the nervous system. HIV does not appear to directly invade nerve cells but it jeopardizes their health and function, causing symptoms such as confusion, forgetfulness, behavioral changes, severe headaches, progressive weakness, loss of sensation in the arms and legs, stroke, cognitive motor impairment, or damage to the peripheral nerves. Other complications that can occur as a result of HIV infection or the drugs used to treat it include pain, seizures, shingles, spinal cord problems, lack of coordination, difficult or painful swallowing, anxiety disorder, depression, fever, vision loss, gait disorders, destruction of brain tissue, and coma. Other AIDS-related nervous system disorders may be caused by certain cancers or by illnesses that would not otherwise affect people with healthy immune systems. Among the most common neurological complications are: AIDS dementia complex, causing symptoms such as encephalitis (inflammation of the brain), behavioral changes, and a gradual decline in cognitive function; central nervous system lymphomas, cancerous tumors that either begin in the brain or result from a cancer that has spread from another site in the body; cryptococcal meningitis; cytomegalovirus infections; herpes virus infections; neuropathy; neurosyphilis; progressive multifocal leukoencephalopathy (PML); and psychological and neuropsychiatric disorders.</obo:IAO_0000115>
         <obo:IAO_0000115>HIV related dementia is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by an HIV infection.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>HIV-related dementia</obo:IAO_0000118>
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Neurological_Complications_of_AIDS</obo:IAO_0000119>
+        <rdfs:comment>AIDS is primarily an immune system disorder caused by the human immunodeficiency virus (HIV), but it can also affect the nervous system. HIV does not appear to directly invade nerve cells but it jeopardizes their health and function, causing symptoms such as confusion, forgetfulness, behavioral changes, severe headaches, progressive weakness, loss of sensation in the arms and legs, stroke, cognitive motor impairment, or damage to the peripheral nerves. Other complications that can occur as a result of HIV infection or the drugs used to treat it include pain, seizures, shingles, spinal cord problems, lack of coordination, difficult or painful swallowing, anxiety disorder, depression, fever, vision loss, gait disorders, destruction of brain tissue, and coma. Other AIDS-related nervous system disorders may be caused by certain cancers or by illnesses that would not otherwise affect people with healthy immune systems. Among the most common neurological complications are: AIDS dementia complex, causing symptoms such as encephalitis (inflammation of the brain), behavioral changes, and a gradual decline in cognitive function; central nervous system lymphomas, cancerous tumors that either begin in the brain or result from a cancer that has spread from another site in the body; cryptococcal meningitis; cytomegalovirus infections; herpes virus infections; neuropathy; neurosyphilis; progressive multifocal leukoencephalopathy (PML); and psychological and neuropsychiatric disorders.</rdfs:comment>
         <rdfs:comment>change label to &apos;HIV related dementia&apos;</rdfs:comment>
         <rdfs:label>HIV related dementia</rdfs:label>
     </owl:Class>
@@ -1134,10 +1074,10 @@ Update: I think that all affected definitions have been changed, but this should
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000114"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000159"/>
         <obo:IAO_0000115>Dementia associated with Huntingtons disease is Huntingtons disease that results in dementia.</obo:IAO_0000115>
-        <obo:IAO_0000115>Huntington disease (HD) is a devastating disorder that destroys nerve cells (neurons) in parts of the brain. It also lowers levels of chemicals called neurotransmitters that carry signals in the brain. Loss of these cells and neurotransmitters causes uncontrolled movements, loss of mental abilities, and changes in personality, emotional state, or behavior. Mental, emotional, or behavioral decline severe enough to interfere with the ability to carry out everyday activities is known as dementia. </obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.emedicinehealth.com/huntington_disease_dementia/article_em.htm</obo:IAO_0000119>
         <rdfs:comment>*** DOUBLE-CHECK THIS LABEL ***</rdfs:comment>
+        <rdfs:comment>Huntington disease (HD) is a devastating disorder that destroys nerve cells (neurons) in parts of the brain. It also lowers levels of chemicals called neurotransmitters that carry signals in the brain. Loss of these cells and neurotransmitters causes uncontrolled movements, loss of mental abilities, and changes in personality, emotional state, or behavior. Mental, emotional, or behavioral decline severe enough to interfere with the ability to carry out everyday activities is known as dementia.</rdfs:comment>
         <rdfs:label>dementia associated with Huntingtons disease</rdfs:label>
     </owl:Class>
     
@@ -1269,8 +1209,7 @@ Frey&apos;s syndrome often results as a side effect of parotid gland surgery. Th
         <obo:IAO_0000115>a disorder of autonomic nervous system (ANS) function. Most physicians view dysautonomia in terms of failure of the sympathetic or parasympathetic components of the ANS, but dysautonomia involving excessive ANS activities also can occur. Dysautonomia can be local, as in reflex sympathetic dystrophy, or generalized, as in pure autonomic failure. It can be acute and reversible, as in Guillain-Barre syndrome, or chronic and progressive. Several common conditions such as diabetes and alcoholism can include dysautonomia. Dysautonomia also can occur as a primary condition or in association with degenerative neurological diseases such as Parkinson&apos;s disease.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://en.wikipedia.org/wiki/Familial_dysautonomia</obo:IAO_0000119>
-        <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/dysautonomia/dysautonomia.htm
-</obo:IAO_0000119>
+        <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/dysautonomia/dysautonomia.htm</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12561</oboInOwl:hasDbXref>
         <rdfs:comment>There is conflict between labeling familial dysautonomia as a disease or as a disorder.</rdfs:comment>
         <rdfs:label>familial dysautonomia</rdfs:label>
@@ -1298,8 +1237,7 @@ Frey&apos;s syndrome often results as a side effect of parotid gland surgery. Th
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/reflex_sympathetic_dystrophy/reflex_sympathetic_dystrophy.htm</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12584</oboInOwl:hasDbXref>
-        <rdfs:comment>consider merging with Synonym(s):   Reflex Sympathetic Dystrophy Syndrome, Causalgia (source http://www.ninds.nih.gov/disorders/reflex_sympathetic_dystrophy/reflex_sympathetic_dystrophy.htm)
-</rdfs:comment>
+        <rdfs:comment>consider merging with Synonym(s):   Reflex Sympathetic Dystrophy Syndrome, Causalgia (source http://www.ninds.nih.gov/disorders/reflex_sympathetic_dystrophy/reflex_sympathetic_dystrophy.htm)</rdfs:comment>
         <rdfs:label>causalgia</rdfs:label>
     </owl:Class>
     
@@ -1366,8 +1304,7 @@ Synonyms for multiple system atrophy include: Shy-Drager syndrome Neurologic ort
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000023">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000003"/>
         <obo:IAO_0000115>Charcot–Marie–Tooth disease (CMT), known also as Morbus Charcot-Marie-Tooth, Charcot-Marie-Tooth neuropathy, hereditary motor and sensory neuropathy (HMSN), hereditary sensorimotor neuropathy (HSMN), or peroneal muscular atrophy, is an inherited disorder of nerves (neuropathy) that takes different forms. It is characterized by loss of muscle tissue and touch sensation, predominantly in the feet and legs but also in the hands and arms in the advanced stages of disease. Currently incurable, this disease is one of the most common inherited neurological disorders.</obo:IAO_0000115>
-        <obo:IAO_0000115>one of the most common inherited neurological disorders, affecting approximately 1 in 2,500 people in the United States.  CMT,  also known as hereditary motor and sensory neuropathy (HMSN) or peroneal muscular atrophy, comprises a group of disorders caused by mutations in genes that affect the normal function of the peripheral nerves.  The peripheral nerves lie outside the brain and spinal cord and supply the muscles and sensory organs in the limbs.  A typical feature includes weakness of the foot and lower leg muscles, which may result in foot drop and a high-stepped gait with frequent tripping or falls. Foot deformities, such as high arches and hammertoes (a condition in which the middle joint of a toe bends upwards), are also characteristic due to weakness of the small muscles in the feet.
-</obo:IAO_0000115>
+        <obo:IAO_0000115>one of the most common inherited neurological disorders, affecting approximately 1 in 2,500 people in the United States.  CMT,  also known as hereditary motor and sensory neuropathy (HMSN) or peroneal muscular atrophy, comprises a group of disorders caused by mutations in genes that affect the normal function of the peripheral nerves.  The peripheral nerves lie outside the brain and spinal cord and supply the muscles and sensory organs in the limbs.  A typical feature includes weakness of the foot and lower leg muscles, which may result in foot drop and a high-stepped gait with frequent tripping or falls. Foot deformities, such as high arches and hammertoes (a condition in which the middle joint of a toe bends upwards), are also characteristic due to weakness of the small muscles in the feet.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://en.wikipedia.org/wiki/Charcot%E2%80%93Marie%E2%80%93Tooth_disease</obo:IAO_0000119>
         <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/charcot_marie_tooth/charcot_marie_tooth.htm</obo:IAO_0000119>
@@ -1514,7 +1451,7 @@ MJ</rdfs:comment>
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000031">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000026"/>
-        <obo:IAO_0000115>Diffuse Cerebral Sclerosis of Schilder is a rare central nervous system demyelinating condition affecting children and young adults. Pathologic findings include a large, sharply defined, asymmetric focus of myelin destruction that may involve an entire lobe or cerebral hemisphere. The clinical course tends to be progressive and includes dementia, cortical blindness, cortical deafness, spastic hemiplegia, and pseudobulbar palsy. Concentric sclerosis of Balo is differentiated from diffuse cerebral sclerosis of Schilder by the pathologic finding of alternating bands of destruction and preservation of myelin in concentric rings. Alpers&apos; Syndrome refers to a heterogeneous group of diseases that feature progressive cerebral deterioration and liver disease. (From Adams et al., Principles of Neurology, 6th ed, p914; Dev Neurosci 1991;13(4-5):267-73) </obo:IAO_0000115>
+        <obo:IAO_0000115>Diffuse Cerebral Sclerosis of Schilder is a rare central nervous system demyelinating condition affecting children and young adults. Pathologic findings include a large, sharply defined, asymmetric focus of myelin destruction that may involve an entire lobe or cerebral hemisphere. The clinical course tends to be progressive and includes dementia, cortical blindness, cortical deafness, spastic hemiplegia, and pseudobulbar palsy. Concentric sclerosis of Balo is differentiated from diffuse cerebral sclerosis of Schilder by the pathologic finding of alternating bands of destruction and preservation of myelin in concentric rings. Alpers&apos; Syndrome refers to a heterogeneous group of diseases that feature progressive cerebral deterioration and liver disease. (From Adams et al., Principles of Neurology, 6th ed, p914; Dev Neurosci 1991;13(4-5):267-73)</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12509</oboInOwl:hasDbXref>
         <rdfs:label>diffuse cerebral sclerosis of Schilder</rdfs:label>
@@ -1533,10 +1470,10 @@ MJ</rdfs:comment>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>The least common variant of multiple sclerosis, which is characterized by an immediate worsening in neurological functioning without intitial accute exacerbations and no return to homeostasis.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000118>PPMS</obo:IAO_0000118>
         <obo:IAO_0000118>progressive relapsing multiple sclerosis</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000232 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12515</oboInOwl:hasDbXref>
         <rdfs:label>primary progressive multiple sclerosis</rdfs:label>
@@ -1557,11 +1494,8 @@ MJ</rdfs:comment>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000428"/>
         <obo:IAO_0000115>An autoimmune demyelinating disease which is realized through marked episodes of neurological disability in the central nervous system, disseminated in both time and space following one of several predicable patterns of worsening.</obo:IAO_0000115>
         <obo:IAO_0000116>Based on underlying pathology and genetic markers, there seem to be two to four subtypes: a replasing (most comon) varaint, an immediately progressive variant, and possibly the Marbiug and Devic variants. The common clinical variants of RRMS, SPMS, and PPMS are actually distinct disease courses, which realize the relapsing and progressive types of MS.</obo:IAO_0000116>
-        <obo:IAO_0000116>Defintion needs revison once the material basis is sorted out. </obo:IAO_0000116>
-        <obo:IAO_0000116>Multiple sclerosis (MS) is a demylinating disease of the central nervous system in which the bearer&apos;s immune system causes demylination of neurons which must be disseminated in both time and space. MS can range from relatively benign to somewhat disabling to devastating, as communication between the brain and other parts of the body is disrupted.  Many investigators believe MS to be an autoimmune disease -- one in which the body, through its immune system, launches a defensive attack against its own tissues. In the case of MS, it is the nerve-insulating myelin that comes under assault. Such assaults may be linked to an unknown environmental trigger, perhaps a virus. 
-
-
-</obo:IAO_0000116>
+        <obo:IAO_0000116>Defintion needs revison once the material basis is sorted out.</obo:IAO_0000116>
+        <obo:IAO_0000116>Multiple sclerosis (MS) is a demylinating disease of the central nervous system in which the bearer&apos;s immune system causes demylination of neurons which must be disseminated in both time and space. MS can range from relatively benign to somewhat disabling to devastating, as communication between the brain and other parts of the body is disrupted.  Many investigators believe MS to be an autoimmune disease -- one in which the body, through its immune system, launches a defensive attack against its own tissues. In the case of MS, it is the nerve-insulating myelin that comes under assault. Such assaults may be linked to an unknown environmental trigger, perhaps a virus.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000118>MS</obo:IAO_0000118>
         <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/multiple_sclerosis/multiple_sclerosis.htm</obo:IAO_0000119>
@@ -1576,16 +1510,15 @@ MJ</rdfs:comment>
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000036">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000033"/>
         <obo:IAO_0000115>A type of multiple sclerosis which presents clinically with an overall relapsing profile of neurological worsening, measured according to a disability scale, such as the Kurtze Expanded Disability Status Scale (EDSS). The most common variant of multiple sclerosis, which is characterized by acute relapses with a return to either non-worsening or declining neurological functioning, known as remission. During the relapsing remitting phase, remission can be at the same level of clinical functioning as before the relapse, or at lower level, but homeostasis is achieved. Whereas, during the secondary progressive phase, a gradual deterioration in functioning occurs between relapses. Sometimes acute exacerbations may dissapear altogether. It is hypothesized the start of the secondary progressive phase correlates to a particular threshold of accumulating permanent damage to axons or the lack of ability to remyelinate.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000118>RRMS</obo:IAO_0000118>
         <obo:IAO_0000118>SPMS</obo:IAO_0000118>
         <obo:IAO_0000118>relapsing remitting multiple sclerosis</obo:IAO_0000118>
-        <obo:IAO_0000118>secondary progressive multiple sclerosis </obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
+        <obo:IAO_0000118>secondary progressive multiple sclerosis</obo:IAO_0000118>
         <obo:IAO_0000232 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518
-and
-http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12517</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12517</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518</oboInOwl:hasDbXref>
         <rdfs:label>relapsing multiple sclerosis</rdfs:label>
     </owl:Class>
     
@@ -1598,7 +1531,7 @@ http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12517</o
         <obo:IAO_0000115>Neuromyelitis optica (NMO), also known as Devic&apos;s disease or Devic&apos;s syndrome, is an autoimmune, inflammatory disorder in which a person&apos;s own immune system attacks the optic nerves and spinal cord. This produces an inflammation of the optic nerve (optic neuritis) and the spinal cord (myelitis). Although inflammation may also affect the brain, the lesions are different from those observed in the related condition multiple sclerosis (MS). Spinal cord lesions lead to varying degrees of weakness or paralysis in the legs or arms, loss of sensation (including blindness), and/or bladder and bowel dysfunction.
 
 Devic&apos;s disease is a rare disorder which resembles MS in several ways, but requires a different course of treatment for optimal results. NMO has also been suggested to be a variant form of acute disseminated encephalomyelitis. The likely target of the autoimmune attack at least in some patients with NMO has been identified; it is a protein of the nervous system cells called aquaporin 4.</obo:IAO_0000115>
-        <obo:IAO_0000115>an uncommon disease syndrome of the central nervous system (CNS) that affects the optic nerves and spinal cord. Individuals with NMO develop optic neuritis, which causes pain in the eye and vision loss, and transverse myelitis, which causes weakness, numbness, and sometimes paralysis of the arms and legs, along with sensory disturbances and loss of bladder and bowel control. NMO leads to loss of myelin, which is a fatty substance that surrounds nerve fibers and helps nerve signals move from cell to cell. The syndrome can also damage nerve fibers and leave areas of broken-down tissue. In the disease process of NMO, for reasons that aren&apos;t yet clear, immune system cells and antibodies attack and destroy myelin cells in the optic nerves and the spinal cord. </obo:IAO_0000115>
+        <obo:IAO_0000115>an uncommon disease syndrome of the central nervous system (CNS) that affects the optic nerves and spinal cord. Individuals with NMO develop optic neuritis, which causes pain in the eye and vision loss, and transverse myelitis, which causes weakness, numbness, and sometimes paralysis of the arms and legs, along with sensory disturbances and loss of bladder and bowel control. NMO leads to loss of myelin, which is a fatty substance that surrounds nerve fibers and helps nerve signals move from cell to cell. The syndrome can also damage nerve fibers and leave areas of broken-down tissue. In the disease process of NMO, for reasons that aren&apos;t yet clear, immune system cells and antibodies attack and destroy myelin cells in the optic nerves and the spinal cord.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>Devic&apos;s Disease</obo:IAO_0000118>
         <obo:IAO_0000118>Devic&apos;s Syndrome</obo:IAO_0000118>
@@ -1657,12 +1590,11 @@ Paraneoplastic myelitis usually occurs in association with encephalitis.</obo:IA
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000040">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000038"/>
-        <obo:IAO_0000115>Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)
-</obo:IAO_0000115>
         <obo:IAO_0000115>Post infectious myelitis is transverse myelitis that occurs as the result of an infection.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12521</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&amp;index=8798&amp;field=all&amp;HM=&amp;II=&amp;PA=&amp;form=&amp;input=</oboInOwl:hasDbXref>
+        <rdfs:comment>Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)</rdfs:comment>
         <rdfs:label>post infectious myelitis</rdfs:label>
     </owl:Class>
     
@@ -1672,11 +1604,11 @@ Paraneoplastic myelitis usually occurs in association with encephalitis.</obo:IA
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000041">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000040"/>
-        <obo:IAO_0000115>Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)</obo:IAO_0000115>
         <obo:IAO_0000115>Post vaccinal myelitis is transverse myelitis that occurs in response to a vaccination.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12522</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&amp;index=8798&amp;field=all&amp;HM=&amp;II=&amp;PA=&amp;form=&amp;input=</oboInOwl:hasDbXref>
+        <rdfs:comment>Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)</rdfs:comment>
         <rdfs:comment>Why is &apos;post vaccinal myelitis&apos; a subclass of &apos;post infectious myelitis&apos;?</rdfs:comment>
         <rdfs:label>post vaccinal myelitis</rdfs:label>
     </owl:Class>
@@ -1697,13 +1629,12 @@ Examples include:
     megalencephalic leukoencephalopathy with subcortical cysts
     metachromatic leukodystrophy
     X-linked adrenoleukodystrophy</obo:IAO_0000115>
-        <obo:IAO_0000115>Inherited conditions characterized by a loss of MYELIN in the central nervous system.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000119>http://en.wikipedia.org/wiki/Hereditary_CNS_demyelinating_disease</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12526</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&amp;index=18793&amp;field=all&amp;HM=&amp;II=&amp;PA=&amp;form=&amp;input=
-</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&amp;index=18793&amp;field=all&amp;HM=&amp;II=&amp;PA=&amp;form=&amp;input=</oboInOwl:hasDbXref>
+        <rdfs:comment>Inherited conditions characterized by a loss of MYELIN in the central nervous system.</rdfs:comment>
         <rdfs:comment>Recommnend deleting. The fact a disease (any disease, genetic or otherwise) is a CNS disease should be inferred. This is according to the hierarchical structure for diseases ND supports.
 
 MJ</rdfs:comment>
@@ -1734,8 +1665,7 @@ Although this disorder affects the growth and/or development of myelin, leukodys
         <obo:IAO_0000118>X-linked ALD</obo:IAO_0000118>
         <obo:IAO_0000118>X-linked adrenoleukodystrophy</obo:IAO_0000118>
         <obo:IAO_0000119>http://en.wikipedia.org/wiki/X-linked_adrenoleukodystrophy</obo:IAO_0000119>
-        <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/adrenoleukodystrophy/adrenoleukodystrophy.htm
-</obo:IAO_0000119>
+        <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/adrenoleukodystrophy/adrenoleukodystrophy.htm</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12527</oboInOwl:hasDbXref>
         <rdfs:label>adrenoleukodystrophy</rdfs:label>
     </owl:Class>
@@ -1804,7 +1734,7 @@ Leukodystrophies are characterized by degeneration of myelin in the phospholipid
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000048">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000045"/>
-        <obo:IAO_0000115> Juvenile Form Onset after age five and death occurs at adolescence</obo:IAO_0000115>
+        <obo:IAO_0000115>Juvenile Form Onset after age five and death occurs at adolescence</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.mazornet.com/genetics/canavan.htm</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12532</oboInOwl:hasDbXref>
@@ -1818,8 +1748,7 @@ Leukodystrophies are characterized by degeneration of myelin in the phospholipid
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000049">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0002022"/>
         <obo:IAO_0000115>Krabbe disease (also known as globoid cell leukodystrophy or galactosylceramide lipidosis) is a rare, often fatal degenerative disorder that affects the myelin sheath of the nervous system. This condition is inherited in an autosomal recessive pattern. The disease is named for the Danish neurologist Knud Haraldsen Krabbe.</obo:IAO_0000115>
-        <obo:IAO_0000115>a rare, inherited degenerative disorder of the central and peripheral nervous systems.  It is characterized by the presence of globoid cells (cells that have more than one nucleus), the breakdown of the nerve’s protective myelin coating, and destruction of brain cells.  Krabbe disease is one of a group of genetic disorders called the leukodystrophies.  These disorders impair the growth or development of the myelin sheath, the fatty covering that acts as an insulator around nerve fibers, and cause severe deterioration of mental and motor skills.  Myelin, which lends its color to the “white matter” of the brain, is a complex substance made up of at least 10 different enzymes.  Each of the leukodystrophies affects one (and only one) of these substances.  Krabbe disease is caused by a deficiency ofgalactocerebrosidase, an essential enzyme for myelin metabolism.  The disease most often affects infants, with onset before age 6 months, but can occur in adolescence or adulthood.  Symptoms include irritability, unexplained fever, limb stiffness, seizures, feeding difficulties, vomiting, and slowing of mental and motor development.  Other symptoms include muscle weakness, spasticity, deafness, and blindness.  An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES and PSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses (MeSH).
-</obo:IAO_0000115>
+        <obo:IAO_0000115>a rare, inherited degenerative disorder of the central and peripheral nervous systems.  It is characterized by the presence of globoid cells (cells that have more than one nucleus), the breakdown of the nerve’s protective myelin coating, and destruction of brain cells.  Krabbe disease is one of a group of genetic disorders called the leukodystrophies.  These disorders impair the growth or development of the myelin sheath, the fatty covering that acts as an insulator around nerve fibers, and cause severe deterioration of mental and motor skills.  Myelin, which lends its color to the “white matter” of the brain, is a complex substance made up of at least 10 different enzymes.  Each of the leukodystrophies affects one (and only one) of these substances.  Krabbe disease is caused by a deficiency ofgalactocerebrosidase, an essential enzyme for myelin metabolism.  The disease most often affects infants, with onset before age 6 months, but can occur in adolescence or adulthood.  Symptoms include irritability, unexplained fever, limb stiffness, seizures, feeding difficulties, vomiting, and slowing of mental and motor development.  Other symptoms include muscle weakness, spasticity, deafness, and blindness.  An autosomal recessive metabolic disorder caused by a deficiency of GALACTOSYLCERAMIDASE leading to intralysosomal accumulation of galactolipids such as GALACTOSYLCERAMIDES and PSYCHOSINE. It is characterized by demyelination associated with large multinucleated globoid cells, predominantly involving the white matter of the central nervous system. The loss of MYELIN disrupts normal conduction of nerve impulses (MeSH).</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>Krabbe disease</obo:IAO_0000118>
         <obo:IAO_0000118>galactosylceramide lipidosis</obo:IAO_0000118>
@@ -1876,8 +1805,7 @@ Leukodystrophies are characterized by degeneration of myelin in the phospholipid
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000049"/>
         <obo:IAO_0000115>Late-onset GLD can appear in people of any age.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <obo:IAO_0000119>http://marrow.org/Patient/Disease_and_Treatment/About_Your_Disease/Metabolic_Disorders/Krabbe_Disease.aspx
-</obo:IAO_0000119>
+        <obo:IAO_0000119>http://marrow.org/Patient/Disease_and_Treatment/About_Your_Disease/Metabolic_Disorders/Krabbe_Disease.aspx</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12537</oboInOwl:hasDbXref>
         <rdfs:label>late onset globoid cell leukodystrophy</rdfs:label>
     </owl:Class>
@@ -1999,7 +1927,6 @@ Other tests might include:
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>sphingomyelinase deficiency</obo:IAO_0000118>
         <obo:IAO_0000119>http://www.ncbi.nlm.nih.gov/pubmedhealth/PMH0002187/</obo:IAO_0000119>
-        <oboInOwl:hasDbXref>birnlex_12538</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12538</oboInOwl:hasDbXref>
         <rdfs:comment>Also include &apos;type D Niemann-Pick disease&apos; and possibly &apos;type E Niemann-Pick disease&apos; as subclasses of &apos;Niemann-Pick disease&apos;.  Perhaps types A and B should be subsumed under &apos;type I Niemann-Pick disease&apos; while types C and D should be subsumed under &apos;type II Niemann-Pick disease&apos;.</rdfs:comment>
         <rdfs:label>Niemann-Pick disease</rdfs:label>
@@ -2136,7 +2063,6 @@ Treatment with a single course of intravenous immunoglobulin (IVIG) infusions ha
         <obo:IAO_0000115>Alpha-synucleinopathy is a neurological disease ................. that results in the degeneration of populations of nerve cells that develop Lewy bodies and Lewy neurites as a result of filamentous inclusions made of the protein alpha-synuclein.
 
 *** NEEDS REVIEW ***</obo:IAO_0000115>
-        <obo:IAO_0000115>[PROPOSED] initially affects the medulla oblongata and progresses to more rostral brain areas in a hierarchical sequence (&quot;Braak hypothesis&quot;). Predominant involvement of the amygdala is also described.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>alpha-synucleinopathies</obo:IAO_0000118>
         <obo:IAO_0000118>alpha-synucleinopathy</obo:IAO_0000118>
@@ -2146,6 +2072,7 @@ Treatment with a single course of intravenous immunoglobulin (IVIG) infusions ha
         <rdfs:comment>Besides Parkinson&apos;s disease, the filamentous inclusions of two additional neurodegenerative diseases, namely, dementia with Lewy bodies and multiple system atrophy, have also been found to be made of alpha-synuclein. Recombinant alpha-synuclein has been shown to assemble into filaments with similar morphologies to those found in the human diseases and with a cross-beta fiber diffraction pattern. The new work has established the alpha-synucleinopathies as a major class of neurodegenerative disease.
 
 From: http://www.ncbi.nlm.nih.gov/pubmed/11193145</rdfs:comment>
+        <rdfs:comment>[PROPOSED] initially affects the medulla oblongata and progresses to more rostral brain areas in a hierarchical sequence (&quot;Braak hypothesis&quot;). Predominant involvement of the amygdala is also described.</rdfs:comment>
         <rdfs:comment>def [proposed] is hypothetical</rdfs:comment>
         <rdfs:label>alpha synucleinopathy</rdfs:label>
     </owl:Class>
@@ -2283,7 +2210,7 @@ Robert Weissert
 &quot;Progressive multifocal leukoencephalopathy&quot;
 Journal of Neuroimmunology
 Volume 231, Issues 1-2, February 2011, Pages 73-77
-Special Issue on Advances in Clinical Neuroimmunology </rdfs:comment>
+Special Issue on Advances in Clinical Neuroimmunology</rdfs:comment>
         <rdfs:label>progressive multifocal leukoencephalopathy</rdfs:label>
     </owl:Class>
     
@@ -2728,8 +2655,7 @@ From: http://en.wikipedia.org/wiki/Epilepsy#Classification</rdfs:comment>
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000109">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000078"/>
-        <obo:IAO_0000115>A prolonged seizure or seizures repeated frequently enough to prevent recovery between episodes occurring over a period of 20-30 minutes. The most common subtype is generalized tonic-clonic status epilepticus, a potentially fatal condition associated with neuronal injury and respiratory and metabolic dysfunction. Nonconvulsive forms include petit mal status and complex partial status, which may manifest as behavioral disturbances. Simple partial status epilepticus consists of persistent motor, sensory, or autonomic seizures that do not impair cognition (see also EPILEPSIA PARTIALIS CONTINUA). Subclinical status epilepticus generally refers to seizures occurring in an unresponsive or comatose individual in the absence of overt signs of seizure activity.
-</obo:IAO_0000115>
+        <obo:IAO_0000115>A prolonged seizure or seizures repeated frequently enough to prevent recovery between episodes occurring over a period of 20-30 minutes. The most common subtype is generalized tonic-clonic status epilepticus, a potentially fatal condition associated with neuronal injury and respiratory and metabolic dysfunction. Nonconvulsive forms include petit mal status and complex partial status, which may manifest as behavioral disturbances. Simple partial status epilepticus consists of persistent motor, sensory, or autonomic seizures that do not impair cognition (see also EPILEPSIA PARTIALIS CONTINUA). Subclinical status epilepticus generally refers to seizures occurring in an unresponsive or comatose individual in the absence of overt signs of seizure activity.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Status_Epilepticus</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12750</oboInOwl:hasDbXref>
@@ -2743,8 +2669,7 @@ From: http://en.wikipedia.org/wiki/Epilepsy#Classification</rdfs:comment>
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000110">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000109"/>
-        <obo:IAO_0000115>A variant of epilepsy characterized by continuous focal jerking of a body part over a period of hours, days, or even years without spreading to other body regions. Contractions may be aggravated by movement and are reduced, but not abolished during sleep. ELECTROENCEPHALOGRAPHY demonstrates epileptiform (spike and wave) discharges over the hemisphere opposite to the affected limb in most instances. The repetitive movements may originate from the CEREBRAL CORTEX or from subcortical structures (e.g., BRAIN STEM; BASAL GANGLIA). This condition is associated with Russian Spring and Summer encephalitis (see ENCEPHALITIS, TICK BORNE); Rasmussen syndrome (see ENCEPHALITIS); MULTIPLE SCLEROSIS; DIABETES MELLITUS; BRAIN NEOPLASMS; and CEREBROVASCULAR DISORDERS.
-</obo:IAO_0000115>
+        <obo:IAO_0000115>A variant of epilepsy characterized by continuous focal jerking of a body part over a period of hours, days, or even years without spreading to other body regions. Contractions may be aggravated by movement and are reduced, but not abolished during sleep. ELECTROENCEPHALOGRAPHY demonstrates epileptiform (spike and wave) discharges over the hemisphere opposite to the affected limb in most instances. The repetitive movements may originate from the CEREBRAL CORTEX or from subcortical structures (e.g., BRAIN STEM; BASAL GANGLIA). This condition is associated with Russian Spring and Summer encephalitis (see ENCEPHALITIS, TICK BORNE); Rasmussen syndrome (see ENCEPHALITIS); MULTIPLE SCLEROSIS; DIABETES MELLITUS; BRAIN NEOPLASMS; and CEREBROVASCULAR DISORDERS.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Epilepsia_Partialis_Continua</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12751</oboInOwl:hasDbXref>
@@ -2784,10 +2709,10 @@ From: http://en.wikipedia.org/wiki/Epilepsy#Classification</rdfs:comment>
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000113">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000001"/>
         <obo:IAO_0000115>A neurological disease that is characterized by atrophy or death of neurons or related structures progressively affecting the functioning of the nervous system.</obo:IAO_0000115>
-        <obo:IAO_0000115>Hereditary and sporadic conditions which are characterized by progressive nervous system dysfunction. These disorders are often associated with atrophy of the affected central or peripheral nervous system structures.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Neurodegenerative_disease</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_2086</oboInOwl:hasDbXref>
+        <rdfs:comment>Hereditary and sporadic conditions which are characterized by progressive nervous system dysfunction. These disorders are often associated with atrophy of the affected central or peripheral nervous system structures.</rdfs:comment>
         <rdfs:label>neurodegenerative disease</rdfs:label>
     </owl:Class>
     
@@ -2798,8 +2723,7 @@ From: http://en.wikipedia.org/wiki/Epilepsy#Classification</rdfs:comment>
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000114">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000113"/>
         <obo:IAO_0000115>A familial disorder inherited as an autosomal dominant trait and characterized by the onset of progressive CHOREA and DEMENTIA in the fourth or fifth decade of life. Common initial manifestations include paranoia; poor impulse control; DEPRESSION; HALLUCINATIONS; and DELUSIONS. Eventually intellectual impairment; loss of fine motor control; ATHETOSIS; and diffuse chorea involving axial and limb musculature develops, leading to a vegetative state within 10-15 years of disease onset. The juvenile variant has a more fulminant course including SEIZURES; ATAXIA; dementia; and chorea.</obo:IAO_0000115>
-        <obo:IAO_0000115>Huntington&apos;s disease is an inherited disease that causes the progressive breakdown (degeneration) of nerve cells in the brain. Huntington&apos;s disease has a broad impact on a person&apos;s functional abilities and usually results in movement, thinking (cognitive) and psychiatric disorders.
-</obo:IAO_0000115>
+        <obo:IAO_0000115>Huntington&apos;s disease is an inherited disease that causes the progressive breakdown (degeneration) of nerve cells in the brain. Huntington&apos;s disease has a broad impact on a person&apos;s functional abilities and usually results in movement, thinking (cognitive) and psychiatric disorders.</obo:IAO_0000115>
         <obo:IAO_0000115>Huntington&apos;s disease, chorea, or disorder (HD), is a neurodegenerative genetic disorder that affects muscle coordination and leads to cognitive decline and dementia. It typically becomes noticeable in middle age. HD is the most common genetic cause of abnormal involuntary writhing movements called chorea. It is much more common in people of Western European descent than in those of Asian or African ancestry. The disease is caused by an autosomal dominant mutation on either of an individual&apos;s two copies of a gene called Huntingtin, which means any child of an affected parent has a 50% risk of inheriting the disease. In the rare situations where both parents have an affected copy, the risk increases to 75%, and when either parent has two affected copies, the risk is 100% (all children will be affected). Physical symptoms of Huntington&apos;s disease can begin at any age from infancy to old age, but usually begin between 35 and 44 years of age. About 6% of cases start before the age of 21 years with an akinetic-rigid syndrome; they progress faster and vary slightly. The variant is classified as juvenile, akinetic-rigid or Westphal variant HD.
 
 Symptoms of the disease can vary between individuals and among affected members of the same family, but the symptoms progress predictably for most individuals. The earliest symptoms are a general lack of coordination and an unsteady gait. As the disease advances, uncoordinated, jerky body movements become more apparent, along with a decline in mental abilities and behavioral and psychiatric problems. Physical abilities are gradually impeded until coordinated movement becomes very difficult. Mental abilities generally decline into dementia.</obo:IAO_0000115>
@@ -2881,7 +2805,6 @@ From the paper, &quot;Protein aggregation and neurodegenerative disease&quot;</r
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0003003"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A neurodegenerative disease characterized by dementia, mild parkinsonism, and fluctuations in attention and alertness. The neuropsychiatric manifestations tend to precede the onset of bradykinesia, MUSCLE RIGIDITY, and other extrapyramidal signs. DELUSIONS and visual HALLUCINATIONS are relatively frequent in this condition. Histologic examination reveals LEWY BODIES in the CEREBRAL CORTEX and BRAIN STEM. SENILE PLAQUES and other pathologic features characteristic of ALZHEIMER DISEASE may also be present.</obo:IAO_0000115>
         <obo:IAO_0000115>Lewy body disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia as well as visual hallucinations or fluctuations or REM sleep behavior disorder or Parkonsinism occur caused by neurodegeneration as a result of deposition of Lewy bodies in the cerebral cortex and limbic structures.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>DLB</obo:IAO_0000118>
@@ -2893,6 +2816,7 @@ From the paper, &quot;Protein aggregation and neurodegenerative disease&quot;</r
         <obo:IAO_0000118>senile dementia of Lewy type</obo:IAO_0000118>
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Lewy_Body_Disease</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12502</oboInOwl:hasDbXref>
+        <rdfs:comment>A neurodegenerative disease characterized by dementia, mild parkinsonism, and fluctuations in attention and alertness. The neuropsychiatric manifestations tend to precede the onset of bradykinesia, MUSCLE RIGIDITY, and other extrapyramidal signs. DELUSIONS and visual HALLUCINATIONS are relatively frequent in this condition. Histologic examination reveals LEWY BODIES in the CEREBRAL CORTEX and BRAIN STEM. SENILE PLAQUES and other pathologic features characteristic of ALZHEIMER DISEASE may also be present.</rdfs:comment>
         <rdfs:label>Lewy body disease</rdfs:label>
     </owl:Class>
     
@@ -2917,8 +2841,7 @@ Forms of motor neuron disease include:
     progressive muscular atrophy (PMA)
     bulbar
         pseudobulbar palsy - spastic
-        progressive bulbar palsy - spastic and flaccid
-</obo:IAO_0000115>
+        progressive bulbar palsy - spastic and flaccid</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://en.wikipedia.org/wiki/Motor_neurone_disease</obo:IAO_0000119>
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Motor_Neuron_Disease</obo:IAO_0000119>
@@ -3134,7 +3057,7 @@ Paraneoplastic syndromes of the nervous system occur when cancer-fighting agents
 
 Depending on the location of the cell damage, these syndromes can cause problems with muscle movement or coordination, sensory perception, memory or thinking skills, or sleep.
 
-In cases where extensive cell damage has occurred, paraneoplastic syndromes of the nervous system can&apos;t be reversed. However, treatment of the underlying cancer and other interventions may prevent further damage, improve symptoms and result in better quality of life. </obo:IAO_0000115>
+In cases where extensive cell damage has occurred, paraneoplastic syndromes of the nervous system can&apos;t be reversed. However, treatment of the underlying cancer and other interventions may prevent further damage, improve symptoms and result in better quality of life.</obo:IAO_0000115>
         <obo:IAO_0000116>From NIF-Dysfunction:
 
 Note that all of teh progeny of this class are in fact neurodegenerative diseases.  In holding  with the &quot;realist&quot; orientation and the effort to represent the CORE subsumptive hierarchy as a related set of functional or function-structure classes - as opposed to using causal relations to specify nervous system disease - Nervous System Paraneoplastic Syndromes have been made a sub-class of neurodegerative disease as opposed to metastatic nervous system neoplastic disease.  Causal relations - such as specify a specific neoplastic condition as the cause for the resulting degeration of nervous system structure and function - will be provided via ObjectProperties.  Certain disorders which are in fact Nervous System Paraneoplastic Syndromes - e.g., Lambert-Eaton Myasthenic Syndrome, Transverse Myelitis, Opsoclonus-Myoclonus Syndrome - are left as children of the functional disease categories based on the affected function (BB: 2007-10-06).</obo:IAO_0000116>
@@ -3295,7 +3218,6 @@ The main motor symptoms are collectively called parkinsonism, or a &quot;parkins
 Modern treatments are effective at managing the early motor symptoms of the disease, mainly through the use of levodopa and dopamine agonists. As the disease progresses and dopamine neurons continue to be lost, a point eventually arrives at which these drugs become ineffective at treating the symptoms and at the same time produce a complication called dyskinesia, marked by involuntary writhing movements. Diet and some forms of rehabilitation have shown some effectiveness at alleviating symptoms. Surgery and deep brain stimulation have been used to reduce motor symptoms as a last resort in severe cases where drugs are ineffective. Research directions include a search of new animal models of the disease and investigations of the potential usefulness of gene therapy, stem cell transplants and neuroprotective agents. Medications to treat non-movement-related symptoms of PD, such as sleep disturbances and emotional problems, also exist.
 
 The disease is named after the English doctor James Parkinson, who published the first detailed description in An Essay on the Shaking Palsy in 1817.</obo:IAO_0000115>
-        <obo:IAO_0000115>belongs to a group of conditions called motor system disorders, which are the result of the loss of dopamine-producing brain cells. The four primary symptoms of PD are tremor, or trembling in hands, arms, legs, jaw, and face; rigidity, or stiffness of the limbs and trunk; bradykinesia, or slowness of movement; and postural instability, or impaired balance and coordination. (A disease characterized as a progressive motor disability manifested by tremors, shaking, muscular rigidity, and lack of postural reflexes. (PSY) * A progressive, degenerative neurologic disease characterized by a TREMOR that is maximal at rest, retropulsion (i.e. a tendency to fall backwards), rigidity, stooped posture, slowness of voluntary movements, and a masklike facial expression. Pathologic features include loss of melanin containing neurons in the substantia nigra and other pigmented nuclei of the brainstem. LEWY BODIES are present in the substantia nigra and locus coeruleus but may also be found in a related condition (LEWY BODY DISEASE, DIFFUSE) characterized by dementia in combination with varying degrees of parkinsonism. (Adams et al., Principles of Neurology, 6th ed, p1059, pp1067-75) (MSH) * progressive, degenerative disorder of the nervous system characterized by tremors, rigidity, bradykinesia, postural instability, and gait abnormalities; caused by a loss of neurons and a decrease of dopamine in the basal ganglia. (CSP) )</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>PD</obo:IAO_0000118>
         <obo:IAO_0000118>Parkinson disease</obo:IAO_0000118>
@@ -3318,6 +3240,7 @@ According to the Braak staging Lewy bodies first appear in the olfactory bulb, m
 
 From:
 http://en.wikipedia.org/wiki/Braak_staging</rdfs:comment>
+        <rdfs:comment>belongs to a group of conditions called motor system disorders, which are the result of the loss of dopamine-producing brain cells. The four primary symptoms of PD are tremor, or trembling in hands, arms, legs, jaw, and face; rigidity, or stiffness of the limbs and trunk; bradykinesia, or slowness of movement; and postural instability, or impaired balance and coordination. (A disease characterized as a progressive motor disability manifested by tremors, shaking, muscular rigidity, and lack of postural reflexes. (PSY) * A progressive, degenerative neurologic disease characterized by a TREMOR that is maximal at rest, retropulsion (i.e. a tendency to fall backwards), rigidity, stooped posture, slowness of voluntary movements, and a masklike facial expression. Pathologic features include loss of melanin containing neurons in the substantia nigra and other pigmented nuclei of the brainstem. LEWY BODIES are present in the substantia nigra and locus coeruleus but may also be found in a related condition (LEWY BODY DISEASE, DIFFUSE) characterized by dementia in combination with varying degrees of parkinsonism. (Adams et al., Principles of Neurology, 6th ed, p1059, pp1067-75) (MSH) * progressive, degenerative disorder of the nervous system characterized by tremors, rigidity, bradykinesia, postural instability, and gait abnormalities; caused by a loss of neurons and a decrease of dopamine in the basal ganglia. (CSP) )</rdfs:comment>
         <rdfs:label>Parkinsons disease</rdfs:label>
     </owl:Class>
     
@@ -3330,7 +3253,7 @@ http://en.wikipedia.org/wiki/Braak_staging</rdfs:comment>
         <obo:IAO_0000115>Pick&apos;s disease, is a rare neurodegenerative disease that causes progressive destruction of nerve cells in the brain. Symptoms include loss of speech (aphasia), and dementia. While some of the symptoms can initially be alleviated, the disease progresses and patients often die within two to ten years. A defining characteristic of the disease is build up of tau proteins in neurons, accumulating into silver-staining, spherical aggregations known as &quot;Pick bodies&quot;.
 
 While the term Pick&apos;s disease was once used to represent a class of clinical syndromes with symptoms attributable to frontal and temporal lobe dysfunction, it is now used among professionals to mean a specific pathology that is just one of the causes of frontotemporal lobar degeneration. Some people still use the term Pick&apos;s disease to mean the more general clinical syndrome of frontotemporal lobar degeneration, but this has previously led to confusion among both professionals and patients and so its use should be restricted to the specific pathological subtype described below. It is also known as Pick disease and PiD (not to be confused with Pelvic Inflammatory Disease (PID) or Parkinson&apos;s Disease (PD)).</obo:IAO_0000115>
-        <obo:IAO_0000115> a clinical syndrome associated with shrinking of the frontal and temporal anterior lobes of the brain. Originally known as Pick’s disease, the name and classification of FTD has been a topic of discussion for over a century.  The current designation of the syndrome groups together Pick’s disease, primary progressive aphasia, and semantic dementia as FTD.  Some doctors propose adding corticobasal degeneration and progressive supranuclear palsy to FTD and calling the group Pick Complex.  These designations will continue to be debated.  As it is defined today, the symptoms of FTD fall into two clinical patterns that involve either (1) changes in behavior, or (2) problems with language.</obo:IAO_0000115>
+        <obo:IAO_0000115>a clinical syndrome associated with shrinking of the frontal and temporal anterior lobes of the brain. Originally known as Pick’s disease, the name and classification of FTD has been a topic of discussion for over a century.  The current designation of the syndrome groups together Pick’s disease, primary progressive aphasia, and semantic dementia as FTD.  Some doctors propose adding corticobasal degeneration and progressive supranuclear palsy to FTD and calling the group Pick Complex.  These designations will continue to be debated.  As it is defined today, the symptoms of FTD fall into two clinical patterns that involve either (1) changes in behavior, or (2) problems with language.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://en.wikipedia.org/wiki/Pick%27s_disease</obo:IAO_0000119>
         <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/picks/picks.htm</obo:IAO_0000119>
@@ -3413,8 +3336,6 @@ Most cases of CWD occur in adult animals. The disease is progressive and always 
         <obo:IAO_0000115>Creutzfeldt-Jakob disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by a prion infection associated with Creutzfeldt-Jakob disease.
 
 *** NEEDS REVISION ***</obo:IAO_0000115>
-        <obo:IAO_0000115>a rare, degenerative, invariably fatal brain disorder. It affects about one person in every one million people per year worldwide; in the United States there are about 200 cases per year. CJD usually appears in later life and runs a rapid course.</obo:IAO_0000115>
-        <obo:IAO_0000115>a(A rare transmissible encephalopathy most prevalent between the ages of 50 and 70 years. Affected individuals may present with sleep disturbances, personality changes, ATAXIA; APHASIA, visual loss, weakness, muscle atrophy, MYOCLONUS, progressive dementia, and death within one year of disease onset. A familial form exhibiting autosomal dominant inheritance and a new variant CJD (potentially associated with ENCEPHALOPATHY, BOVINE SPONGIFORM) have been described. Pathological features include prominent cerebellar and cerebral cortical spongiform degeneration and the presence of PRIONS.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Creutzfeldt-Jakob_Syndrome</obo:IAO_0000119>
         <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/cjd/detail_cjd.htm</obo:IAO_0000119>
@@ -3440,6 +3361,8 @@ Should &apos;new variant Creutzfeldt-Jakob disease&apos; be included as its own 
 _____________________________
 
 The class &apos;infectious dementia caused by Creutzfeldt-Jakob disease&apos; was eliminated in favor of this term.</rdfs:comment>
+        <rdfs:comment>a rare, degenerative, invariably fatal brain disorder. It affects about one person in every one million people per year worldwide; in the United States there are about 200 cases per year. CJD usually appears in later life and runs a rapid course.</rdfs:comment>
+        <rdfs:comment>a(A rare transmissible encephalopathy most prevalent between the ages of 50 and 70 years. Affected individuals may present with sleep disturbances, personality changes, ATAXIA; APHASIA, visual loss, weakness, muscle atrophy, MYOCLONUS, progressive dementia, and death within one year of disease onset. A familial form exhibiting autosomal dominant inheritance and a new variant CJD (potentially associated with ENCEPHALOPATHY, BOVINE SPONGIFORM) have been described. Pathological features include prominent cerebellar and cerebral cortical spongiform degeneration and the presence of PRIONS.</rdfs:comment>
         <rdfs:label>Creutzfeldt-Jakob disease</rdfs:label>
     </owl:Class>
     
@@ -3468,7 +3391,7 @@ In contrast to the traditional forms of CJD, vCJD has affected younger patients 
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000144"/>
         <obo:IAO_0000115>Familial CJD is an inherited form of Creutzfeldt-Jakob disease, resulting from several types of mutations on prion gene. Like other forms of CJD, familial CJD is characterised by dementia and neurological problems such as unsteadiness.
 
-The symptoms and course of familial CJD will vary depending on the type of Prp mutation involved. There may even be a great variation in the symptoms within affected members of the same family. Sometimes, the symptom pattern is similar to that found in sporadic CJD, namely: early symptoms may be like those of depression-mood swings, memory lapses, social withdrawal and lack of interest. However rapid progression to dementia and neurological symptoms are distinctive. Within weeks the patient may become unsteady on their feet, lacking in coordination and clumsy. Later symptoms may include blurred vision or even blindness, rigidity in the limbs, sudden jerky movements and incontinence. Difficulty in speaking, slurred speech and difficulty in swallowing may also occur. Eventually the person will need full time care. Familial CJD often strikes at an earlier age than the sporadic form: the average age of onset is 52 compared to 65. The course of the disease is often longer and the patient may survive for several years after the onset of symptoms. </obo:IAO_0000115>
+The symptoms and course of familial CJD will vary depending on the type of Prp mutation involved. There may even be a great variation in the symptoms within affected members of the same family. Sometimes, the symptom pattern is similar to that found in sporadic CJD, namely: early symptoms may be like those of depression-mood swings, memory lapses, social withdrawal and lack of interest. However rapid progression to dementia and neurological symptoms are distinctive. Within weeks the patient may become unsteady on their feet, lacking in coordination and clumsy. Later symptoms may include blurred vision or even blindness, rigidity in the limbs, sudden jerky movements and incontinence. Difficulty in speaking, slurred speech and difficulty in swallowing may also occur. Eventually the person will need full time care. Familial CJD often strikes at an earlier age than the sporadic form: the average age of onset is 52 compared to 65. The course of the disease is often longer and the patient may survive for several years after the onset of symptoms.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.alzheimer-europe.org/Dementia/Other-forms-of-dementia/Infectious-Diseases/Human-Prion-Diseases/Familial-CJD</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12689</oboInOwl:hasDbXref>
@@ -3498,7 +3421,7 @@ The symptoms and course of familial CJD will vary depending on the type of Prp m
 
 There is no cure for GSS, nor are there any known treatments to slow progression of the disease. Current therapies are aimed at alleviating symptoms and making the patient as comfortable as possible.
 
-GSS is a slowly progressive condition usually lasting from 2 to 10 years. The disease ultimately causes severe disability and finally death, often after the patient goes into a coma or has a secondary infection such as aspiration pneumonia due to an impaired ability to swallow. </obo:IAO_0000115>
+GSS is a slowly progressive condition usually lasting from 2 to 10 years. The disease ultimately causes severe disability and finally death, often after the patient goes into a coma or has a secondary infection such as aspiration pneumonia due to an impaired ability to swallow.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/gss/gss.htm</obo:IAO_0000119>
         <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12691</oboInOwl:hasDbXref>
@@ -3698,9 +3621,9 @@ consider merging terms source for it:http://www.ninds.nih.gov/disorders/picks/pi
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000158">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000009"/>
         <obo:IAO_0000115>Infectious dementia caused by syphilis is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by a syphilis infection.</obo:IAO_0000115>
-        <obo:IAO_0000115>a slow progressive, destructive infection of the brain and the spinal cord. Neurosyphilis has 4 different forms; asymptomatic, meningovascular, tabes dorsalis, and general paresis. Tapes dorsalis: symptoms include peripheral neuropathy, pain in the extrematies, incontinence and ataxia- shakey and unsteady movements.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://alzheimers.about.com/od/typesofdementia/a/neurosyphilis.htm</obo:IAO_0000119>
+        <rdfs:comment>a slow progressive, destructive infection of the brain and the spinal cord. Neurosyphilis has 4 different forms; asymptomatic, meningovascular, tabes dorsalis, and general paresis. Tapes dorsalis: symptoms include peripheral neuropathy, pain in the extrematies, incontinence and ataxia- shakey and unsteady movements.</rdfs:comment>
         <rdfs:label>dementia caused by syphilis</rdfs:label>
     </owl:Class>
     
@@ -3716,9 +3639,9 @@ consider merging terms source for it:http://www.ninds.nih.gov/disorders/picks/pi
         <obo:IAO_0000116>I believe this class is unecessary, it overlaps with &apos;disease resulting in dementia&apos;.
 
 -MJ</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>neurodegenerative dementia</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000411 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000420"/>
         <rdfs:label>neurodegenerative disease resulting in dementia</rdfs:label>
     </owl:Class>
@@ -3735,13 +3658,13 @@ consider merging terms source for it:http://www.ninds.nih.gov/disorders/picks/pi
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0003003"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>ALS with Dementia</obo:IAO_0000115>
         <obo:IAO_0000115>Frontotemporal dementia with motor neuron disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by neurodegeneration as a result of deposition of tau in the frontal and temporal cortices and where abnormal movement [tremor, rigidity, bradykinesia, postural instability] also occurs resulting in a movement disorder caused by neurodegeneration as a result of ________.
 
 *** DOUBLE-CHECK THE MOVEMENT DISORDER, ITS CAUSE, AND ITS SYMPTOMS ***</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>FTD-MND</obo:IAO_0000118>
         <obo:IAO_0000119>Nakano, Imaharu. &quot;frontotemporal dementia with motor neuron disease .&quot; Neuropathology 1.1 (2000): 68-75. Print.</obo:IAO_0000119>
+        <rdfs:comment>ALS with Dementia</rdfs:comment>
         <rdfs:comment>Should be inferred to be a subtype of motor neuron disease.</rdfs:comment>
         <rdfs:label>frontotemporal dementia with motor neuron disease</rdfs:label>
     </owl:Class>
@@ -3784,7 +3707,7 @@ consider merging terms source for it:http://www.ninds.nih.gov/disorders/picks/pi
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000163">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000161"/>
         <obo:IAO_0000115>Logopenic progressive aphasia (LPA) is a form of primary progressive aphasia characterized by slow speech and impaired syntactic comprehension and naming. It is similar to Wernicke&apos;s aphasia and is associated with atrophy to the left posterior temporal cortex and inferior parietal lobule. It is suspected that an atypical form of Alzheimer&apos;s disease is the most common cause of logopenic progressive aphasia.</obo:IAO_0000115>
-        <obo:IAO_0000115> speech rate was slow, with long word-finding pauses. Grammar and articulation were preserved, although phonological paraphasias could be present. Repetition and comprehension were impaired for sentences but preserved for single words, and naming was moderately affected. Investigation of phonological loop functions showed that patients were severely impaired in digit, letter, and word span tasks. Performance did not improve with pointing, was influenced by word length, and did not show the normal phonological similarity effect. Atrophy or decreased blood flow was consistently found in the posterior portion of the left superior and middle temporal gyri and inferior parietal lobule.</obo:IAO_0000115>
+        <obo:IAO_0000115>speech rate was slow, with long word-finding pauses. Grammar and articulation were preserved, although phonological paraphasias could be present. Repetition and comprehension were impaired for sentences but preserved for single words, and naming was moderately affected. Investigation of phonological loop functions showed that patients were severely impaired in digit, letter, and word span tasks. Performance did not improve with pointing, was influenced by word length, and did not show the normal phonological similarity effect. Atrophy or decreased blood flow was consistently found in the posterior portion of the left superior and middle temporal gyri and inferior parietal lobule.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://en.wikipedia.org/wiki/Logopenic_progressive_aphasia</obo:IAO_0000119>
         <obo:IAO_0000119>http://www.neurology.org/content/71/16/1227</obo:IAO_0000119>
@@ -3897,7 +3820,6 @@ In rare cases, PCA can also be due to other diseases including dementia with Lew
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0003003"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A rare neurological disease in which several regions of the brain deteriorate. The cortex is severely affected, especially the fronto-parietal regions, located near the center-top of the head. Other, deeper brain regions are also affected, including parts of the basal ganglia, hence the name &quot;corticobasal&quot; degeneration. The combined loss of brain tissue in all these areas causes the symptoms and findings seen in people with CBD.</obo:IAO_0000115>
         <obo:IAO_0000115>Corticobasal degeneration is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia associated with other asymmetrical cortical signs [apraxia, cortical sensory, dysphasia, speech apraxia] and where abnormal movement [akinetic rigid syndrome, hyperkinetic movement disorder, alien limb] occurs resulting in a movement disorder caused by neurodegeneration in the anterior frontal lobe, basal ganglia, and premotor area of the cerebral cortex associated with astroglial inclusions due to a tauopathy.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>CBD</obo:IAO_0000118>
@@ -3906,6 +3828,7 @@ In rare cases, PCA can also be due to other diseases including dementia with Lew
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Corticobasal_Degeneration</obo:IAO_0000119>
         <rdfs:comment>*** TO DO ***
 Should corticobasal degeneration be made a subtype of tauopathy???</rdfs:comment>
+        <rdfs:comment>A rare neurological disease in which several regions of the brain deteriorate. The cortex is severely affected, especially the fronto-parietal regions, located near the center-top of the head. Other, deeper brain regions are also affected, including parts of the basal ganglia, hence the name &quot;corticobasal&quot; degeneration. The combined loss of brain tissue in all these areas causes the symptoms and findings seen in people with CBD.</rdfs:comment>
         <rdfs:label>corticobasal degeneration</rdfs:label>
     </owl:Class>
     
@@ -4000,13 +3923,12 @@ Some of the other signs are poor eyelid function, contracture of the facial musc
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>Vascular dementia is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by ischemia.</obo:IAO_0000115>
-        <obo:IAO_0000115> imprecise term referring to dementia associated with CEREBROVASCULAR DISORDERS, including CEREBRAL INFARCTION (single or multiple), and conditions associated with chronic BRAIN ISCHEMIA. Diffuse, cortical, and subcortical subtypes have been described.
-</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>VD</obo:IAO_0000118>
         <obo:IAO_0000118>vascular dementia</obo:IAO_0000118>
         <obo:IAO_0000119>Gerontol Geriatr 1998 Feb;31(1):36-44</obo:IAO_0000119>
         <obo:IAO_0000411 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000420"/>
+        <rdfs:comment>imprecise term referring to dementia associated with CEREBROVASCULAR DISORDERS, including CEREBRAL INFARCTION (single or multiple), and conditions associated with chronic BRAIN ISCHEMIA. Diffuse, cortical, and subcortical subtypes have been described.</rdfs:comment>
         <rdfs:label>vascular neurological disease resulting in dementia</rdfs:label>
     </owl:Class>
     
@@ -4220,10 +4142,10 @@ UPDATE [01/14/2014]: Discussions about this issue have led to the proposal that 
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000187">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0000166"/>
-        <obo:IAO_0000115>Early personality change is the most common feature which can include less concern for others, an unkempt appearance, disinhibition, inappropriate emotional responses and restlessness which later can be accompanied by aggression. Apathy can also occur as the disease progresses. Hyperorality is also common, encompassing mouthing of non-food objects, over-eating of sweet foods and chain smoking. A progressive aphasia develops during the course of the disease, although normally not with features of PNFA or SD. It is characterised by reduced spontaneous speech with relative preservation of reading and repetition, most consistent with a dynamic aphasia. An overt motor syndrome develops late in the disease course which can include parkinsonian features, dystonia, pyramidal signs and myoclonus, ultimately leaving the patients bedridden. None of the patients have had any clinical signs of either upper or lower motor neuron impairment, and no neurophysiological EMG studies have been done so far in the Danish FTD-3 patients. A new branch of the FTD-3 family was recently identified and clinical descriptions of a further two cases were similar to those previously reported [21]. The average age of onset for FTD-3 is 58 years of age and the mean duration is 10 years. Ongoing neuropsychological studies indicate that some of the patients can have impaired memory function in the earlier phases of the disease, but this is not a prominent feature and most often not a subjective complaint by the patients.</obo:IAO_0000115>
         <obo:IAO_0000115>FTD caused by CHMP2B mutations is frontotemporal dementia that is caused by CHMP2B mutations.</obo:IAO_0000115>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182073/?tool=pubmed</obo:IAO_0000119>
+        <rdfs:comment>Early personality change is the most common feature which can include less concern for others, an unkempt appearance, disinhibition, inappropriate emotional responses and restlessness which later can be accompanied by aggression. Apathy can also occur as the disease progresses. Hyperorality is also common, encompassing mouthing of non-food objects, over-eating of sweet foods and chain smoking. A progressive aphasia develops during the course of the disease, although normally not with features of PNFA or SD. It is characterised by reduced spontaneous speech with relative preservation of reading and repetition, most consistent with a dynamic aphasia. An overt motor syndrome develops late in the disease course which can include parkinsonian features, dystonia, pyramidal signs and myoclonus, ultimately leaving the patients bedridden. None of the patients have had any clinical signs of either upper or lower motor neuron impairment, and no neurophysiological EMG studies have been done so far in the Danish FTD-3 patients. A new branch of the FTD-3 family was recently identified and clinical descriptions of a further two cases were similar to those previously reported [21]. The average age of onset for FTD-3 is 58 years of age and the mean duration is 10 years. Ongoing neuropsychological studies indicate that some of the patients can have impaired memory function in the earlier phases of the disease, but this is not a prominent feature and most often not a subjective complaint by the patients.</rdfs:comment>
         <rdfs:label>FTD caused by CHMP2B mutations</rdfs:label>
     </owl:Class>
     
@@ -4317,9 +4239,9 @@ UPDATE [01/14/2014]: Discussions about this issue have led to the proposal that 
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>A disease course which realizes relapsing multiple sclerosis. </obo:IAO_0000115>
+        <obo:IAO_0000115>A disease course which realizes relapsing multiple sclerosis.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>relapsing multiple sclerosis disease course</rdfs:label>
     </owl:Class>
     
@@ -4330,9 +4252,9 @@ UPDATE [01/14/2014]: Discussions about this issue have led to the proposal that 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0000202">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0006009"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>A disease course which realizes primary progressive multiple sclerosis. </obo:IAO_0000115>
+        <obo:IAO_0000115>A disease course which realizes primary progressive multiple sclerosis.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>primary progressive multiple sclerosis disease course</rdfs:label>
     </owl:Class>
     
@@ -5001,10 +4923,10 @@ A diagnosis that a patient possibly has normal pressure hydrocephalus.</obo:IAO_
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001061"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <obo:IAO_0000115>A diagnosis which indicates a neurological disease is hypothosized to inhere in an organsim.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000118>diagnosis of nervous system disease</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of neurological disease</rdfs:label>
     </owl:Class>
     
@@ -5095,8 +5017,8 @@ A diagnosis of a disease affecting either the spinal cord (myelopathy) or the br
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0001061">
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <obo:IAO_0000115>A diagnosis which indicates that a disease is hypothosized to inhere in an organsim.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of disease</rdfs:label>
     </owl:Class>
     
@@ -5146,9 +5068,9 @@ Perhaps the definition should be changed to: &quot;A diagnosis which indicates t
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001054"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <obo:IAO_0000115>A named class for organizational purposes, either a diagnosis of relapsing remitting multiple sclerosis or secondary progressive multiple sclerosis or primary progressive multiple sclerosis.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000118>diagnosis of definite multiple sclerosis</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000232>Change entity URI</obo:IAO_0000232>
         <obo:IAO_0000411 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000421"/>
         <rdfs:label>diagnosis of multiple scelrosis</rdfs:label>
@@ -5182,11 +5104,11 @@ Perhaps the definition should be changed to: &quot;A diagnosis which indicates t
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0001068">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001066"/>
-        <obo:IAO_0000115>characterized by a brief but widespread attack of inflammation in the brain and spinal cord that damages myelin – the protective covering of nerve fibers.  ADEM often follows viral or bacterial infections, or less often, vaccination for measles, mumps, or rubella.  The symptoms of ADEM appear rapidly, beginning with encephalitis-like symptoms such as fever, fatigue, headache, nausea and vomiting, and in the most severe cases, seizures and coma.  ADEM typically damages white matter (brain tissue that takes its name from the white color of myelin), leading to neurological symptoms such as visual loss (due to inflammation of the optic nerve) in one or both eyes, weakness even to the point of paralysis, and difficulty coordinating voluntary muscle movements (such as those used in walking).  ADEM is sometimes misdiagnosed as a severe first attack of multiple sclerosis (MS), since the symptoms and the appearance of the white matter injury on brain imaging may be similar.  However, ADEM has several features which differentiate it from MS.  First, unlike MS patients, persons with ADEM will have rapid onset of fever, a history of recent infection or immunization, and some degree of impairment of consciousness, perhaps even coma; these features are not typically seen in MS.  Children are more likely than adults to have ADEM, whereas MS is a rare diagnosis in children.  In addition, ADEM usually consists of a single episode or attack of widespread myelin damage, while MS features many attacks over the course of time. </obo:IAO_0000115>
+        <obo:IAO_0000115>characterized by a brief but widespread attack of inflammation in the brain and spinal cord that damages myelin – the protective covering of nerve fibers.  ADEM often follows viral or bacterial infections, or less often, vaccination for measles, mumps, or rubella.  The symptoms of ADEM appear rapidly, beginning with encephalitis-like symptoms such as fever, fatigue, headache, nausea and vomiting, and in the most severe cases, seizures and coma.  ADEM typically damages white matter (brain tissue that takes its name from the white color of myelin), leading to neurological symptoms such as visual loss (due to inflammation of the optic nerve) in one or both eyes, weakness even to the point of paralysis, and difficulty coordinating voluntary muscle movements (such as those used in walking).  ADEM is sometimes misdiagnosed as a severe first attack of multiple sclerosis (MS), since the symptoms and the appearance of the white matter injury on brain imaging may be similar.  However, ADEM has several features which differentiate it from MS.  First, unlike MS patients, persons with ADEM will have rapid onset of fever, a history of recent infection or immunization, and some degree of impairment of consciousness, perhaps even coma; these features are not typically seen in MS.  Children are more likely than adults to have ADEM, whereas MS is a rare diagnosis in children.  In addition, ADEM usually consists of a single episode or attack of widespread myelin damage, while MS features many attacks over the course of time.</obo:IAO_0000115>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/acute_encephalomyelitis/acute_encephalomyelitis.htm</obo:IAO_0000119>
         <obo:IAO_0000232>Change entity URI</obo:IAO_0000232>
-        <oboInOwl:hasDbXref>birnlex_12510</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12510</oboInOwl:hasDbXref>
         <rdfs:label>diagnosis of acute disseminated encephalomyelitis</rdfs:label>
     </owl:Class>
     
@@ -5209,8 +5131,8 @@ Perhaps the definition should be changed to: &quot;A diagnosis which indicates t
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001065"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <obo:IAO_0000115>A diagnosis which asserts an organism bears relasping multiple sclerosis and is participating in a relasping multiple sclerosis disease course that has a secondary progressive multiple sclerosis process profile at the time the diagnosis is made.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000232>Change entity URI</obo:IAO_0000232>
         <rdfs:label>diagnosis of secondary progressive multiple sclerosis</rdfs:label>
     </owl:Class>
@@ -5226,7 +5148,7 @@ Perhaps the definition should be changed to: &quot;A diagnosis which indicates t
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/multiple_sclerosis/detail_multiple_sclerosis.htm#193393215</obo:IAO_0000119>
         <obo:IAO_0000232>Change entity URI</obo:IAO_0000232>
-        <oboInOwl:hasDbXref>birnlex_12516</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12516</oboInOwl:hasDbXref>
         <rdfs:label>diagnosis of primary progressive multiple sclerosis</rdfs:label>
     </owl:Class>
     
@@ -5238,9 +5160,9 @@ Perhaps the definition should be changed to: &quot;A diagnosis which indicates t
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001065"/>
         <obo:IAO_0000115>A diagnosis which asserts an organism bears relasping multiple sclerosis and is participating in a relasping multiple sclerosis disease course that has a relapsing remitting multiple sclerosis process profile at the time the diagnosis is made.</obo:IAO_0000115>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/multiple_sclerosis/detail_multiple_sclerosis.htm#193393215  </obo:IAO_0000119>
+        <obo:IAO_0000119>http://www.ninds.nih.gov/disorders/multiple_sclerosis/detail_multiple_sclerosis.htm#193393215</obo:IAO_0000119>
         <obo:IAO_0000232>Change entity URI</obo:IAO_0000232>
-        <oboInOwl:hasDbXref>birnlex_12518</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518</oboInOwl:hasDbXref>
         <rdfs:label>diagnosis of relapsing remitting multiple sclerosis</rdfs:label>
     </owl:Class>
     
@@ -5250,12 +5172,11 @@ Perhaps the definition should be changed to: &quot;A diagnosis which indicates t
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0001073">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001066"/>
-        <obo:IAO_0000115>inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence (MeSH).
-</obo:IAO_0000115>
+        <obo:IAO_0000115>inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence (MeSH).</obo:IAO_0000115>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000119>http://neurolex.org/wiki/Category:Transverse_Myelitis</obo:IAO_0000119>
         <obo:IAO_0000232>Change entity URI</obo:IAO_0000232>
-        <oboInOwl:hasDbXref>birnlex_12520</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12520</oboInOwl:hasDbXref>
         <rdfs:label>diagnosis of transverse myelitis</rdfs:label>
     </owl:Class>
     
@@ -5841,6 +5762,19 @@ A definite diagnosis of multiple system atrophy can only be made post-mortem bas
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0001137">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001105"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ND_0004003"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002003"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002004"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>*** REVISE ***
 
 There is a dementia syndrome with an atypical onset, presentation or progression; and without a known etiology; but no co-morbid diseases capable of producing dementia are believed to be in the origin of it.
@@ -5913,6 +5847,32 @@ C. Seizures or gait disturbances at the onset or very early in the course of the
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0001139">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001137"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ND_0004003"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002005"/>
+                            <owl:Class>
+                                <owl:unionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002006"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002007"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002008"/>
+                                    <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002009"/>
+                                </owl:unionOf>
+                            </owl:Class>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ND_0004009"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0002010"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>A. Presence of an early and significant episodic memory impairment that includes the following features:
 
 1. Gradual and progressive change in memory function reported by patients or
@@ -5960,8 +5920,7 @@ Clinical features
 • Major depression
 • Cerebrovascular disease
 • Toxic and metabolic abnormalities, all of which may require specific investigations
-• MRI FLAIR or T2 signal abnormalities in the medial temporal lobe that are consistent with infectious or vascular insults
-</obo:IAO_0000115>
+• MRI FLAIR or T2 signal abnormalities in the medial temporal lobe that are consistent with infectious or vascular insults</obo:IAO_0000115>
         <obo:IAO_0000115>I. Probable AD: Core Diagnostic Features
 A. Dementia established by clinical examination (including MMSE, BRDRS, and neuropsychological testing)
 B. Deficit in at least two areas of cognition 
@@ -6111,12 +6070,25 @@ Biomarkers strongly indicative of Alzheimer’s disease or other neurodegenerati
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0001149">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0001139"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ND_0004003"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002001"/>
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/ND_0002002"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>*** REVISE ***
 
 The patient meets the criteria for probable Alzheimer&apos;s disease and has either:
 1. Both clinical and histopathological (brain biopsy or autopsy) evidence of the disease, as required by the NIA-Reagan criteria for the post-mortem diagnosis of alzheimers disease 
 or
-2. Both clinical and genetic evidence (mutation on chromosome 1, 14, or 21) of alzheimers disease </obo:IAO_0000115>
+2. Both clinical and genetic evidence (mutation on chromosome 1, 14, or 21) of alzheimers disease</obo:IAO_0000115>
         <obo:IAO_0000115>I. Probable AD: Core Diagnostic Features
 A. Dementia established by clinical examination (including MMSE, BRDRS, and neuropsychological testing)
 B. Deficit in at least two areas of cognition 
@@ -6222,6 +6194,136 @@ Predominant left posterior fronto-insular hypoperfusion or hypometabolism on SPE
     
 
 
+    <!-- http://purl.obolibrary.org/obo/ND_0001156 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0001156">
+        <obo:IAO_0000115>Instructions for the clinician to diagnose the patient with the relevant disease, disorder, syndrome, or normal health when the diagnostic criteria provided by the diagnostic guideline are satisfied.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>diagnostic guideline action specification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0001157 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0001157">
+        <obo:IAO_0000115>The objective of a diagnostic guideline is for a clinician to determine whether or not the patient should be diagnosed with the relevant disease, disorder, or syndrome.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>diagnostic guideline objective specification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002000 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002000">
+        <rdfs:label>memory deficit clinical finding</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002001 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002001">
+        <rdfs:label>histopathological (brain biopsy or autopsy) evidence of Alzheimers disease</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002002 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002002">
+        <rdfs:label>genetic evidence (mutation on chromosome 1, 14, or 21) of Alzheimers disease</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002003 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002003">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ND_0004008"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0003000"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label>dementia in the absence of other neurologic, psychiatric, or systemic disorders</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002004 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002004">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ND_0004008"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0003000"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label>dementia in the presence of a second systemic or brain disorder sufficient to produce dementia, which is not considered to be its primary cause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002005 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002005">
+        <rdfs:label>presence of an early and significant episodic memory impairment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002006 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002006">
+        <rdfs:label>presence of medial temporal lobe atrophy</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002007 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002007">
+        <rdfs:label>abnormal cerebrospinal fluid biomarker</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002008 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002008">
+        <rdfs:label>reduced glucose metabolism in bilateral temporal parietal regions measured by functional neuroimaging with PET</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002009 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002009">
+        <rdfs:label>proven AD autosomal dominant mutation within the immediate family</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002010 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002010">
+        <rdfs:label>sudden onset of episodic memory impairment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/ND_0002011 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002011">
+        <obo:IAO_0000115>A physiological feature that has the quality of being normal in virtue of not being diseased, disordered, or presenting with a syndrome.</obo:IAO_0000115>
+        <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
+        <rdfs:label>normal physiological feature</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/ND_0002022 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0002022">
@@ -6235,7 +6337,7 @@ Predominant left posterior fronto-insular hypoperfusion or hypometabolism on SPE
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000428"/>
         <obo:IAO_0000115>A neurological disease which is realized by some dysmyelinating disease course.</obo:IAO_0000115>
         <obo:IAO_0000116>Discussion is required to determine the status of the leukodystrophies as asserted types of neurological diseases or whether they are best left as inferred types.</obo:IAO_0000116>
-        <obo:IAO_0000116>The distinguishing features of the leukodystrohies, aka dysmyelinating diseases, that separate them from demyelinating disease are that (1) the pathological processes invloved prevent the normal formation and maintence of myelin and (2) the eitology of the disease is hypothesized to be exclusively genetic. </obo:IAO_0000116>
+        <obo:IAO_0000116>The distinguishing features of the leukodystrohies, aka dysmyelinating diseases, that separate them from demyelinating disease are that (1) the pathological processes invloved prevent the normal formation and maintence of myelin and (2) the eitology of the disease is hypothesized to be exclusively genetic.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000118>dysmyelinating disease</obo:IAO_0000118>
         <obo:IAO_0000119>http://en.wikipedia.org/wiki/Leukodystrophy</obo:IAO_0000119>
@@ -6325,8 +6427,7 @@ Mark Jensen</obo:IAO_0000116>
         <obo:IAO_0000115>Mild cognitive impairment is the occurence of one or more cognitive deficits [visual spatial, attention, orientation, executive function, functional] that are beyond those expected based on the age and education of the individual, but which are not significant enough to interfere with their daily activities.  It is typically the result of _________ .</obo:IAO_0000115>
         <obo:IAO_0000116>Remove last sentence of defintion. &quot;Typically&quot; doesn&apos;t ontologize well. Nor do fill-in-the-blanks ;-)
 
-Mark Jensen
-</obo:IAO_0000116>
+Mark Jensen</obo:IAO_0000116>
         <obo:IAO_0000116>Suggest removing &apos;mild&apos; from label. Dementia is not a type of mild cognitive impairment. A syndrome of cognitive impairment makes more sense and tracks far better with reality. 
 
 A diagnosis of MCI can be non-pathological, ie- normal ageing related cognitive decline.
@@ -6464,206 +6565,6 @@ Mark Jensen</obo:IAO_0000116>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000118>symptomatic disease</obo:IAO_0000118>
         <rdfs:label>symptomatic disease course</rdfs:label>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003015 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003015">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003016 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003016">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003017 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003017">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003018 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003018">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003019 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003019">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003020 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003020">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003021 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003021">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003022 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003022">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003023 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003023">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003024 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003024">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003025 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003025">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003026 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003026">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003027 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003027">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003028 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003028">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003029 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003029">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003030 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003030">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003031 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003031">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003032 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003032">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003033 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003033">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003034 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003034">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003035 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003035">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003036 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003036">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003037 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003037">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003038 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003038">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
-    </owl:Class>
-    
-
-
-    <!-- http://purl.obolibrary.org/obo/ND_0003039 -->
-
-    <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0003039">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0003006"/>
     </owl:Class>
     
 
@@ -7120,9 +7021,9 @@ Alexander P. Cox</obo:IAO_0000232>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>A disorder which is the material basis of a neurologcal disease. </obo:IAO_0000115>
+        <obo:IAO_0000115>A disorder which is the material basis of a neurologcal disease.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>neurological disorder</rdfs:label>
     </owl:Class>
     
@@ -7191,9 +7092,9 @@ http://en.wikipedia.org/wiki/Neurofibrillary_tangles</rdfs:comment>
         </rdfs:subClassOf>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <obo:IAO_0000115>A disorder that bears the disposition for an autoimmune demyelinating disease.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000116>This may not be correct. It is possible that once we have the material bases for these diseases worked out, there may be no unifying property and the fact they are all neurolgical disorders will be inferred. But, for now, this class provides readability, organization and reasoning, etc.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>autoimmune demyelinating disorder</rdfs:label>
     </owl:Class>
     
@@ -7232,7 +7133,7 @@ http://en.wikipedia.org/wiki/Amyloid</rdfs:comment>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0005509"/>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.obofoundry.org/ro/ro.owl#has_part"/>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0005023"/>
             </owl:Restriction>
         </rdfs:subClassOf>
@@ -7332,14 +7233,14 @@ Certain cellular inclusions seen in human disease are thought to represent an ag
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0005511">
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000127"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0000152"/>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0005018"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <rdfs:subClassOf>
             <owl:Restriction>
-                <owl:onProperty rdf:resource="http://www.obofoundry.org/ro/ro.owl#has_part"/>
-                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0005018"/>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000127"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0000152"/>
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000423"/>
@@ -7563,9 +7464,9 @@ Revise definition and add disease courses for each of the subclasses of Alzheime
 As instance of a mutliple sclerosis disease course contains an instance of a process profile (relapsing remitting, secondary progressive or primary progressive) which characterizes the degree of neurological functioning of the organism that bears the disease.
 
 A class has been created to represent temporal parts of disease courses. However, the solution is still under development.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000116>This may belong under OGMS &apos;progressive disease course&apos;. It is unlcear at this time how to make sense of the distinctions between OGMS disease courses. All realizations of MS, even the replapsing variant, are considerd progressive at some level of granularity.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000232 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <rdfs:label>multiple sclerosis disease course</rdfs:label>
     </owl:Class>
@@ -7664,9 +7565,9 @@ http://www.medcyclopaedia.com/library/topics/volume_vi_1/d/dysmyelinating_diseas
         </rdfs:subClassOf>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <obo:IAO_0000115>A disease course that realizes a neurological disease.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Alexander P. Cox</obo:IAO_0000117>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>neurological disease course</rdfs:label>
     </owl:Class>
     
@@ -8073,9 +7974,9 @@ Why not simply: &quot;A disease course that realizes a neurodegenerative disease
                 <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/ND_0000201"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>A multiple sclerosis disease course that is a temporal part of a relapsing multiple sclerosis disease course and is charaterized by a pattern of impairment in neurological functioning followed by periods of remission during which functioning continues to decrease but is at a lower level of disabilty than that of the relapse. </obo:IAO_0000115>
+        <obo:IAO_0000115>A multiple sclerosis disease course that is a temporal part of a relapsing multiple sclerosis disease course and is charaterized by a pattern of impairment in neurological functioning followed by periods of remission during which functioning continues to decrease but is at a lower level of disabilty than that of the relapse.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000232 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <rdfs:label>secondary progressive disease course</rdfs:label>
     </owl:Class>
@@ -8107,9 +8008,9 @@ Why not simply: &quot;A disease course that realizes a neurodegenerative disease
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>A disease course part which is characterizerd by a steady decline in neurological functioning without relapse or remission.</obo:IAO_0000115>
-        <obo:IAO_0000116>Part of a solution when process profiles were considered. Most likely this class will be deleted. </obo:IAO_0000116>
+        <obo:IAO_0000116>Part of a solution when process profiles were considered. Most likely this class will be deleted.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000232 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <rdfs:label>primary progressive disease course</rdfs:label>
     </owl:Class>
@@ -8127,9 +8028,9 @@ Why not simply: &quot;A disease course that realizes a neurodegenerative disease
             </owl:Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>A disease course part that is characterized by a pattern of relapses in neurological functioning followed by periods of remission during which functioning does not decrease and is at a lower level of disability than that of the relapse.</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000116>characterizes the degree of deficit and overall worsening in neurological function (eg- muscle weakness or paralysis, optical disturbances, ambulation, etc.), inlcuding frequency of relapse and remisison, in a multiple sclerosis disease course measured according to a standardized scale such as the Kurtze Expanded Disability Status Scale (EDSS).</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000232 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <rdfs:label>relapsing remitting disease course</rdfs:label>
     </owl:Class>
@@ -8143,9 +8044,9 @@ Why not simply: &quot;A disease course that realizes a neurodegenerative disease
         <obo:IAO_0000116>In the case of MS, the pattern (or profile) of progression of neurological impairment is a defining clinical feature. However, it is not clear how to represent this. 
 
 Development of this class is at an early stage and is not yet ready for implementation. The goal is to represent stages of a disease course, such as early, late, relapsing, remission, and so forth. An acute phase can be seen as a stage in a larger diseae course. The current OGMS representaition for disease courses, stages and parts, is not adequate. Or, at least, it is not adequately explained.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
         <obo:IAO_0000117>Mark Jensen</obo:IAO_0000117>
         <obo:IAO_0000118>disease stage</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <obo:IAO_0000232 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
         <rdfs:label>disease course part</rdfs:label>
     </owl:Class>
@@ -8182,8 +8083,7 @@ Development of this class is at an early stage and is not yet ready for implemen
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008001"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000428"/>
         <obo:IAO_0000115>An ischemic stroke is caused by the lack of blood flow to part of the brain which then initiates the ischemic cascade and results in brain cell damage and infarction.</obo:IAO_0000115>
-        <obo:IAO_0000116>disorder. occurs when an artery to the brain is blocked.  The brain depends on its arteries to bring fresh blood from the heart and lungs. The blood carries oxygen and nutrients to the brain, and takes away carbon dioxide and cellular waste. If an artery is blocked, the brain cells (neurons) cannot make enough energy and will eventually stop working. If the artery remains blocked for more than a few minutes, the brain cells may die. The most common problem is narrowing of the arteries in the neck or head. This is most often caused by atherosclerosis, or gradual cholesterol deposition. If the arteries become too narrow, blood cells may collect and form blood clots. These blood clots can block the artery where they are formed (thrombosis), or can dislodge and become trapped in arteries closer to the brain (embolism). Another cause of  stroke is blood clots in the heart, which can occur as a result of irregular heartbeat (for example, atrial fibrillation), heart attack, or abnormalities of the heart valves. While these are the most common causes of ischemic stroke, there are many other possible causes. Examples include use of street drugs, traumatic injury to the blood vessels of the neck, or disorders of blood clotting. (http://www.strokecenter.org/patients/about-stroke/ischemic-stroke/)
-</obo:IAO_0000116>
+        <obo:IAO_0000116>disorder. occurs when an artery to the brain is blocked.  The brain depends on its arteries to bring fresh blood from the heart and lungs. The blood carries oxygen and nutrients to the brain, and takes away carbon dioxide and cellular waste. If an artery is blocked, the brain cells (neurons) cannot make enough energy and will eventually stop working. If the artery remains blocked for more than a few minutes, the brain cells may die. The most common problem is narrowing of the arteries in the neck or head. This is most often caused by atherosclerosis, or gradual cholesterol deposition. If the arteries become too narrow, blood cells may collect and form blood clots. These blood clots can block the artery where they are formed (thrombosis), or can dislodge and become trapped in arteries closer to the brain (embolism). Another cause of  stroke is blood clots in the heart, which can occur as a result of irregular heartbeat (for example, atrial fibrillation), heart attack, or abnormalities of the heart valves. While these are the most common causes of ischemic stroke, there are many other possible causes. Examples include use of street drugs, traumatic injury to the blood vessels of the neck, or disorders of blood clotting. (http://www.strokecenter.org/patients/about-stroke/ischemic-stroke/)</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
@@ -8228,8 +8128,7 @@ Development of this class is at an early stage and is not yet ready for implemen
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>cerebral thrombosis</obo:IAO_0000118>
-        <rdfs:comment>disorder. thrombotic stroke occurs when diseased or damaged cerebral arteries become blocked by the formation of a blood clot within the brain. Clinically referred to as cerebral thrombosis or cerebral infarction, this type of event is responsible for almost 50 percent of all strokes. Cerebral thrombosis can also be divided into an additional two categories that correlate to the location of the blockage within the brain: large-vessel thrombosis and small-vessel thrombosis. Large-vessel thrombosis is the term used when the blockage is in one of the brain’s larger blood-supplying arteries such as the carotid or middle cerebral, while small-vessel thrombosis involves one (or more) of the brain’s smaller, yet deeper, penetrating arteries. This latter type of stroke is also called a lacuner stroke.
-</rdfs:comment>
+        <rdfs:comment>disorder. thrombotic stroke occurs when diseased or damaged cerebral arteries become blocked by the formation of a blood clot within the brain. Clinically referred to as cerebral thrombosis or cerebral infarction, this type of event is responsible for almost 50 percent of all strokes. Cerebral thrombosis can also be divided into an additional two categories that correlate to the location of the blockage within the brain: large-vessel thrombosis and small-vessel thrombosis. Large-vessel thrombosis is the term used when the blockage is in one of the brain’s larger blood-supplying arteries such as the carotid or middle cerebral, while small-vessel thrombosis involves one (or more) of the brain’s smaller, yet deeper, penetrating arteries. This latter type of stroke is also called a lacuner stroke.</rdfs:comment>
         <rdfs:label>thrombotic stroke</rdfs:label>
     </owl:Class>
     
@@ -8244,8 +8143,7 @@ Development of this class is at an early stage and is not yet ready for implemen
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>embolic infarction</obo:IAO_0000118>
-        <rdfs:comment>disorder. embolic stroke is also caused by a clot within an artery, but in this case the clot (or emboli) forms somewhere other than in the brain itself. Often from the heart, these emboli will travel in the bloodstream until they become lodged and cannot travel any farther. This naturally restricts the flow of blood to the brain and results in near-immediate physical and neurological deficits.
-</rdfs:comment>
+        <rdfs:comment>disorder. embolic stroke is also caused by a clot within an artery, but in this case the clot (or emboli) forms somewhere other than in the brain itself. Often from the heart, these emboli will travel in the bloodstream until they become lodged and cannot travel any farther. This naturally restricts the flow of blood to the brain and results in near-immediate physical and neurological deficits.</rdfs:comment>
         <rdfs:label>embolic stroke</rdfs:label>
     </owl:Class>
     
@@ -8317,11 +8215,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008012">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008005"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>cerebral infarction due to embolism of cerebral arteries</rdfs:label>
     </owl:Class>
     
@@ -8341,9 +8239,9 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008014">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008003"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000116>consider revision-marcus/naveed term consider moving/merging to CEREBELLAR HEMORRHAGE</obo:IAO_0000116>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>hemorrhagic cerebral infarction</rdfs:label>
     </owl:Class>
     
@@ -8381,7 +8279,7 @@ Development of this class is at an early stage and is not yet ready for implemen
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000119>http://www.mayoclinic.com/health/stroke/DS00150/DSECTION=causes</obo:IAO_0000119>
-        <rdfs:comment>Intracerebral hemorrhage. In an intracerebral hemorrhage, a blood vessel in the brain bursts and spills into the surrounding brain tissue, damaging brain cells. Brain cells beyond the leak are deprived of blood and damaged. High blood pressure, trauma, vascular malformations, use of blood-thinning medications and other conditions may cause intracerebral hemorrhage. </rdfs:comment>
+        <rdfs:comment>Intracerebral hemorrhage. In an intracerebral hemorrhage, a blood vessel in the brain bursts and spills into the surrounding brain tissue, damaging brain cells. Brain cells beyond the leak are deprived of blood and damaged. High blood pressure, trauma, vascular malformations, use of blood-thinning medications and other conditions may cause intracerebral hemorrhage.</rdfs:comment>
         <rdfs:label>intracerebral hemorrhage</rdfs:label>
     </owl:Class>
     
@@ -8493,9 +8391,9 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008028">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008014"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000116>consider revision-marcus/naveed term consider moving/merging to CEREBELLAR HEMORRHAGE</obo:IAO_0000116>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>infarct of cerebrum due to iatrogenic cerebrovascular accident</rdfs:label>
     </owl:Class>
     
@@ -8505,7 +8403,7 @@ Development of this class is at an early stage and is not yet ready for implemen
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008029">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008004"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000119>Ropper/Brown; Pinciples of Neurology. 8th ed pp 691- labels source as being atherothrombotic</obo:IAO_0000119>
         <rdfs:label>transient ischemic attack</rdfs:label>
@@ -8517,7 +8415,7 @@ Development of this class is at an early stage and is not yet ready for implemen
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008030">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008029"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000119>Ropper/Brown; Pinciples of Neurology. 8th ed pp 691- labels source as being atherothrombotic</obo:IAO_0000119>
         <rdfs:label>hemespheric transient ischemic attack</rdfs:label>
@@ -8529,7 +8427,7 @@ Development of this class is at an early stage and is not yet ready for implemen
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008031">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008029"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000119>Ropper/Brown; Pinciples of Neurology. 8th ed pp 691- labels source as being atherothrombotic</obo:IAO_0000119>
         <rdfs:label>brainstem transient ischemic attack</rdfs:label>
@@ -8541,7 +8439,7 @@ Development of this class is at an early stage and is not yet ready for implemen
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008032">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008029"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000119>Ropper/Brown; Pinciples of Neurology. 8th ed pp 691- labels source as being atherothrombotic</obo:IAO_0000119>
         <rdfs:label>lacunar transient ischemic attack</rdfs:label>
@@ -8573,12 +8471,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008035">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008063"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000116>These are collections of diagnosis according to the OCSP</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of stroke as per Oxford Community Stroke Project</rdfs:label>
     </owl:Class>
     
@@ -8589,12 +8487,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008036">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008035"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>TAC</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of total anterior circulation stroke</rdfs:label>
     </owl:Class>
     
@@ -8605,12 +8503,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008037">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008035"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>LAC</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of lacunar stroke</rdfs:label>
     </owl:Class>
     
@@ -8621,12 +8519,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008038">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008035"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>PAC</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of partial anterior circulation stroke</rdfs:label>
     </owl:Class>
     
@@ -8637,12 +8535,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008039">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008035"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>POC</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of posterior circulation stroke</rdfs:label>
     </owl:Class>
     
@@ -8653,12 +8551,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008040">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008039"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>POCS</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of posterior circulation syndrome</rdfs:label>
     </owl:Class>
     
@@ -8669,12 +8567,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008041">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008039"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>POCI</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of posterior circulation infarct</rdfs:label>
     </owl:Class>
     
@@ -8685,12 +8583,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008042">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008039"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>POCH</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of posterior circulation hemorrhage</rdfs:label>
     </owl:Class>
     
@@ -8701,12 +8599,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008043">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008038"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>PACS</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of partial anterior circulation syndrome</rdfs:label>
     </owl:Class>
     
@@ -8717,12 +8615,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008044">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008038"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>PACI</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of partial anterior circulation infarct</rdfs:label>
     </owl:Class>
     
@@ -8733,12 +8631,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008045">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008038"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>PACH</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of partial anterior circulation hemorrhage</rdfs:label>
     </owl:Class>
     
@@ -8749,12 +8647,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008046">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008036"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>TACS</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of total anterior circulation syndrome</rdfs:label>
     </owl:Class>
     
@@ -8765,12 +8663,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008047">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008036"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>TACI</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of total anterior circulation infarct</rdfs:label>
     </owl:Class>
     
@@ -8781,12 +8679,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008048">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008036"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>TACH</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of total anterior circulation hemorrhage</rdfs:label>
     </owl:Class>
     
@@ -8797,12 +8695,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008049">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008037"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>LACS</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of lacunar syndrome</rdfs:label>
     </owl:Class>
     
@@ -8813,12 +8711,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008050">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008037"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>LACI</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of lacunar infarct</rdfs:label>
     </owl:Class>
     
@@ -8829,12 +8727,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008051">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008037"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>LACH</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnoisis of lacunar hemorrhage</rdfs:label>
     </owl:Class>
     
@@ -8845,13 +8743,13 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008053">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008063"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000116>These are collections of diagnosis according to TOAST</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>TOAST</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of stroke as per Trial of Org 10172 in Acute Stroke Treatment</rdfs:label>
     </owl:Class>
     
@@ -8862,11 +8760,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008054">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008053"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of large-artery atherosclerosis</rdfs:label>
     </owl:Class>
     
@@ -8877,11 +8775,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008055">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008054"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of large-artery atherosclerosis due to embolus</rdfs:label>
     </owl:Class>
     
@@ -8892,11 +8790,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008056">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008054"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of large-artery atherosclerosis due to thrombosis</rdfs:label>
     </owl:Class>
     
@@ -8907,11 +8805,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008057">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008053"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of large-artery cardioembolism</rdfs:label>
     </owl:Class>
     
@@ -8922,11 +8820,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008058">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008057"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of large-artery high-risk cardioembolism</rdfs:label>
     </owl:Class>
     
@@ -8937,11 +8835,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008059">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008057"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of large-artery medium-risk cardioembolism</rdfs:label>
     </owl:Class>
     
@@ -8952,12 +8850,12 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008060">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008053"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
         <obo:IAO_0000118>diagnosis of lucane occlusion</obo:IAO_0000118>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of small-vessel occlusion</rdfs:label>
     </owl:Class>
     
@@ -8968,11 +8866,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008061">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008053"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of stroke of other determined aetiology</rdfs:label>
     </owl:Class>
     
@@ -8983,11 +8881,11 @@ Development of this class is at an early stage and is not yet ready for implemen
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/ND_0008062">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/ND_0008053"/>
         <obo:IAO_0000114 rdf:resource="http://purl.obolibrary.org/obo/IAO_0000123"/>
-        <obo:IAO_0000115>TO DO</obo:IAO_0000115>
+        <obo:IAO_0000116>TO DO: add a definition source.</obo:IAO_0000116>
+        <obo:IAO_0000116>TO DO: add a definition.</obo:IAO_0000116>
         <obo:IAO_0000117>Donat Sule</obo:IAO_0000117>
         <obo:IAO_0000117>Marcus Ng</obo:IAO_0000117>
         <obo:IAO_0000117>Naveed Chaudhry</obo:IAO_0000117>
-        <obo:IAO_0000119>TO DO</obo:IAO_0000119>
         <rdfs:label>diagnosis of stroke of undetermined aetiology</rdfs:label>
     </owl:Class>
     
