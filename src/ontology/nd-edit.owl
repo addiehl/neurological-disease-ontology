@@ -365,6 +365,20 @@ Declaration(Class(obo:ND_0001152))
 Declaration(Class(obo:ND_0001153))
 Declaration(Class(obo:ND_0001154))
 Declaration(Class(obo:ND_0001155))
+Declaration(Class(obo:ND_0001156))
+Declaration(Class(obo:ND_0001157))
+Declaration(Class(obo:ND_0002000))
+Declaration(Class(obo:ND_0002001))
+Declaration(Class(obo:ND_0002002))
+Declaration(Class(obo:ND_0002003))
+Declaration(Class(obo:ND_0002004))
+Declaration(Class(obo:ND_0002005))
+Declaration(Class(obo:ND_0002006))
+Declaration(Class(obo:ND_0002007))
+Declaration(Class(obo:ND_0002008))
+Declaration(Class(obo:ND_0002009))
+Declaration(Class(obo:ND_0002010))
+Declaration(Class(obo:ND_0002011))
 Declaration(Class(obo:ND_0002022))
 Declaration(Class(obo:ND_0002023))
 Declaration(Class(obo:ND_0003000))
@@ -551,20 +565,6 @@ Declaration(Class(obo:UBERON_0001870))
 Declaration(Class(obo:UBERON_0001965))
 Declaration(Class(obo:UBERON_0016525))
 Declaration(Class(obo:elevated_cerebral_spinal_fluid_pressure))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#ND_0002000>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#definite_AD1>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#definite_AD2>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#diagnostic_action>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#diagnostic_objective>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#normal>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#possible_AD1>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#possible_AD2>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#probable_AD1>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#probable_AD2>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#probable_AD3>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#probable_AD4>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#probable_AD5>))
-Declaration(Class(<http://purl.obolibrary.org/obo/ND#probable_AD6>))
 Declaration(ObjectProperty(obo:BFO_0000050))
 Declaration(ObjectProperty(obo:BFO_0000051))
 Declaration(ObjectProperty(obo:BFO_0000052))
@@ -591,20 +591,20 @@ Declaration(ObjectProperty(obo:BFO_0000186))
 Declaration(ObjectProperty(obo:IAO_0000136))
 Declaration(ObjectProperty(obo:ND_0004000))
 Declaration(ObjectProperty(obo:ND_0004001))
+Declaration(ObjectProperty(obo:ND_0004002))
+Declaration(ObjectProperty(obo:ND_0004003))
+Declaration(ObjectProperty(obo:ND_0004004))
+Declaration(ObjectProperty(obo:ND_0004005))
+Declaration(ObjectProperty(obo:ND_0004006))
+Declaration(ObjectProperty(obo:ND_0004007))
+Declaration(ObjectProperty(obo:ND_0004008))
+Declaration(ObjectProperty(obo:ND_0004009))
+Declaration(ObjectProperty(obo:ND_0004010))
+Declaration(ObjectProperty(obo:ND_0004011))
+Declaration(ObjectProperty(obo:ND_0004012))
 Declaration(ObjectProperty(obo:RO_0000056))
 Declaration(ObjectProperty(obo:RO_0001000))
 Declaration(ObjectProperty(obo:RO_0001025))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#ND_satisfies>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#definitely_indicates>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#indicates>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#is_about>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#lacks>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#possibly_indicates>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#probably_indicates>))
-Declaration(ObjectProperty(<http://purl.obolibrary.org/obo/ND#warrants>))
 Declaration(AnnotationProperty(obo:IAO_0000411))
 Declaration(AnnotationProperty(obo:communityPrefLabel))
 Declaration(AnnotationProperty(obo:synonym))
@@ -770,7 +770,7 @@ AnnotationAssertion(rdfs:isDefinedBy obo:BFO_0000186 obo:bfo.owl)
 
 AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000136 obo:IAO_0000125)
 AnnotationAssertion(obo:IAO_0000412 obo:IAO_0000136 obo:obi.owl)
-EquivalentObjectProperties(obo:IAO_0000136 <http://purl.obolibrary.org/obo/ND#is_about>)
+EquivalentObjectProperties(obo:IAO_0000136 obo:ND_0004008)
 
 # Object Property: obo:ND_0004000 (results in)
 
@@ -818,94 +818,94 @@ AsymmetricObjectProperty(obo:ND_0004001)
 ObjectPropertyDomain(obo:ND_0004001 obo:OGMS_0000086)
 ObjectPropertyRange(obo:ND_0004001 obo:OGMS_0000031)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion> (has diagnostic criterion)
+# Object Property: obo:ND_0004002 (has diagnostic criterion)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion> "A has diagnostic criterion B = B is either a necessary, sufficient, or partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion> "has diagnostic criterion")
-ObjectPropertyDomain(<http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion> obo:ND_0001100)
-ObjectPropertyRange(<http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion> obo:OGMS_0000014)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004002 "A has diagnostic criterion B = B is either a necessary, sufficient, or partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004002 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004002 "has diagnostic criterion")
+ObjectPropertyDomain(obo:ND_0004002 obo:ND_0001100)
+ObjectPropertyRange(obo:ND_0004002 obo:OGMS_0000014)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> (has major diagnostic criterion)
+# Object Property: obo:ND_0004003 (has major diagnostic criterion)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> "A has major diagnostic criterion B = B is a necessary or sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> "Alexander P. Cox")
-AnnotationAssertion(obo:IAO_0000118 <http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> "has primary diagnostic criterion")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> "has major diagnostic criterion")
-SubObjectPropertyOf(<http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> <http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion>)
-ObjectPropertyDomain(<http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> obo:ND_0001100)
-ObjectPropertyRange(<http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> obo:OGMS_0000014)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004003 "A has major diagnostic criterion B = B is a necessary or sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004003 "Alexander P. Cox")
+AnnotationAssertion(obo:IAO_0000118 obo:ND_0004003 "has primary diagnostic criterion")
+AnnotationAssertion(rdfs:label obo:ND_0004003 "has major diagnostic criterion")
+SubObjectPropertyOf(obo:ND_0004003 obo:ND_0004002)
+ObjectPropertyDomain(obo:ND_0004003 obo:ND_0001100)
+ObjectPropertyRange(obo:ND_0004003 obo:OGMS_0000014)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> (has minor diagnostic criterion)
+# Object Property: obo:ND_0004004 (has minor diagnostic criterion)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> "A has minor diagnostic criterion B = B is a non-necessary but partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> "Alexander P. Cox")
-AnnotationAssertion(obo:IAO_0000118 <http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> "has secondary diagnostic criterion")
-AnnotationAssertion(obo:IAO_0000118 <http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> "has supporting diagnostic criterion")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> "has minor diagnostic criterion")
-SubObjectPropertyOf(<http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> <http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion>)
-ObjectPropertyDomain(<http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> obo:ND_0001100)
-ObjectPropertyRange(<http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion> obo:OGMS_0000014)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004004 "A has minor diagnostic criterion B = B is a non-necessary but partially sufficient condition for diagnosing a patient with A* according to the diagnostic guideline A.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004004 "Alexander P. Cox")
+AnnotationAssertion(obo:IAO_0000118 obo:ND_0004004 "has secondary diagnostic criterion")
+AnnotationAssertion(obo:IAO_0000118 obo:ND_0004004 "has supporting diagnostic criterion")
+AnnotationAssertion(rdfs:label obo:ND_0004004 "has minor diagnostic criterion")
+SubObjectPropertyOf(obo:ND_0004004 obo:ND_0004002)
+ObjectPropertyDomain(obo:ND_0004004 obo:ND_0001100)
+ObjectPropertyRange(obo:ND_0004004 obo:OGMS_0000014)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#ND_satisfies> (satisfies)
+# Object Property: obo:ND_0004005 (satisfies)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#ND_satisfies> "A satisfies B = A is a clinical finding that matches diagnostic criterion A* which is part of diagnostic guideline B")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#ND_satisfies> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#ND_satisfies> "satisfies")
-ObjectPropertyDomain(<http://purl.obolibrary.org/obo/ND#ND_satisfies> obo:OGMS_0000014)
-ObjectPropertyRange(<http://purl.obolibrary.org/obo/ND#ND_satisfies> obo:ND_0001100)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004005 "A satisfies B = A is a clinical finding that matches diagnostic criterion A* which is part of diagnostic guideline B")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004005 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004005 "satisfies")
+ObjectPropertyDomain(obo:ND_0004005 obo:OGMS_0000014)
+ObjectPropertyRange(obo:ND_0004005 obo:ND_0001100)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#definitely_indicates> (indicates definite presence of)
+# Object Property: obo:ND_0004006 (indicates definite presence of)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#definitely_indicates> "A indicates definite presence of B = A is a diagnosis of a patient that hypothesizes with a very high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#definitely_indicates> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#definitely_indicates> "indicates definite presence of")
-SubObjectPropertyOf(<http://purl.obolibrary.org/obo/ND#definitely_indicates> <http://purl.obolibrary.org/obo/ND#indicates>)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004006 "A indicates definite presence of B = A is a diagnosis of a patient that hypothesizes with a very high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004006 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004006 "indicates definite presence of")
+SubObjectPropertyOf(obo:ND_0004006 obo:ND_0004007)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#indicates> (indicates presence of)
+# Object Property: obo:ND_0004007 (indicates presence of)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#indicates> "A indicates presence of B = A is a diagnosis of a patient that hypothesizes that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#indicates> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#indicates> "indicates presence of")
-SubObjectPropertyOf(<http://purl.obolibrary.org/obo/ND#indicates> <http://purl.obolibrary.org/obo/ND#is_about>)
-ObjectPropertyDomain(<http://purl.obolibrary.org/obo/ND#indicates> obo:OGMS_0000073)
-ObjectPropertyRange(<http://purl.obolibrary.org/obo/ND#indicates> ObjectUnionOf(obo:OGMS_0000031 obo:OGMS_0000045 obo:OGMS_0000086 <http://purl.obolibrary.org/obo/ND#normal>))
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004007 "A indicates presence of B = A is a diagnosis of a patient that hypothesizes that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004007 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004007 "indicates presence of")
+SubObjectPropertyOf(obo:ND_0004007 obo:ND_0004008)
+ObjectPropertyDomain(obo:ND_0004007 obo:OGMS_0000073)
+ObjectPropertyRange(obo:ND_0004007 ObjectUnionOf(obo:ND_0002011 obo:OGMS_0000031 obo:OGMS_0000045 obo:OGMS_0000086))
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#is_about> (is about)
+# Object Property: obo:ND_0004008 (is about)
 
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#is_about> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#is_about> "is about")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004008 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004008 "is about")
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#lacks> (lacks clinical finding)
+# Object Property: obo:ND_0004009 (lacks clinical finding)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#lacks> "A lacks clinical finding B = B is a clinical finding, A is a diagnostic guideline, and the presence of B must be ruled out in order to conclude a diagnostic process with a diagnosis of A*, where A* is the diagnosis associated with A.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#lacks> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#lacks> "lacks clinical finding")
-ObjectPropertyDomain(<http://purl.obolibrary.org/obo/ND#lacks> obo:ND_0001100)
-ObjectPropertyRange(<http://purl.obolibrary.org/obo/ND#lacks> obo:OGMS_0000014)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004009 "A lacks clinical finding B = B is a clinical finding, A is a diagnostic guideline, and the presence of B must be ruled out in order to conclude a diagnostic process with a diagnosis of A*, where A* is the diagnosis associated with A.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004009 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004009 "lacks clinical finding")
+ObjectPropertyDomain(obo:ND_0004009 obo:ND_0001100)
+ObjectPropertyRange(obo:ND_0004009 obo:OGMS_0000014)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#possibly_indicates> (indicates possible presence of)
+# Object Property: obo:ND_0004010 (indicates possible presence of)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#possibly_indicates> "A indicates possible presence of B = A is a diagnosis of a patient that hypothesizes with a moderate degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#possibly_indicates> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#possibly_indicates> "indicates possible presence of")
-SubObjectPropertyOf(<http://purl.obolibrary.org/obo/ND#possibly_indicates> <http://purl.obolibrary.org/obo/ND#indicates>)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004010 "A indicates possible presence of B = A is a diagnosis of a patient that hypothesizes with a moderate degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004010 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004010 "indicates possible presence of")
+SubObjectPropertyOf(obo:ND_0004010 obo:ND_0004007)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#probably_indicates> (indicates probable presence of)
+# Object Property: obo:ND_0004011 (indicates probable presence of)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#probably_indicates> "A indicates probable presence of B = A is a diagnosis of a patient that hypothesizes with a moderately high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#probably_indicates> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#probably_indicates> "indicates probable presence of")
-SubObjectPropertyOf(<http://purl.obolibrary.org/obo/ND#probably_indicates> <http://purl.obolibrary.org/obo/ND#indicates>)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004011 "A indicates probable presence of B = A is a diagnosis of a patient that hypothesizes with a moderately high degree of certainty that the disease, disorder, syndrome, or nothing abnormal of type B inheres in the patient.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004011 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004011 "indicates probable presence of")
+SubObjectPropertyOf(obo:ND_0004011 obo:ND_0004007)
 
-# Object Property: <http://purl.obolibrary.org/obo/ND#warrants> (warrants)
+# Object Property: obo:ND_0004012 (warrants)
 
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#warrants> "A warrants B = A is a diagnostic guideline that has had its diagnostic criteria satisfied such that the physician is justified in concluding the diagnostic process for the patient with the diagnosis B.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#warrants> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#warrants> "warrants")
-SubObjectPropertyOf(<http://purl.obolibrary.org/obo/ND#warrants> <http://purl.obolibrary.org/obo/ND#is_about>)
-ObjectPropertyDomain(<http://purl.obolibrary.org/obo/ND#warrants> obo:ND_0001100)
-ObjectPropertyRange(<http://purl.obolibrary.org/obo/ND#warrants> obo:OGMS_0000073)
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0004012 "A warrants B = A is a diagnostic guideline that has had its diagnostic criteria satisfied such that the physician is justified in concluding the diagnostic process for the patient with the diagnosis B.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0004012 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0004012 "warrants")
+SubObjectPropertyOf(obo:ND_0004012 obo:ND_0004008)
+ObjectPropertyDomain(obo:ND_0004012 obo:ND_0001100)
+ObjectPropertyRange(obo:ND_0004012 obo:OGMS_0000073)
 
 
 
@@ -4002,7 +4002,7 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0001070 "Mark Jensen")
 AnnotationAssertion(obo:IAO_0000232 obo:ND_0001070 "Change entity URI")
 AnnotationAssertion(rdfs:label obo:ND_0001070 "diagnosis of secondary progressive multiple sclerosis")
 SubClassOf(obo:ND_0001070 obo:ND_0001065)
-SubClassOf(obo:ND_0001070 ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#is_about> ObjectIntersectionOf(obo:OBI_0100026 ObjectSomeValuesFrom(obo:BFO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006051))) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
+SubClassOf(obo:ND_0001070 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OBI_0100026 ObjectSomeValuesFrom(obo:BFO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006051))) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
 
 # Class: obo:ND_0001071 (diagnosis of primary progressive multiple sclerosis)
 
@@ -4014,7 +4014,7 @@ AnnotationAssertion(obo:IAO_0000232 obo:ND_0001071 "Change entity URI")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0001071 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12516")
 AnnotationAssertion(rdfs:label obo:ND_0001071 "diagnosis of primary progressive multiple sclerosis")
 SubClassOf(obo:ND_0001071 obo:ND_0001065)
-SubClassOf(obo:ND_0001071 ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#is_about> ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000056 obo:ND_0000202) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000032) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
+SubClassOf(obo:ND_0001071 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000056 obo:ND_0000202) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000032) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
 
 # Class: obo:ND_0001072 (diagnosis of relapsing remitting multiple sclerosis)
 
@@ -4025,7 +4025,7 @@ AnnotationAssertion(obo:IAO_0000232 obo:ND_0001072 "Change entity URI")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0001072 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12518")
 AnnotationAssertion(rdfs:label obo:ND_0001072 "diagnosis of relapsing remitting multiple sclerosis")
 SubClassOf(obo:ND_0001072 obo:ND_0001065)
-SubClassOf(obo:ND_0001072 ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#is_about> ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006054))) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
+SubClassOf(obo:ND_0001072 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OGMS_0000087 ObjectSomeValuesFrom(obo:BFO_0000056 ObjectIntersectionOf(obo:ND_0000201 ObjectSomeValuesFrom(obo:BFO_0000117 obo:ND_0006054))) ObjectSomeValuesFrom(obo:BFO_0000158 obo:ND_0000036) ObjectSomeValuesFrom(obo:BFO_0000178 obo:ND_0005503))))
 
 # Class: obo:ND_0001073 (diagnosis of transverse myelitis)
 
@@ -4522,7 +4522,7 @@ AnnotationAssertion(obo:IAO_0000119 obo:ND_0001137 "NINCDS-ADRDA Criteria for th
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001137 "http://behavenet.com/dementia-alzheimers-type")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001137 "http://en.wikipedia.org/wiki/NINCDS-ADRDA_Alzheimer%27s_Criteria")
 AnnotationAssertion(rdfs:label obo:ND_0001137 "diagnostic guideline for possible Alzheimers disease")
-EquivalentClasses(obo:ND_0001137 ObjectIntersectionOf(obo:ND_0001105 ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> ObjectUnionOf(<http://purl.obolibrary.org/obo/ND#possible_AD1> <http://purl.obolibrary.org/obo/ND#possible_AD2>)) ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/ND#warrants> obo:ND_0001036)))
+EquivalentClasses(obo:ND_0001137 ObjectIntersectionOf(obo:ND_0001105 ObjectSomeValuesFrom(obo:ND_0004003 ObjectUnionOf(obo:ND_0002003 obo:ND_0002004)) ObjectAllValuesFrom(obo:ND_0004012 obo:ND_0001036)))
 SubClassOf(obo:ND_0001137 obo:ND_0001105)
 
 # Class: obo:ND_0001138 (diagnostic guideline for possible atypical Alzheimers disease)
@@ -4596,7 +4596,7 @@ C. Seizures or gait disturbances at the onset or very early in the course of the
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0001139 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001139 "NINCDS-ADRDA Criteria for the Diagnosis of Alzheimer's Disease")
 AnnotationAssertion(rdfs:label obo:ND_0001139 "diagnostic guideline for probable Alzheimers disease")
-EquivalentClasses(obo:ND_0001139 ObjectIntersectionOf(obo:ND_0001137 ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/ND#probable_AD1> ObjectUnionOf(<http://purl.obolibrary.org/obo/ND#probable_AD2> <http://purl.obolibrary.org/obo/ND#probable_AD3> <http://purl.obolibrary.org/obo/ND#probable_AD4> <http://purl.obolibrary.org/obo/ND#probable_AD5>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#lacks> <http://purl.obolibrary.org/obo/ND#probable_AD6>) ObjectAllValuesFrom(<http://purl.obolibrary.org/obo/ND#warrants> obo:ND_0001038)))
+EquivalentClasses(obo:ND_0001139 ObjectIntersectionOf(obo:ND_0001137 ObjectSomeValuesFrom(obo:ND_0004003 ObjectIntersectionOf(obo:ND_0002005 ObjectUnionOf(obo:ND_0002006 obo:ND_0002007 obo:ND_0002008 obo:ND_0002009))) ObjectSomeValuesFrom(obo:ND_0004009 obo:ND_0002010) ObjectAllValuesFrom(obo:ND_0004012 obo:ND_0001038)))
 SubClassOf(obo:ND_0001139 obo:ND_0001137)
 
 # Class: obo:ND_0001140 (diagnostic guideline for possible frontal variant of Alzheimers disease)
@@ -4724,7 +4724,7 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0001149 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001149 "Adapted from: http://en.wikipedia.org/wiki/NINCDS-ADRDA_Alzheimer%27s_Criteria")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001149 "NINCDS-ADRDA Criteria for the Diagnosis of Alzheimer's Disease")
 AnnotationAssertion(rdfs:label obo:ND_0001149 "diagnostic guideline for definite Alzheimers disease")
-EquivalentClasses(obo:ND_0001149 ObjectIntersectionOf(obo:ND_0001139 ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion> ObjectUnionOf(<http://purl.obolibrary.org/obo/ND#definite_AD1> <http://purl.obolibrary.org/obo/ND#definite_AD2>))))
+EquivalentClasses(obo:ND_0001149 ObjectIntersectionOf(obo:ND_0001139 ObjectSomeValuesFrom(obo:ND_0004003 ObjectUnionOf(obo:ND_0002001 obo:ND_0002002))))
 SubClassOf(obo:ND_0001149 obo:ND_0001139)
 
 # Class: obo:ND_0001150 (diagnostic guideline for definite atypical Alzheimers disease)
@@ -4776,6 +4776,87 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0001155 "Mark Jensen")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0001155 "http://www.msdiagnosed.org/McDonald.pdf")
 AnnotationAssertion(rdfs:label obo:ND_0001155 "diagnostic guideline for diagnosing multiple sclerosis according to McDonald criteria")
 SubClassOf(obo:ND_0001155 obo:ND_0001100)
+
+# Class: obo:ND_0001156 (diagnostic guideline action specification)
+
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0001156 "Instructions for the clinician to diagnose the patient with the relevant disease, disorder, syndrome, or normal health when the diagnostic criteria provided by the diagnostic guideline are satisfied.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0001156 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0001156 "diagnostic guideline action specification")
+SubClassOf(obo:ND_0001156 obo:IAO_0000007)
+
+# Class: obo:ND_0001157 (diagnostic guideline objective specification)
+
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0001157 "The objective of a diagnostic guideline is for a clinician to determine whether or not the patient should be diagnosed with the relevant disease, disorder, or syndrome.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0001157 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0001157 "diagnostic guideline objective specification")
+SubClassOf(obo:ND_0001157 obo:IAO_0000005)
+
+# Class: obo:ND_0002000 (memory deficit clinical finding)
+
+AnnotationAssertion(rdfs:label obo:ND_0002000 "memory deficit clinical finding")
+SubClassOf(obo:ND_0002000 obo:OGMS_0000014)
+
+# Class: obo:ND_0002001 (histopathological (brain biopsy or autopsy) evidence of Alzheimers disease)
+
+AnnotationAssertion(rdfs:label obo:ND_0002001 "histopathological (brain biopsy or autopsy) evidence of Alzheimers disease")
+SubClassOf(obo:ND_0002001 obo:OGMS_0000014)
+
+# Class: obo:ND_0002002 (genetic evidence (mutation on chromosome 1, 14, or 21) of Alzheimers disease)
+
+AnnotationAssertion(rdfs:label obo:ND_0002002 "genetic evidence (mutation on chromosome 1, 14, or 21) of Alzheimers disease")
+SubClassOf(obo:ND_0002002 obo:OGMS_0000014)
+
+# Class: obo:ND_0002003 (dementia in the absence of other neurologic, psychiatric, or systemic disorders)
+
+AnnotationAssertion(rdfs:label obo:ND_0002003 "dementia in the absence of other neurologic, psychiatric, or systemic disorders")
+SubClassOf(obo:ND_0002003 obo:OGMS_0000014)
+SubClassOf(obo:ND_0002003 ObjectSomeValuesFrom(obo:ND_0004008 obo:ND_0003000))
+
+# Class: obo:ND_0002004 (dementia in the presence of a second systemic or brain disorder sufficient to produce dementia, which is not considered to be its primary cause)
+
+AnnotationAssertion(rdfs:label obo:ND_0002004 "dementia in the presence of a second systemic or brain disorder sufficient to produce dementia, which is not considered to be its primary cause")
+SubClassOf(obo:ND_0002004 obo:OGMS_0000014)
+SubClassOf(obo:ND_0002004 ObjectSomeValuesFrom(obo:ND_0004008 obo:ND_0003000))
+
+# Class: obo:ND_0002005 (presence of an early and significant episodic memory impairment)
+
+AnnotationAssertion(rdfs:label obo:ND_0002005 "presence of an early and significant episodic memory impairment")
+SubClassOf(obo:ND_0002005 obo:OGMS_0000014)
+
+# Class: obo:ND_0002006 (presence of medial temporal lobe atrophy)
+
+AnnotationAssertion(rdfs:label obo:ND_0002006 "presence of medial temporal lobe atrophy")
+SubClassOf(obo:ND_0002006 obo:OGMS_0000017)
+
+# Class: obo:ND_0002007 (abnormal cerebrospinal fluid biomarker)
+
+AnnotationAssertion(rdfs:label obo:ND_0002007 "abnormal cerebrospinal fluid biomarker")
+SubClassOf(obo:ND_0002007 obo:OGMS_0000018)
+
+# Class: obo:ND_0002008 (reduced glucose metabolism in bilateral temporal parietal regions measured by functional neuroimaging with PET)
+
+AnnotationAssertion(rdfs:label obo:ND_0002008 "reduced glucose metabolism in bilateral temporal parietal regions measured by functional neuroimaging with PET")
+SubClassOf(obo:ND_0002008 obo:OGMS_0000018)
+
+# Class: obo:ND_0002009 (proven AD autosomal dominant mutation within the immediate family)
+
+AnnotationAssertion(rdfs:label obo:ND_0002009 "proven AD autosomal dominant mutation within the immediate family")
+SubClassOf(obo:ND_0002009 obo:OGMS_0000015)
+
+# Class: obo:ND_0002010 (sudden onset of episodic memory impairment)
+
+AnnotationAssertion(rdfs:label obo:ND_0002010 "sudden onset of episodic memory impairment")
+SubClassOf(obo:ND_0002010 obo:OGMS_0000014)
+
+# Class: obo:ND_0002011 (normal physiological feature)
+
+AnnotationAssertion(obo:IAO_0000115 obo:ND_0002011 "A physiological feature that has the quality of being normal in virtue of not being diseased, disordered, or presenting with a syndrome.")
+AnnotationAssertion(obo:IAO_0000117 obo:ND_0002011 "Alexander P. Cox")
+AnnotationAssertion(rdfs:label obo:ND_0002011 "normal physiological feature")
+SubClassOf(obo:ND_0002011 obo:BFO_0000019)
+DisjointClasses(obo:ND_0002011 obo:OGMS_0000031)
+DisjointClasses(obo:ND_0002011 obo:OGMS_0000045)
+DisjointClasses(obo:ND_0002011 obo:OGMS_0000086)
 
 # Class: obo:ND_0002022 (leukodystrophy)
 
@@ -6460,10 +6541,6 @@ AnnotationAssertion(obo:IAO_0000114 obo:OBI_0100026 obo:IAO_0000121)
 AnnotationAssertion(obo:IAO_0000114 obo:OBI_0100026 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000412 obo:OBI_0100026 obo:obi.owl)
 
-# Class: obo:OGMS_0000031 (disease)
-
-DisjointClasses(obo:OGMS_0000031 <http://purl.obolibrary.org/obo/ND#normal>)
-
 # Class: obo:OGMS_0000045 (disorder)
 
 AnnotationAssertion(obo:IAO_0000117 obo:OGMS_0000045 "Alexander P. Cox")
@@ -6480,7 +6557,6 @@ From pages 8-9 of Ceusters and Smith \"Foundations for a realist ontology of men
 Alexander P. Cox")
 SubClassOf(obo:OGMS_0000045 ObjectSomeValuesFrom(obo:BFO_0000127 obo:OGMS_0000031))
 SubClassOf(obo:OGMS_0000045 ObjectSomeValuesFrom(obo:BFO_0000171 obo:OGMS_0000087))
-DisjointClasses(obo:OGMS_0000045 <http://purl.obolibrary.org/obo/ND#normal>)
 
 # Class: obo:OGMS_0000063 (disease course)
 
@@ -6492,11 +6568,7 @@ SubClassOf(obo:OGMS_0000063 ObjectSomeValuesFrom(obo:BFO_0000057 obo:OGMS_000008
 
 # Class: obo:OGMS_0000073 (diagnosis)
 
-SubClassOf(obo:OGMS_0000073 ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#is_about> ObjectIntersectionOf(obo:OBI_0100026 ObjectSomeValuesFrom(obo:BFO_0000087 obo:OBI_0000093) ObjectSomeValuesFrom(obo:BFO_0000158 obo:OGMS_0000031))))
-
-# Class: obo:OGMS_0000086 (syndrome)
-
-DisjointClasses(obo:OGMS_0000086 <http://purl.obolibrary.org/obo/ND#normal>)
+SubClassOf(obo:OGMS_0000073 ObjectSomeValuesFrom(obo:ND_0004008 ObjectIntersectionOf(obo:OBI_0100026 ObjectSomeValuesFrom(obo:BFO_0000087 obo:OBI_0000093) ObjectSomeValuesFrom(obo:BFO_0000158 obo:OGMS_0000031))))
 
 # Class: obo:OGMS_0000087 (extended organism)
 
@@ -6525,84 +6597,6 @@ I had to move this term here in order to keep the reasoner (FaCT++) from telling
 Alexander P. Cox")
 AnnotationAssertion(rdfs:label obo:elevated_cerebral_spinal_fluid_pressure "elevated cerebral spinal fluid pressure")
 SubClassOf(obo:elevated_cerebral_spinal_fluid_pressure obo:OGMS_0000045)
-
-# Class: <http://purl.obolibrary.org/obo/ND#ND_0002000> (memory deficit clinical finding)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#ND_0002000> "memory deficit clinical finding")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#ND_0002000> obo:OGMS_0000014)
-
-# Class: <http://purl.obolibrary.org/obo/ND#definite_AD1> (histopathological (brain biopsy or autopsy) evidence of Alzheimers disease)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#definite_AD1> "histopathological (brain biopsy or autopsy) evidence of Alzheimers disease")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#definite_AD1> obo:OGMS_0000014)
-
-# Class: <http://purl.obolibrary.org/obo/ND#definite_AD2> (genetic evidence (mutation on chromosome 1, 14, or 21) of Alzheimers disease)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#definite_AD2> "genetic evidence (mutation on chromosome 1, 14, or 21) of Alzheimers disease")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#definite_AD2> obo:OGMS_0000014)
-
-# Class: <http://purl.obolibrary.org/obo/ND#diagnostic_action> (diagnostic guideline action specification)
-
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#diagnostic_action> "Instructions for the clinician to diagnose the patient with the relevant disease, disorder, syndrome, or normal health when the diagnostic criteria provided by the diagnostic guideline are satisfied.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#diagnostic_action> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#diagnostic_action> "diagnostic guideline action specification")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#diagnostic_action> obo:IAO_0000007)
-
-# Class: <http://purl.obolibrary.org/obo/ND#diagnostic_objective> (diagnostic guideline objective specification)
-
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#diagnostic_objective> "The objective of a diagnostic guideline is for a clinician to determine whether or not the patient should be diagnosed with the relevant disease, disorder, or syndrome.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#diagnostic_objective> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#diagnostic_objective> "diagnostic guideline objective specification")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#diagnostic_objective> obo:IAO_0000005)
-
-# Class: <http://purl.obolibrary.org/obo/ND#normal> (normal physiological feature)
-
-AnnotationAssertion(obo:IAO_0000115 <http://purl.obolibrary.org/obo/ND#normal> "A physiological feature that has the quality of being normal in virtue of not being diseased, disordered, or presenting with a syndrome.")
-AnnotationAssertion(obo:IAO_0000117 <http://purl.obolibrary.org/obo/ND#normal> "Alexander P. Cox")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#normal> "normal physiological feature")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#normal> obo:BFO_0000019)
-
-# Class: <http://purl.obolibrary.org/obo/ND#possible_AD1> (dementia in the absence of other neurologic, psychiatric, or systemic disorders)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#possible_AD1> "dementia in the absence of other neurologic, psychiatric, or systemic disorders")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#possible_AD1> obo:OGMS_0000014)
-SubClassOf(<http://purl.obolibrary.org/obo/ND#possible_AD1> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#is_about> obo:ND_0003000))
-
-# Class: <http://purl.obolibrary.org/obo/ND#possible_AD2> (dementia in the presence of a second systemic or brain disorder sufficient to produce dementia, which is not considered to be its primary cause)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#possible_AD2> "dementia in the presence of a second systemic or brain disorder sufficient to produce dementia, which is not considered to be its primary cause")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#possible_AD2> obo:OGMS_0000014)
-SubClassOf(<http://purl.obolibrary.org/obo/ND#possible_AD2> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/ND#is_about> obo:ND_0003000))
-
-# Class: <http://purl.obolibrary.org/obo/ND#probable_AD1> (presence of an early and significant episodic memory impairment)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#probable_AD1> "presence of an early and significant episodic memory impairment")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#probable_AD1> obo:OGMS_0000014)
-
-# Class: <http://purl.obolibrary.org/obo/ND#probable_AD2> (presence of medial temporal lobe atrophy)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#probable_AD2> "presence of medial temporal lobe atrophy")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#probable_AD2> obo:OGMS_0000017)
-
-# Class: <http://purl.obolibrary.org/obo/ND#probable_AD3> (abnormal cerebrospinal fluid biomarker)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#probable_AD3> "abnormal cerebrospinal fluid biomarker")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#probable_AD3> obo:OGMS_0000018)
-
-# Class: <http://purl.obolibrary.org/obo/ND#probable_AD4> (reduced glucose metabolism in bilateral temporal parietal regions measured by functional neuroimaging with PET)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#probable_AD4> "reduced glucose metabolism in bilateral temporal parietal regions measured by functional neuroimaging with PET")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#probable_AD4> obo:OGMS_0000018)
-
-# Class: <http://purl.obolibrary.org/obo/ND#probable_AD5> (proven AD autosomal dominant mutation within the immediate family)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#probable_AD5> "proven AD autosomal dominant mutation within the immediate family")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#probable_AD5> obo:OGMS_0000015)
-
-# Class: <http://purl.obolibrary.org/obo/ND#probable_AD6> (sudden onset of episodic memory impairment)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/ND#probable_AD6> "sudden onset of episodic memory impairment")
-SubClassOf(<http://purl.obolibrary.org/obo/ND#probable_AD6> obo:OGMS_0000014)
 
 
 AnnotationAssertion(obo:IAO_0000412 obo:BFO_0000001 obo:obi.owl)
