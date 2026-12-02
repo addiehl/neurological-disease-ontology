@@ -1,0 +1,36 @@
+id: nd
+title: "Neurological Disease Ontology"
+description: "The Neurological Disease Ontology (ND) provides a set of logically connected classes that represent the range of neurological diseases and their associated signs and symptoms, assessments, diagnoses, and interventions encountered in the course of clinical practice. ND is built as an extension of the Ontology for General Medical Sciences (OGMS)."
+license: "https://creativecommons.org/licenses/by/4.0/"
+github_org: addiehl
+git_main_branch: master
+repo: neurological-disease-ontology
+release_artefacts:
+  - base
+  - full
+  - simple
+primary_release: full
+export_formats:
+  - owl
+  - obo
+  - json
+import_group:
+  # PR is a large download; the ODK default of 200 seconds is too short.
+  mirror_max_time_download: 3600
+  products:
+    - id: bfo
+    - id: iao
+    - id: ncbitaxon
+      mirror_from: http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
+    - id: obi
+    - id: ogms
+    - id: pr
+      is_large: true
+    - id: ro
+    # "filter" keeps only the UBERON terms ND uses plus those listed in
+    # imports/uberon_terms.txt; the default module was 14 MB.
+    - id: uberon
+      module_type: filter
+      base_iris:
+        - http://purl.obolibrary.org/obo/UBERON_
+robot_java_args: '-Xmx16G'
