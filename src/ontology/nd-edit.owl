@@ -992,7 +992,6 @@ SubClassOf(obo:ND_0000001 ObjectSomeValuesFrom(obo:BFO_0000113 obo:ND_0005501))
 # Class: obo:ND_0000002 (central nervous system disease)
 
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000002 "Central nervous system disease is a neurological disease that affects the central nervous system.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000002 "Diseases of any component of the brain (including the cerebral hemispheres, diencephalon, brain stem, and cerebellum) or the spinal cord.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000002 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000002 "Mark Jensen")
 AnnotationAssertion(obo:IAO_0000232 obo:ND_0000002 "This is a defined class that is included for the purpose of capturing a representation of all diseases that affect the central nervous system.")
@@ -1001,6 +1000,7 @@ AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000002 "http://www.nlm.nih.gov/cg
 AnnotationAssertion(rdfs:comment obo:ND_0000002 "A neurological disease realized by processes which are manifested in the central nervous system of an organism OR for whichthe disorder is located in/part of CNS.
 
 One problem: does this mean ALL processes, how is relavence decided?")
+AnnotationAssertion(rdfs:comment obo:ND_0000002 "Diseases of any component of the brain (including the cerebral hemispheres, diencephalon, brain stem, and cerebellum) or the spinal cord.")
 AnnotationAssertion(rdfs:label obo:ND_0000002 "central nervous system disease")
 EquivalentClasses(obo:ND_0000002 ObjectIntersectionOf(obo:ND_0000001 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005501 ObjectSomeValuesFrom(obo:BFO_0000171 obo:ND_0002023)))))
 SubClassOf(obo:ND_0000002 obo:ND_0000001)
@@ -1008,12 +1008,12 @@ SubClassOf(obo:ND_0000002 obo:ND_0000001)
 # Class: obo:ND_0000003 (peripheral nervous system disease)
 
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000003 "A peripheral nervous system disease is a neurological disease that affects the peripheral nervous system.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000003 "Diseases of the peripheral nerves external to the brain and spinal cord, which includes diseases of the nerve roots, ganglia, plexi, autonomic nerves, sensory nerves, and motor nerves.
-Donat Sule")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000003 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000232 obo:ND_0000003 "This is a defined class that is included for the purpose of capturing a representation of all diseases that affect the peripheral nervous system.")
 AnnotationAssertion(obo:IAO_0000411 obo:ND_0000003 obo:IAO_0000420)
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000003 "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi")
+AnnotationAssertion(rdfs:comment obo:ND_0000003 "Diseases of the peripheral nerves external to the brain and spinal cord, which includes diseases of the nerve roots, ganglia, plexi, autonomic nerves, sensory nerves, and motor nerves.
+Donat Sule")
 AnnotationAssertion(rdfs:label obo:ND_0000003 "peripheral nervous system disease")
 SubClassOf(obo:ND_0000003 obo:ND_0000001)
 
@@ -1028,9 +1028,7 @@ SubClassOf(obo:ND_0000004 obo:ND_0000152)
 # Class: obo:ND_0000006 (disease resulting in dementia)
 
 AnnotationAssertion(obo:IAO_0000114 obo:ND_0000006 obo:IAO_0000428)
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000006 "An acquired organic mental disorder with loss of intellectual abilities of sufficient severity to interfere with social or occupational functioning. The dysfunction is multifaceted and involves memory, behavior, personality, judgment, attention, spatial relations, language, abstract thought, and other executive functions. The intellectual decline is usually progressive, and initially spares the level of consciousness.")
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000006 "Dementia is a neurological disease where at least two cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000006 "a descriptive term for a collection of symptoms that can be caused by a number of disorders that affect the brain. People with dementia have significantly impaired intellectual functioning that interferes with normal activities and relationships. They also lose their ability to solve problems and maintain emotional control, and they may experience personality changes and behavioral problems, such as agitation, delusions, and hallucinations. While memory loss is a common symptom of dementia, memory loss by itself does not mean that a person has dementia.")
 AnnotationAssertion(obo:IAO_0000116 obo:ND_0000006 "Neither of these defintion are correct. This is a simple \"syntactic\" class, and as such needs only a straightforward defintion. The explanatory exposition belongs with the description of the syndrome. 
 
 Eg- A neurological disease which results in [produces] dementia syndrome.
@@ -1047,6 +1045,7 @@ instead?
 Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000411 obo:ND_0000006 obo:IAO_0000420)
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000006 "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?field=uid&term=D003704")
+AnnotationAssertion(rdfs:comment obo:ND_0000006 "An acquired organic mental disorder with loss of intellectual abilities of sufficient severity to interfere with social or occupational functioning. The dysfunction is multifaceted and involves memory, behavior, personality, judgment, attention, spatial relations, language, abstract thought, and other executive functions. The intellectual decline is usually progressive, and initially spares the level of consciousness.")
 AnnotationAssertion(rdfs:comment obo:ND_0000006 "Check Kinga's slides for all 6 domains of cognitive function!
 
 *** UPDATE ***
@@ -1064,6 +1063,7 @@ Functional abilities
 
 *** CHANGE COGNITIVE DEFICITS IN ALL INSTANCES OF DEMENTIA TO WHATEVER LIST IS USED IN THIS DEFINITION ***
 Update: I think that all affected definitions have been changed, but this should be rechecked. (Alex Cox)")
+AnnotationAssertion(rdfs:comment obo:ND_0000006 "a descriptive term for a collection of symptoms that can be caused by a number of disorders that affect the brain. People with dementia have significantly impaired intellectual functioning that interferes with normal activities and relationships. They also lose their ability to solve problems and maintain emotional control, and they may experience personality changes and behavioral problems, such as agitation, delusions, and hallucinations. While memory loss is a common symptom of dementia, memory loss by itself does not mean that a person has dementia.")
 AnnotationAssertion(rdfs:label obo:ND_0000006 "disease resulting in dementia")
 EquivalentClasses(obo:ND_0000006 ObjectIntersectionOf(obo:ND_0000001 ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000)))
 SubClassOf(obo:ND_0000006 obo:ND_0000001)
@@ -1071,9 +1071,9 @@ SubClassOf(obo:ND_0000006 obo:ND_0000001)
 # Class: obo:ND_0000007 (autonomic nervous system disease)
 
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000007 "An autonomic nervous system disease is a neurological disease that affects the autonomic nervous system.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000007 "Diseases of the parasympathetic or sympathetic divisions of the AUTONOMIC NERVOUS SYSTEM; which has components located in the CENTRAL NERVOUS SYSTEM and PERIPHERAL NERVOUS SYSTEM. Autonomic dysfunction may be associated with HYPOTHALAMIC DISEASES; BRAIN STEM disorders; SPINAL CORD DISEASES; and PERIPHERAL NERVOUS SYSTEM DISEASES. Manifestations include impairments of vegetative functions including the maintenance of BLOOD PRESSURE; HEART RATE; pupil function; SWEATING; REPRODUCTIVE AND URINARY PHYSIOLOGY; and DIGESTION.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000007 "Alexander P. Cox")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000007 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12579")
+AnnotationAssertion(rdfs:comment obo:ND_0000007 "Diseases of the parasympathetic or sympathetic divisions of the AUTONOMIC NERVOUS SYSTEM; which has components located in the CENTRAL NERVOUS SYSTEM and PERIPHERAL NERVOUS SYSTEM. Autonomic dysfunction may be associated with HYPOTHALAMIC DISEASES; BRAIN STEM disorders; SPINAL CORD DISEASES; and PERIPHERAL NERVOUS SYSTEM DISEASES. Manifestations include impairments of vegetative functions including the maintenance of BLOOD PRESSURE; HEART RATE; pupil function; SWEATING; REPRODUCTIVE AND URINARY PHYSIOLOGY; and DIGESTION.")
 AnnotationAssertion(rdfs:label obo:ND_0000007 "autonomic nervous system disease")
 SubClassOf(obo:ND_0000007 obo:ND_0000001)
 
@@ -1099,11 +1099,11 @@ SubClassOf(obo:ND_0000009 obo:ND_0000006)
 
 # Class: obo:ND_0000010 (HIV related dementia)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000010 "AIDS is primarily an immune system disorder caused by the human immunodeficiency virus (HIV), but it can also affect the nervous system. HIV does not appear to directly invade nerve cells but it jeopardizes their health and function, causing symptoms such as confusion, forgetfulness, behavioral changes, severe headaches, progressive weakness, loss of sensation in the arms and legs, stroke, cognitive motor impairment, or damage to the peripheral nerves. Other complications that can occur as a result of HIV infection or the drugs used to treat it include pain, seizures, shingles, spinal cord problems, lack of coordination, difficult or painful swallowing, anxiety disorder, depression, fever, vision loss, gait disorders, destruction of brain tissue, and coma. Other AIDS-related nervous system disorders may be caused by certain cancers or by illnesses that would not otherwise affect people with healthy immune systems. Among the most common neurological complications are: AIDS dementia complex, causing symptoms such as encephalitis (inflammation of the brain), behavioral changes, and a gradual decline in cognitive function; central nervous system lymphomas, cancerous tumors that either begin in the brain or result from a cancer that has spread from another site in the body; cryptococcal meningitis; cytomegalovirus infections; herpes virus infections; neuropathy; neurosyphilis; progressive multifocal leukoencephalopathy (PML); and psychological and neuropsychiatric disorders.")
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000010 "HIV related dementia is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by an HIV infection.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000010 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000010 "HIV-related dementia")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000010 "http://neurolex.org/wiki/Category:Neurological_Complications_of_AIDS")
+AnnotationAssertion(rdfs:comment obo:ND_0000010 "AIDS is primarily an immune system disorder caused by the human immunodeficiency virus (HIV), but it can also affect the nervous system. HIV does not appear to directly invade nerve cells but it jeopardizes their health and function, causing symptoms such as confusion, forgetfulness, behavioral changes, severe headaches, progressive weakness, loss of sensation in the arms and legs, stroke, cognitive motor impairment, or damage to the peripheral nerves. Other complications that can occur as a result of HIV infection or the drugs used to treat it include pain, seizures, shingles, spinal cord problems, lack of coordination, difficult or painful swallowing, anxiety disorder, depression, fever, vision loss, gait disorders, destruction of brain tissue, and coma. Other AIDS-related nervous system disorders may be caused by certain cancers or by illnesses that would not otherwise affect people with healthy immune systems. Among the most common neurological complications are: AIDS dementia complex, causing symptoms such as encephalitis (inflammation of the brain), behavioral changes, and a gradual decline in cognitive function; central nervous system lymphomas, cancerous tumors that either begin in the brain or result from a cancer that has spread from another site in the body; cryptococcal meningitis; cytomegalovirus infections; herpes virus infections; neuropathy; neurosyphilis; progressive multifocal leukoencephalopathy (PML); and psychological and neuropsychiatric disorders.")
 AnnotationAssertion(rdfs:comment obo:ND_0000010 "change label to 'HIV related dementia'")
 AnnotationAssertion(rdfs:label obo:ND_0000010 "HIV related dementia")
 SubClassOf(obo:ND_0000010 obo:ND_0000009)
@@ -1112,10 +1112,10 @@ SubClassOf(obo:ND_0000010 obo:ND_0000180)
 # Class: obo:ND_0000011 (dementia associated with Huntingtons disease)
 
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000011 "Dementia associated with Huntingtons disease is Huntingtons disease that results in dementia.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000011 "Huntington disease (HD) is a devastating disorder that destroys nerve cells (neurons) in parts of the brain. It also lowers levels of chemicals called neurotransmitters that carry signals in the brain. Loss of these cells and neurotransmitters causes uncontrolled movements, loss of mental abilities, and changes in personality, emotional state, or behavior. Mental, emotional, or behavioral decline severe enough to interfere with the ability to carry out everyday activities is known as dementia.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000011 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000011 "http://www.emedicinehealth.com/huntington_disease_dementia/article_em.htm")
 AnnotationAssertion(rdfs:comment obo:ND_0000011 "*** DOUBLE-CHECK THIS LABEL ***")
+AnnotationAssertion(rdfs:comment obo:ND_0000011 "Huntington disease (HD) is a devastating disorder that destroys nerve cells (neurons) in parts of the brain. It also lowers levels of chemicals called neurotransmitters that carry signals in the brain. Loss of these cells and neurotransmitters causes uncontrolled movements, loss of mental abilities, and changes in personality, emotional state, or behavior. Mental, emotional, or behavioral decline severe enough to interfere with the ability to carry out everyday activities is known as dementia.")
 AnnotationAssertion(rdfs:label obo:ND_0000011 "dementia associated with Huntingtons disease")
 EquivalentClasses(obo:ND_0000011 ObjectIntersectionOf(obo:ND_0000114 ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000)))
 SubClassOf(obo:ND_0000011 obo:ND_0000114)
@@ -1491,21 +1491,21 @@ SubClassOf(obo:ND_0000039 obo:ND_0000038)
 
 # Class: obo:ND_0000040 (post infectious myelitis)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000040 "Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)")
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000040 "Post infectious myelitis is transverse myelitis that occurs as the result of an infection.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000040 "Alexander P. Cox")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000040 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12521")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000040 "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&index=8798&field=all&HM=&II=&PA=&form=&input=")
+AnnotationAssertion(rdfs:comment obo:ND_0000040 "Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)")
 AnnotationAssertion(rdfs:label obo:ND_0000040 "post infectious myelitis")
 SubClassOf(obo:ND_0000040 obo:ND_0000038)
 
 # Class: obo:ND_0000041 (post vaccinal myelitis)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000041 "Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)")
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000041 "Post vaccinal myelitis is transverse myelitis that occurs in response to a vaccination.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000041 "Alexander P. Cox")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000041 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12522")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000041 "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&index=8798&field=all&HM=&II=&PA=&form=&input=")
+AnnotationAssertion(rdfs:comment obo:ND_0000041 "Inflammation of a transverse portion of the spinal cord characterized by acute or subacute segmental demyelination or necrosis. The condition may occur sporadically, follow an infection or vaccination, or present as a paraneoplastic syndrome (see also ENCEPHALOMYELITIS, ACUTE DISSEMINATED). Clinical manifestations include motor weakness, sensory loss, and incontinence. (Adams et al., Principles of Neurology, 6th ed, pp1242-6)")
 AnnotationAssertion(rdfs:comment obo:ND_0000041 "Why is 'post vaccinal myelitis' a subclass of 'post infectious myelitis'?")
 AnnotationAssertion(rdfs:label obo:ND_0000041 "post vaccinal myelitis")
 SubClassOf(obo:ND_0000041 obo:ND_0000040)
@@ -1522,12 +1522,12 @@ Examples include:
     megalencephalic leukoencephalopathy with subcortical cysts
     metachromatic leukodystrophy
     X-linked adrenoleukodystrophy")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000042 "Inherited conditions characterized by a loss of MYELIN in the central nervous system.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000042 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000042 "Mark Jensen")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000042 "http://en.wikipedia.org/wiki/Hereditary_CNS_demyelinating_disease")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000042 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12526")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000042 "http://www.nlm.nih.gov/cgi/mesh/2011/MB_cgi?mode=&index=18793&field=all&HM=&II=&PA=&form=&input=")
+AnnotationAssertion(rdfs:comment obo:ND_0000042 "Inherited conditions characterized by a loss of MYELIN in the central nervous system.")
 AnnotationAssertion(rdfs:comment obo:ND_0000042 "Recommnend deleting. The fact a disease (any disease, genetic or otherwise) is a CNS disease should be inferred. This is according to the hierarchical structure for diseases ND supports.
 
 MJ")
@@ -1846,7 +1846,6 @@ SubClassOf(obo:ND_0000067 obo:ND_0000024)
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000068 "Alpha-synucleinopathy is a neurological disease ................. that results in the degeneration of populations of nerve cells that develop Lewy bodies and Lewy neurites as a result of filamentous inclusions made of the protein alpha-synuclein.
 
 *** NEEDS REVIEW ***")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000068 "[PROPOSED] initially affects the medulla oblongata and progresses to more rostral brain areas in a hierarchical sequence (\"Braak hypothesis\"). Predominant involvement of the amygdala is also described.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000068 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000068 "alpha-synucleinopathies")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000068 "alpha-synucleinopathy")
@@ -1856,6 +1855,7 @@ AnnotationAssertion(obo:IAO_0000119 obo:ND_0000068 "http://www.ncbi.nlm.nih.gov/
 AnnotationAssertion(rdfs:comment obo:ND_0000068 "Besides Parkinson's disease, the filamentous inclusions of two additional neurodegenerative diseases, namely, dementia with Lewy bodies and multiple system atrophy, have also been found to be made of alpha-synuclein. Recombinant alpha-synuclein has been shown to assemble into filaments with similar morphologies to those found in the human diseases and with a cross-beta fiber diffraction pattern. The new work has established the alpha-synucleinopathies as a major class of neurodegenerative disease.
 
 From: http://www.ncbi.nlm.nih.gov/pubmed/11193145")
+AnnotationAssertion(rdfs:comment obo:ND_0000068 "[PROPOSED] initially affects the medulla oblongata and progresses to more rostral brain areas in a hierarchical sequence (\"Braak hypothesis\"). Predominant involvement of the amygdala is also described.")
 AnnotationAssertion(rdfs:comment obo:ND_0000068 "def [proposed] is hypothetical")
 AnnotationAssertion(rdfs:label obo:ND_0000068 "alpha synucleinopathy")
 EquivalentClasses(obo:ND_0000068 ObjectIntersectionOf(obo:ND_0000113 ObjectSomeValuesFrom(obo:BFO_0000113 obo:ND_0005509) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006037)))
@@ -2314,10 +2314,10 @@ SubClassOf(obo:ND_0000112 obo:ND_0000111)
 # Class: obo:ND_0000113 (neurodegenerative disease)
 
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000113 "A neurological disease that is characterized by atrophy or death of neurons or related structures progressively affecting the functioning of the nervous system.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000113 "Hereditary and sporadic conditions which are characterized by progressive nervous system dysfunction. These disorders are often associated with atrophy of the affected central or peripheral nervous system structures.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000113 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000113 "http://neurolex.org/wiki/Category:Neurodegenerative_disease")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000113 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_2086")
+AnnotationAssertion(rdfs:comment obo:ND_0000113 "Hereditary and sporadic conditions which are characterized by progressive nervous system dysfunction. These disorders are often associated with atrophy of the affected central or peripheral nervous system structures.")
 AnnotationAssertion(rdfs:label obo:ND_0000113 "neurodegenerative disease")
 EquivalentClasses(obo:ND_0000113 ObjectIntersectionOf(obo:ND_0000001 ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006042)))
 SubClassOf(obo:ND_0000113 obo:ND_0000001)
@@ -2368,7 +2368,6 @@ SubClassOf(obo:ND_0000117 obo:ND_0000114)
 
 # Class: obo:ND_0000118 (Lewy body disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000118 "A neurodegenerative disease characterized by dementia, mild parkinsonism, and fluctuations in attention and alertness. The neuropsychiatric manifestations tend to precede the onset of bradykinesia, MUSCLE RIGIDITY, and other extrapyramidal signs. DELUSIONS and visual HALLUCINATIONS are relatively frequent in this condition. Histologic examination reveals LEWY BODIES in the CEREBRAL CORTEX and BRAIN STEM. SENILE PLAQUES and other pathologic features characteristic of ALZHEIMER DISEASE may also be present.")
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000118 "Lewy body disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia as well as visual hallucinations or fluctuations or REM sleep behavior disorder or Parkonsinism occur caused by neurodegeneration as a result of deposition of Lewy bodies in the cerebral cortex and limbic structures.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000118 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000118 "DLB")
@@ -2380,6 +2379,7 @@ AnnotationAssertion(obo:IAO_0000118 obo:ND_0000118 "diffuse Lewy body disease")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000118 "senile dementia of Lewy type")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000118 "http://neurolex.org/wiki/Category:Lewy_Body_Disease")
 AnnotationAssertion(oboInOwl:hasDbXref obo:ND_0000118 "http://ontology.neuinfo.org/NIF/Dysfunction/NIF-Dysfunction.owl#birnlex_12502")
+AnnotationAssertion(rdfs:comment obo:ND_0000118 "A neurodegenerative disease characterized by dementia, mild parkinsonism, and fluctuations in attention and alertness. The neuropsychiatric manifestations tend to precede the onset of bradykinesia, MUSCLE RIGIDITY, and other extrapyramidal signs. DELUSIONS and visual HALLUCINATIONS are relatively frequent in this condition. Histologic examination reveals LEWY BODIES in the CEREBRAL CORTEX and BRAIN STEM. SENILE PLAQUES and other pathologic features characteristic of ALZHEIMER DISEASE may also be present.")
 AnnotationAssertion(rdfs:label obo:ND_0000118 "Lewy body disease")
 EquivalentClasses(obo:ND_0000118 ObjectIntersectionOf(obo:ND_0000068 ObjectSomeValuesFrom(obo:BFO_0000113 obo:ND_0005505) ObjectSomeValuesFrom(obo:BFO_0000113 obo:ND_0005508) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003003) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006038)))
 SubClassOf(obo:ND_0000118 obo:ND_0000068)
@@ -2679,7 +2679,6 @@ The main motor symptoms are collectively called parkinsonism, or a \"parkinsonia
 Modern treatments are effective at managing the early motor symptoms of the disease, mainly through the use of levodopa and dopamine agonists. As the disease progresses and dopamine neurons continue to be lost, a point eventually arrives at which these drugs become ineffective at treating the symptoms and at the same time produce a complication called dyskinesia, marked by involuntary writhing movements. Diet and some forms of rehabilitation have shown some effectiveness at alleviating symptoms. Surgery and deep brain stimulation have been used to reduce motor symptoms as a last resort in severe cases where drugs are ineffective. Research directions include a search of new animal models of the disease and investigations of the potential usefulness of gene therapy, stem cell transplants and neuroprotective agents. Medications to treat non-movement-related symptoms of PD, such as sleep disturbances and emotional problems, also exist.
 
 The disease is named after the English doctor James Parkinson, who published the first detailed description in An Essay on the Shaking Palsy in 1817.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000139 "belongs to a group of conditions called motor system disorders, which are the result of the loss of dopamine-producing brain cells. The four primary symptoms of PD are tremor, or trembling in hands, arms, legs, jaw, and face; rigidity, or stiffness of the limbs and trunk; bradykinesia, or slowness of movement; and postural instability, or impaired balance and coordination. (A disease characterized as a progressive motor disability manifested by tremors, shaking, muscular rigidity, and lack of postural reflexes. (PSY) * A progressive, degenerative neurologic disease characterized by a TREMOR that is maximal at rest, retropulsion (i.e. a tendency to fall backwards), rigidity, stooped posture, slowness of voluntary movements, and a masklike facial expression. Pathologic features include loss of melanin containing neurons in the substantia nigra and other pigmented nuclei of the brainstem. LEWY BODIES are present in the substantia nigra and locus coeruleus but may also be found in a related condition (LEWY BODY DISEASE, DIFFUSE) characterized by dementia in combination with varying degrees of parkinsonism. (Adams et al., Principles of Neurology, 6th ed, p1059, pp1067-75) (MSH) * progressive, degenerative disorder of the nervous system characterized by tremors, rigidity, bradykinesia, postural instability, and gait abnormalities; caused by a loss of neurons and a decrease of dopamine in the basal ganglia. (CSP) )")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000139 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000139 "PD")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000139 "Parkinson disease")
@@ -2702,6 +2701,7 @@ According to the Braak staging Lewy bodies first appear in the olfactory bulb, m
 
 From:
 http://en.wikipedia.org/wiki/Braak_staging")
+AnnotationAssertion(rdfs:comment obo:ND_0000139 "belongs to a group of conditions called motor system disorders, which are the result of the loss of dopamine-producing brain cells. The four primary symptoms of PD are tremor, or trembling in hands, arms, legs, jaw, and face; rigidity, or stiffness of the limbs and trunk; bradykinesia, or slowness of movement; and postural instability, or impaired balance and coordination. (A disease characterized as a progressive motor disability manifested by tremors, shaking, muscular rigidity, and lack of postural reflexes. (PSY) * A progressive, degenerative neurologic disease characterized by a TREMOR that is maximal at rest, retropulsion (i.e. a tendency to fall backwards), rigidity, stooped posture, slowness of voluntary movements, and a masklike facial expression. Pathologic features include loss of melanin containing neurons in the substantia nigra and other pigmented nuclei of the brainstem. LEWY BODIES are present in the substantia nigra and locus coeruleus but may also be found in a related condition (LEWY BODY DISEASE, DIFFUSE) characterized by dementia in combination with varying degrees of parkinsonism. (Adams et al., Principles of Neurology, 6th ed, p1059, pp1067-75) (MSH) * progressive, degenerative disorder of the nervous system characterized by tremors, rigidity, bradykinesia, postural instability, and gait abnormalities; caused by a loss of neurons and a decrease of dopamine in the basal ganglia. (CSP) )")
 AnnotationAssertion(rdfs:label obo:ND_0000139 "Parkinsons disease")
 EquivalentClasses(obo:ND_0000139 ObjectIntersectionOf(obo:ND_0000068 ObjectSomeValuesFrom(obo:BFO_0000113 ObjectIntersectionOf(obo:ND_0005505 ObjectSomeValuesFrom(obo:BFO_0000171 obo:UBERON_0001965))) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003001) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006021)))
 SubClassOf(obo:ND_0000139 obo:ND_0000068)
@@ -2773,8 +2773,6 @@ SubClassOf(obo:ND_0000143 obo:ND_0000141)
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000144 "Creutzfeldt-Jakob disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by a prion infection associated with Creutzfeldt-Jakob disease.
 
 *** NEEDS REVISION ***")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000144 "a rare, degenerative, invariably fatal brain disorder. It affects about one person in every one million people per year worldwide; in the United States there are about 200 cases per year. CJD usually appears in later life and runs a rapid course.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000144 "a(A rare transmissible encephalopathy most prevalent between the ages of 50 and 70 years. Affected individuals may present with sleep disturbances, personality changes, ATAXIA; APHASIA, visual loss, weakness, muscle atrophy, MYOCLONUS, progressive dementia, and death within one year of disease onset. A familial form exhibiting autosomal dominant inheritance and a new variant CJD (potentially associated with ENCEPHALOPATHY, BOVINE SPONGIFORM) have been described. Pathological features include prominent cerebellar and cerebral cortical spongiform degeneration and the presence of PRIONS.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000144 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000144 "http://neurolex.org/wiki/Category:Creutzfeldt-Jakob_Syndrome")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000144 "http://www.ninds.nih.gov/disorders/cjd/detail_cjd.htm")
@@ -2800,6 +2798,8 @@ Should 'new variant Creutzfeldt-Jakob disease' be included as its own subtype of
 _____________________________
 
 The class 'infectious dementia caused by Creutzfeldt-Jakob disease' was eliminated in favor of this term.")
+AnnotationAssertion(rdfs:comment obo:ND_0000144 "a rare, degenerative, invariably fatal brain disorder. It affects about one person in every one million people per year worldwide; in the United States there are about 200 cases per year. CJD usually appears in later life and runs a rapid course.")
+AnnotationAssertion(rdfs:comment obo:ND_0000144 "a(A rare transmissible encephalopathy most prevalent between the ages of 50 and 70 years. Affected individuals may present with sleep disturbances, personality changes, ATAXIA; APHASIA, visual loss, weakness, muscle atrophy, MYOCLONUS, progressive dementia, and death within one year of disease onset. A familial form exhibiting autosomal dominant inheritance and a new variant CJD (potentially associated with ENCEPHALOPATHY, BOVINE SPONGIFORM) have been described. Pathological features include prominent cerebellar and cerebral cortical spongiform degeneration and the presence of PRIONS.")
 AnnotationAssertion(rdfs:label obo:ND_0000144 "Creutzfeldt-Jakob disease")
 EquivalentClasses(obo:ND_0000144 ObjectIntersectionOf(obo:ND_0000141 ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000)))
 SubClassOf(obo:ND_0000144 obo:ND_0000141)
@@ -3001,9 +3001,9 @@ SubClassOf(obo:ND_0000157 obo:ND_0000167)
 # Class: obo:ND_0000158 (dementia caused by syphilis)
 
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000158 "Infectious dementia caused by syphilis is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by a syphilis infection.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000158 "a slow progressive, destructive infection of the brain and the spinal cord. Neurosyphilis has 4 different forms; asymptomatic, meningovascular, tabes dorsalis, and general paresis. Tapes dorsalis: symptoms include peripheral neuropathy, pain in the extrematies, incontinence and ataxia- shakey and unsteady movements.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000158 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000158 "http://alzheimers.about.com/od/typesofdementia/a/neurosyphilis.htm")
+AnnotationAssertion(rdfs:comment obo:ND_0000158 "a slow progressive, destructive infection of the brain and the spinal cord. Neurosyphilis has 4 different forms; asymptomatic, meningovascular, tabes dorsalis, and general paresis. Tapes dorsalis: symptoms include peripheral neuropathy, pain in the extrematies, incontinence and ataxia- shakey and unsteady movements.")
 AnnotationAssertion(rdfs:label obo:ND_0000158 "dementia caused by syphilis")
 SubClassOf(obo:ND_0000158 obo:ND_0000009)
 SubClassOf(obo:ND_0000158 obo:ND_0000180)
@@ -3025,13 +3025,13 @@ SubClassOf(obo:ND_0000159 obo:ND_0000006)
 
 # Class: obo:ND_0000160 (frontotemporal dementia with motor neuron disease)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000160 "ALS with Dementia")
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000160 "Frontotemporal dementia with motor neuron disease is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by neurodegeneration as a result of deposition of tau in the frontal and temporal cortices and where abnormal movement [tremor, rigidity, bradykinesia, postural instability] also occurs resulting in a movement disorder caused by neurodegeneration as a result of ________.
 
 *** DOUBLE-CHECK THE MOVEMENT DISORDER, ITS CAUSE, AND ITS SYMPTOMS ***")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000160 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000160 "FTD-MND")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000160 "Nakano, Imaharu. \"frontotemporal dementia with motor neuron disease .\" Neuropathology 1.1 (2000): 68-75. Print.")
+AnnotationAssertion(rdfs:comment obo:ND_0000160 "ALS with Dementia")
 AnnotationAssertion(rdfs:comment obo:ND_0000160 "Should be inferred to be a subtype of motor neuron disease.")
 AnnotationAssertion(rdfs:label obo:ND_0000160 "frontotemporal dementia with motor neuron disease")
 EquivalentClasses(obo:ND_0000160 ObjectIntersectionOf(obo:ND_0000167 ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003003) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006026)))
@@ -3125,7 +3125,6 @@ SubClassOf(obo:ND_0000168 obo:ND_0000139)
 
 # Class: obo:ND_0000169 (corticobasal degeneration)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000169 "A rare neurological disease in which several regions of the brain deteriorate. The cortex is severely affected, especially the fronto-parietal regions, located near the center-top of the head. Other, deeper brain regions are also affected, including parts of the basal ganglia, hence the name \"corticobasal\" degeneration. The combined loss of brain tissue in all these areas causes the symptoms and findings seen in people with CBD.")
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000169 "Corticobasal degeneration is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, exceutive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia associated with other asymmetrical cortical signs [apraxia, cortical sensory, dysphasia, speech apraxia] and where abnormal movement [akinetic rigid syndrome, hyperkinetic movement disorder, alien limb] occurs resulting in a movement disorder caused by neurodegeneration in the anterior frontal lobe, basal ganglia, and premotor area of the cerebral cortex associated with astroglial inclusions due to a tauopathy.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000169 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000169 "CBD")
@@ -3134,6 +3133,7 @@ AnnotationAssertion(obo:IAO_0000118 obo:ND_0000169 "corticobasal ganglionic dege
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000169 "http://neurolex.org/wiki/Category:Corticobasal_Degeneration")
 AnnotationAssertion(rdfs:comment obo:ND_0000169 "*** TO DO ***
 Should corticobasal degeneration be made a subtype of tauopathy???")
+AnnotationAssertion(rdfs:comment obo:ND_0000169 "A rare neurological disease in which several regions of the brain deteriorate. The cortex is severely affected, especially the fronto-parietal regions, located near the center-top of the head. Other, deeper brain regions are also affected, including parts of the basal ganglia, hence the name \"corticobasal\" degeneration. The combined loss of brain tissue in all these areas causes the symptoms and findings seen in people with CBD.")
 AnnotationAssertion(rdfs:label obo:ND_0000169 "corticobasal degeneration")
 EquivalentClasses(obo:ND_0000169 ObjectIntersectionOf(obo:ND_0000151 ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000) ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003003) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006024)))
 SubClassOf(obo:ND_0000169 obo:ND_0000151)
@@ -3190,12 +3190,12 @@ SubClassOf(obo:ND_0000172 obo:ND_0000151)
 # Class: obo:ND_0000173 (vascular neurological disease resulting in dementia)
 
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000173 "Vascular dementia is a neurological disease where cognitive deficits [memory, visual spatial, attention, orientation, executive function, functional] occur that represent a decline from previous levels of functioning resulting in dementia caused by ischemia.")
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000173 "imprecise term referring to dementia associated with CEREBROVASCULAR DISORDERS, including CEREBRAL INFARCTION (single or multiple), and conditions associated with chronic BRAIN ISCHEMIA. Diffuse, cortical, and subcortical subtypes have been described.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000173 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000173 "VD")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0000173 "vascular dementia")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000173 "Gerontol Geriatr 1998 Feb;31(1):36-44")
 AnnotationAssertion(obo:IAO_0000411 obo:ND_0000173 obo:IAO_0000420)
+AnnotationAssertion(rdfs:comment obo:ND_0000173 "imprecise term referring to dementia associated with CEREBROVASCULAR DISORDERS, including CEREBRAL INFARCTION (single or multiple), and conditions associated with chronic BRAIN ISCHEMIA. Diffuse, cortical, and subcortical subtypes have been described.")
 AnnotationAssertion(rdfs:label obo:ND_0000173 "vascular neurological disease resulting in dementia")
 EquivalentClasses(obo:ND_0000173 ObjectIntersectionOf(obo:ND_0000181 ObjectSomeValuesFrom(obo:ND_0004000 obo:ND_0003000) ObjectAllValuesFrom(obo:BFO_0000054 obo:ND_0006022)))
 SubClassOf(obo:ND_0000173 obo:ND_0000181)
@@ -3348,10 +3348,10 @@ SubClassOf(obo:ND_0000186 obo:ND_0000113)
 
 # Class: obo:ND_0000187 (FTD caused by CHMP2B mutations)
 
-AnnotationAssertion(obo:IAO_0000115 obo:ND_0000187 "Early personality change is the most common feature which can include less concern for others, an unkempt appearance, disinhibition, inappropriate emotional responses and restlessness which later can be accompanied by aggression. Apathy can also occur as the disease progresses. Hyperorality is also common, encompassing mouthing of non-food objects, over-eating of sweet foods and chain smoking. A progressive aphasia develops during the course of the disease, although normally not with features of PNFA or SD. It is characterised by reduced spontaneous speech with relative preservation of reading and repetition, most consistent with a dynamic aphasia. An overt motor syndrome develops late in the disease course which can include parkinsonian features, dystonia, pyramidal signs and myoclonus, ultimately leaving the patients bedridden. None of the patients have had any clinical signs of either upper or lower motor neuron impairment, and no neurophysiological EMG studies have been done so far in the Danish FTD-3 patients. A new branch of the FTD-3 family was recently identified and clinical descriptions of a further two cases were similar to those previously reported [21]. The average age of onset for FTD-3 is 58 years of age and the mean duration is 10 years. Ongoing neuropsychological studies indicate that some of the patients can have impaired memory function in the earlier phases of the disease, but this is not a prominent feature and most often not a subjective complaint by the patients.")
 AnnotationAssertion(obo:IAO_0000115 obo:ND_0000187 "FTD caused by CHMP2B mutations is frontotemporal dementia that is caused by CHMP2B mutations.")
 AnnotationAssertion(obo:IAO_0000117 obo:ND_0000187 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000119 obo:ND_0000187 "http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182073/?tool=pubmed")
+AnnotationAssertion(rdfs:comment obo:ND_0000187 "Early personality change is the most common feature which can include less concern for others, an unkempt appearance, disinhibition, inappropriate emotional responses and restlessness which later can be accompanied by aggression. Apathy can also occur as the disease progresses. Hyperorality is also common, encompassing mouthing of non-food objects, over-eating of sweet foods and chain smoking. A progressive aphasia develops during the course of the disease, although normally not with features of PNFA or SD. It is characterised by reduced spontaneous speech with relative preservation of reading and repetition, most consistent with a dynamic aphasia. An overt motor syndrome develops late in the disease course which can include parkinsonian features, dystonia, pyramidal signs and myoclonus, ultimately leaving the patients bedridden. None of the patients have had any clinical signs of either upper or lower motor neuron impairment, and no neurophysiological EMG studies have been done so far in the Danish FTD-3 patients. A new branch of the FTD-3 family was recently identified and clinical descriptions of a further two cases were similar to those previously reported [21]. The average age of onset for FTD-3 is 58 years of age and the mean duration is 10 years. Ongoing neuropsychological studies indicate that some of the patients can have impaired memory function in the earlier phases of the disease, but this is not a prominent feature and most often not a subjective complaint by the patients.")
 AnnotationAssertion(rdfs:label obo:ND_0000187 "FTD caused by CHMP2B mutations")
 SubClassOf(obo:ND_0000187 obo:ND_0000166)
 
