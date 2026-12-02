@@ -1,0 +1,26 @@
+old_iri	new_iri	label
+http://purl.obolibrary.org/obo/ND#diagnostic_action	http://purl.obolibrary.org/obo/ND_0001156	diagnostic guideline action specification
+http://purl.obolibrary.org/obo/ND#diagnostic_objective	http://purl.obolibrary.org/obo/ND_0001157	diagnostic guideline objective specification
+http://purl.obolibrary.org/obo/ND#ND_0002000	http://purl.obolibrary.org/obo/ND_0002000	memory deficit clinical finding
+http://purl.obolibrary.org/obo/ND#definite_AD1	http://purl.obolibrary.org/obo/ND_0002001	histopathological (brain biopsy or autopsy) evidence of Alzheimers disease
+http://purl.obolibrary.org/obo/ND#definite_AD2	http://purl.obolibrary.org/obo/ND_0002002	genetic evidence (mutation on chromosome 1, 14, or 21) of Alzheimers disease
+http://purl.obolibrary.org/obo/ND#possible_AD1	http://purl.obolibrary.org/obo/ND_0002003	dementia in the absence of other neurologic, psychiatric, or systemic disorders
+http://purl.obolibrary.org/obo/ND#possible_AD2	http://purl.obolibrary.org/obo/ND_0002004	dementia in the presence of a second systemic or brain disorder sufficient to produce dementia, which is not considered to be its primary cause
+http://purl.obolibrary.org/obo/ND#probable_AD1	http://purl.obolibrary.org/obo/ND_0002005	presence of an early and significant episodic memory impairment
+http://purl.obolibrary.org/obo/ND#probable_AD2	http://purl.obolibrary.org/obo/ND_0002006	presence of medial temporal lobe atrophy
+http://purl.obolibrary.org/obo/ND#probable_AD3	http://purl.obolibrary.org/obo/ND_0002007	abnormal cerebrospinal fluid biomarker
+http://purl.obolibrary.org/obo/ND#probable_AD4	http://purl.obolibrary.org/obo/ND_0002008	reduced glucose metabolism in bilateral temporal parietal regions measured by functional neuroimaging with PET
+http://purl.obolibrary.org/obo/ND#probable_AD5	http://purl.obolibrary.org/obo/ND_0002009	proven AD autosomal dominant mutation within the immediate family
+http://purl.obolibrary.org/obo/ND#probable_AD6	http://purl.obolibrary.org/obo/ND_0002010	sudden onset of episodic memory impairment
+http://purl.obolibrary.org/obo/ND#normal	http://purl.obolibrary.org/obo/ND_0002011	normal physiological feature
+http://purl.obolibrary.org/obo/ND#ND_diagnostic_criterion	http://purl.obolibrary.org/obo/ND_0004002	has diagnostic criterion
+http://purl.obolibrary.org/obo/ND#ND_major_diagnostic_criterion	http://purl.obolibrary.org/obo/ND_0004003	has major diagnostic criterion
+http://purl.obolibrary.org/obo/ND#ND_minor_diagnostic_criterion	http://purl.obolibrary.org/obo/ND_0004004	has minor diagnostic criterion
+http://purl.obolibrary.org/obo/ND#ND_satisfies	http://purl.obolibrary.org/obo/ND_0004005	satisfies
+http://purl.obolibrary.org/obo/ND#definitely_indicates	http://purl.obolibrary.org/obo/ND_0004006	indicates definite presence of
+http://purl.obolibrary.org/obo/ND#indicates	http://purl.obolibrary.org/obo/ND_0004007	indicates presence of
+http://purl.obolibrary.org/obo/ND#is_about	http://purl.obolibrary.org/obo/ND_0004008	is about
+http://purl.obolibrary.org/obo/ND#lacks	http://purl.obolibrary.org/obo/ND_0004009	lacks clinical finding
+http://purl.obolibrary.org/obo/ND#possibly_indicates	http://purl.obolibrary.org/obo/ND_0004010	indicates possible presence of
+http://purl.obolibrary.org/obo/ND#probably_indicates	http://purl.obolibrary.org/obo/ND_0004011	indicates probable presence of
+http://purl.obolibrary.org/obo/ND#warrants	http://purl.obolibrary.org/obo/ND_0004012	warrants

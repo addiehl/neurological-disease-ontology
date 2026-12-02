@@ -15,20 +15,10 @@ export_formats:
   - obo
   - json
 import_group:
-  # PR and FMA are large downloads; the ODK default of 200 seconds is too short.
+  # PR is a large download; the ODK default of 200 seconds is too short.
   mirror_max_time_download: 3600
   products:
     - id: bfo
-    # FMA 5.x names its terms http://purl.org/sig/ont/fma/fmaNNNN. ND uses the OBO
-    # form (FMA_NNNN), so nd.Makefile mirrors FMA with those names rewritten.
-    # "filter" keeps only the FMA terms ND uses; a full module is over 150 MB.
-    - id: fma
-      is_large: true
-      mirror_type: custom
-      module_type: filter
-      base_iris:
-        - http://purl.obolibrary.org/obo/FMA_
-        - http://purl.org/sig/ont/fma/
     - id: iao
     - id: ncbitaxon
       mirror_from: http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
@@ -37,5 +27,10 @@ import_group:
     - id: pr
       is_large: true
     - id: ro
+    # "filter" keeps only the UBERON terms ND uses plus those listed in
+    # imports/uberon_terms.txt; the default module was 14 MB.
     - id: uberon
+      module_type: filter
+      base_iris:
+        - http://purl.obolibrary.org/obo/UBERON_
 robot_java_args: '-Xmx16G'
