@@ -1,9 +1,11 @@
 id: nd
 title: "Neurological Disease Ontology"
+description: "The Neurological Disease Ontology (ND) provides a set of logically connected classes that represent the range of neurological diseases and their associated signs and symptoms, assessments, diagnoses, and interventions encountered in the course of clinical practice. ND is built as an extension of the Ontology for General Medical Sciences (OGMS)."
+license: "https://creativecommons.org/licenses/by/4.0/"
 github_org: addiehl
-git_main_branch: main
+git_main_branch: master
 repo: neurological-disease-ontology
-release_artefacts: 
+release_artefacts:
   - base
   - full
   - simple
@@ -13,11 +15,27 @@ export_formats:
   - obo
   - json
 import_group:
+  # PR and FMA are large downloads; the ODK default of 200 seconds is too short.
+  mirror_max_time_download: 3600
   products:
-    - id: bfo 
+    - id: bfo
+    # FMA 5.x names its terms http://purl.org/sig/ont/fma/fmaNNNN. ND uses the OBO
+    # form (FMA_NNNN), so nd.Makefile mirrors FMA with those names rewritten.
+    # "filter" keeps only the FMA terms ND uses; a full module is over 150 MB.
+    - id: fma
+      is_large: true
+      mirror_type: custom
+      module_type: filter
+      base_iris:
+        - http://purl.obolibrary.org/obo/FMA_
+        - http://purl.org/sig/ont/fma/
+    - id: iao
+    - id: ncbitaxon
+      mirror_from: http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
     - id: obi
     - id: ogms
     - id: pr
+      is_large: true
     - id: ro
     - id: uberon
 robot_java_args: '-Xmx16G'
