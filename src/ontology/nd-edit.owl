@@ -382,31 +382,6 @@ Declaration(Class(obo:ND_0003011))
 Declaration(Class(obo:ND_0003012))
 Declaration(Class(obo:ND_0003013))
 Declaration(Class(obo:ND_0003014))
-Declaration(Class(obo:ND_0003015))
-Declaration(Class(obo:ND_0003016))
-Declaration(Class(obo:ND_0003017))
-Declaration(Class(obo:ND_0003018))
-Declaration(Class(obo:ND_0003019))
-Declaration(Class(obo:ND_0003020))
-Declaration(Class(obo:ND_0003021))
-Declaration(Class(obo:ND_0003022))
-Declaration(Class(obo:ND_0003023))
-Declaration(Class(obo:ND_0003024))
-Declaration(Class(obo:ND_0003025))
-Declaration(Class(obo:ND_0003026))
-Declaration(Class(obo:ND_0003027))
-Declaration(Class(obo:ND_0003028))
-Declaration(Class(obo:ND_0003029))
-Declaration(Class(obo:ND_0003030))
-Declaration(Class(obo:ND_0003031))
-Declaration(Class(obo:ND_0003032))
-Declaration(Class(obo:ND_0003033))
-Declaration(Class(obo:ND_0003034))
-Declaration(Class(obo:ND_0003035))
-Declaration(Class(obo:ND_0003036))
-Declaration(Class(obo:ND_0003037))
-Declaration(Class(obo:ND_0003038))
-Declaration(Class(obo:ND_0003039))
 Declaration(Class(obo:ND_0005001))
 Declaration(Class(obo:ND_0005005))
 Declaration(Class(obo:ND_0005011))
@@ -4979,106 +4954,6 @@ AnnotationAssertion(obo:IAO_0000117 obo:ND_0003014 "Alexander P. Cox")
 AnnotationAssertion(obo:IAO_0000118 obo:ND_0003014 "symptomatic disease")
 AnnotationAssertion(rdfs:label obo:ND_0003014 "symptomatic disease course")
 SubClassOf(obo:ND_0003014 obo:OGMS_0000063)
-
-# Class: obo:ND_0003015 (obo:ND_0003015)
-
-SubClassOf(obo:ND_0003015 obo:ND_0003006)
-
-# Class: obo:ND_0003016 (obo:ND_0003016)
-
-SubClassOf(obo:ND_0003016 obo:ND_0003006)
-
-# Class: obo:ND_0003017 (obo:ND_0003017)
-
-SubClassOf(obo:ND_0003017 obo:ND_0003006)
-
-# Class: obo:ND_0003018 (obo:ND_0003018)
-
-SubClassOf(obo:ND_0003018 obo:ND_0003006)
-
-# Class: obo:ND_0003019 (obo:ND_0003019)
-
-SubClassOf(obo:ND_0003019 obo:ND_0003006)
-
-# Class: obo:ND_0003020 (obo:ND_0003020)
-
-SubClassOf(obo:ND_0003020 obo:ND_0003006)
-
-# Class: obo:ND_0003021 (obo:ND_0003021)
-
-SubClassOf(obo:ND_0003021 obo:ND_0003006)
-
-# Class: obo:ND_0003022 (obo:ND_0003022)
-
-SubClassOf(obo:ND_0003022 obo:ND_0003006)
-
-# Class: obo:ND_0003023 (obo:ND_0003023)
-
-SubClassOf(obo:ND_0003023 obo:ND_0003006)
-
-# Class: obo:ND_0003024 (obo:ND_0003024)
-
-SubClassOf(obo:ND_0003024 obo:ND_0003006)
-
-# Class: obo:ND_0003025 (obo:ND_0003025)
-
-SubClassOf(obo:ND_0003025 obo:ND_0003006)
-
-# Class: obo:ND_0003026 (obo:ND_0003026)
-
-SubClassOf(obo:ND_0003026 obo:ND_0003006)
-
-# Class: obo:ND_0003027 (obo:ND_0003027)
-
-SubClassOf(obo:ND_0003027 obo:ND_0003006)
-
-# Class: obo:ND_0003028 (obo:ND_0003028)
-
-SubClassOf(obo:ND_0003028 obo:ND_0003006)
-
-# Class: obo:ND_0003029 (obo:ND_0003029)
-
-SubClassOf(obo:ND_0003029 obo:ND_0003006)
-
-# Class: obo:ND_0003030 (obo:ND_0003030)
-
-SubClassOf(obo:ND_0003030 obo:ND_0003006)
-
-# Class: obo:ND_0003031 (obo:ND_0003031)
-
-SubClassOf(obo:ND_0003031 obo:ND_0003006)
-
-# Class: obo:ND_0003032 (obo:ND_0003032)
-
-SubClassOf(obo:ND_0003032 obo:ND_0003006)
-
-# Class: obo:ND_0003033 (obo:ND_0003033)
-
-SubClassOf(obo:ND_0003033 obo:ND_0003006)
-
-# Class: obo:ND_0003034 (obo:ND_0003034)
-
-SubClassOf(obo:ND_0003034 obo:ND_0003006)
-
-# Class: obo:ND_0003035 (obo:ND_0003035)
-
-SubClassOf(obo:ND_0003035 obo:ND_0003006)
-
-# Class: obo:ND_0003036 (obo:ND_0003036)
-
-SubClassOf(obo:ND_0003036 obo:ND_0003006)
-
-# Class: obo:ND_0003037 (obo:ND_0003037)
-
-SubClassOf(obo:ND_0003037 obo:ND_0003006)
-
-# Class: obo:ND_0003038 (obo:ND_0003038)
-
-SubClassOf(obo:ND_0003038 obo:ND_0003006)
-
-# Class: obo:ND_0003039 (obo:ND_0003039)
-
-SubClassOf(obo:ND_0003039 obo:ND_0003006)
 
 # Class: obo:ND_0005001 (human being)
 
